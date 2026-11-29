@@ -93,6 +93,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Advanced Python – Harvard AI with Python](https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python) — Harvard's CS50 course on AI with Python
 - [NumPy Quickstart](https://numpy.org/devdocs/user/quickstart.html) — Official NumPy quickstart tutorial
 - [Pandas Tutorial](https://www.w3schools.com/python/pandas/default.asp) — W3Schools tutorial on the Pandas library
+- [Pandas Getting Started Tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) — Official pandas intro tutorials: reading and writing tabular data, selecting subsets, plotting, derived columns, summary statistics, reshaping, joining tables, time series and text data
 - [Matplotlib Tutorials](https://matplotlib.org/stable/tutorials/index.html) — Official Matplotlib tutorials for data visualization
 - [Scikit-learn Tutorial](https://scikit-learn.org/1.4/tutorial/index.html) — Official scikit-learn getting-started tutorial
 

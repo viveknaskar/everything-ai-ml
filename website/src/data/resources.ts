@@ -79,6 +79,7 @@ export const sections: Section[] = [
           { title: "Advanced Python – Harvard AI with Python", url: "https://www.edx.org/learn/artificial-intelligence/harvard-university-cs50-s-introduction-to-artificial-intelligence-with-python", description: "Harvard's CS50 course on AI with Python" },
           { title: "NumPy Quickstart", url: "https://numpy.org/devdocs/user/quickstart.html", description: "Official NumPy quickstart tutorial" },
           { title: "Pandas Tutorial", url: "https://www.w3schools.com/python/pandas/default.asp", description: "W3Schools tutorial on the Pandas library" },
+          { title: "Pandas Getting Started Tutorials", url: "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html", description: "Official pandas intro tutorials: reading and writing tabular data, selecting subsets, plotting, derived columns, summary statistics, reshaping, joining tables, time series and text data", badge: "NEW" },
           { title: "Matplotlib Tutorials", url: "https://matplotlib.org/stable/tutorials/index.html", description: "Official Matplotlib tutorials for data visualization" },
           { title: "Scikit-learn Tutorial", url: "https://scikit-learn.org/1.4/tutorial/index.html", description: "Official scikit-learn getting-started tutorial" },
         ],
