@@ -505,6 +505,8 @@ export const sections: Section[] = [
       { title: "Whisper – OpenAI", url: "https://github.com/openai/whisper", description: "OpenAI's open-source automatic speech recognition model" },
       { title: "yt-dlp – Audio/Video Downloader", url: "https://github.com/yt-dlp/yt-dlp", description: "Feature-rich command-line downloader for YouTube and 1,000+ sites; commonly used to fetch audio for Whisper transcription or to build speech/video datasets", badge: "NEW" },
       { title: "Can I Run AI?", url: "https://www.canirun.ai/", description: "Check if your hardware can run AI models locally" },
+      { title: "Ollama Quickstart", url: "https://docs.ollama.com/quickstart", description: "Official guide to running open models locally or in Ollama Cloud on macOS, Windows and Linux, connecting them to Claude Code, Codex and OpenCode with ollama launch, and calling the API from your own apps", badge: "NEW" },
+      { title: "Tool Calling – Ollama Docs", url: "https://docs.ollama.com/capabilities/tool-calling", description: "Official guide to function calling with Ollama models in Python, JavaScript and cURL: single and parallel tool calls, multi-turn agent loops, streaming with tools, and passing Python functions directly as tools", badge: "NEW" },
     ],
   },
   {

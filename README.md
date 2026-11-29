@@ -429,6 +429,8 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Whisper – OpenAI](https://github.com/openai/whisper) — OpenAI's open-source automatic speech recognition model
 - [yt-dlp – Audio/Video Downloader](https://github.com/yt-dlp/yt-dlp) — Feature-rich command-line downloader for YouTube and 1,000+ sites; commonly used to fetch audio for Whisper transcription or to build speech/video datasets
 - [Can I Run AI?](https://www.canirun.ai/) — Check if your hardware can run AI models locally
+- [Ollama Quickstart](https://docs.ollama.com/quickstart) — Official guide to running open models locally or in Ollama Cloud on macOS, Windows and Linux, connecting them to Claude Code, Codex and OpenCode with ollama launch, and calling the API from your own apps
+- [Tool Calling – Ollama Docs](https://docs.ollama.com/capabilities/tool-calling) — Official guide to function calling with Ollama models in Python, JavaScript and cURL: single and parallel tool calls, multi-turn agent loops, streaming with tools, and passing Python functions directly as tools
 
 ---
 
