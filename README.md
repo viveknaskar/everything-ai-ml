@@ -256,6 +256,10 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Ponytail – Minimal-Code Agent Skill](https://github.com/DietrichGebert/ponytail) — Agent skill enforcing a 'lazy senior developer' philosophy: check YAGNI, codebase, stdlib, platform and existing deps before writing new code (~54% less code); works across 16+ agents
 - [Omnigraph – Lakehouse Graph Database for Agents](https://github.com/ModernRelay/omnigraph) — Operational state and coordination layer for agent fleets with multimodal retrieval, Git-style branching, and object-storage-native deployment
 - [Claude SEO – AI-Powered SEO Audit Skill](https://github.com/AgriciDaniel/claude-seo) — Open-source (MIT) Claude Code skill with 26 sub-skills and 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (llms.txt, WebMCP), backlinks and local SEO, plus 9 optional extensions for live SEO data
+- [ffmpeg-skill – Local Video Editor for Coding Agents](https://github.com/kajisho5/ffmpeg-skill) — MIT skill and MCP server with 42 local FFmpeg tools (cuts, captions, reframing, loudness, platform exports) that let Claude Code, Cursor and Codex edit video and verify their own output; no cloud or API keys
+- [Claude FFmpeg Skill – Video and Audio Processing Recipes](https://github.com/ychoi-kr/claude-ffmpeg-skill) — MIT Claude Skill with ready-made ffmpeg recipes for format conversion, GIFs, subtitles, compression, thumbnails and YouTube/Instagram/TikTok presets
+- [ghost-editor – AI Video Editor Skill for Claude Code](https://github.com/kurbaitaev/ghost-editor) — MIT skill for Claude Code and Codex that turns a raw talking-head take into a finished short-form reel in 19 styles, picking the best takes, adding captions, B-roll and sound, and self-checking the result; renders locally on a Mac
+- [Claude Shorts – Long-to-Short Video Clipping Skill](https://github.com/AgriciDaniel/claude-shorts) — MIT Claude Code skill that transcribes long videos with faster-whisper, has Claude score candidate clips, snaps cuts to sentence and silence boundaries, and renders vertical shorts with animated Remotion captions for YouTube Shorts, TikTok and Reels
 - [Introduction to Agent2Agent (A2A) Protocol – Google Cloud](https://www.youtube.com/watch?v=Fbr_Solax1w) — Google Cloud video introducing the Agent2Agent protocol for agent interoperability
 - [AI Agents Series – FuturMinds (YouTube Playlist)](https://www.youtube.com/playlist?list=PL51gEhIbWzJESLuGJUGkG2VZzrPO0H0Rc) — YouTube playlist covering AI agent concepts and tutorials
 - [Evaluating AI Agents – DeepLearning.AI](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) — DeepLearning.AI short course on evaluating AI agent performance
@@ -416,6 +420,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [XGBoost](https://xgboost.readthedocs.io/en/latest/) — Official documentation for the XGBoost gradient boosting library
 - [Keras](https://keras.io/getting_started/) — Official getting-started guide for the Keras deep learning API
 - [Whisper – OpenAI](https://github.com/openai/whisper) — OpenAI's open-source automatic speech recognition model
+- [yt-dlp – Audio/Video Downloader](https://github.com/yt-dlp/yt-dlp) — Feature-rich command-line downloader for YouTube and 1,000+ sites; commonly used to fetch audio for Whisper transcription or to build speech/video datasets
 - [Can I Run AI?](https://www.canirun.ai/) — Check if your hardware can run AI models locally
 
 ---
