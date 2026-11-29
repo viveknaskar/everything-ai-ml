@@ -345,6 +345,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Microsoft 365 Copilot for Productivity – Coursera (Microsoft)](https://www.coursera.org/professional-certificates/microsoft-365-copilot-for-productivity) — Microsoft's Coursera course on using Copilot in Microsoft 365
 - [Claude 101 – Claude Academy](https://academy.claude.com/courses/claude-101) — Anthropic's 13-lesson course on using Claude for everyday work: first conversations, effective prompting, projects, artifacts, skills and connected tools, with a quiz and completion badge
 - [ChatGPT Capabilities Overview – OpenAI Help Center](https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview) — OpenAI's overview of what ChatGPT can do: web search, deep research, image and file input, data analysis, voice mode, memory, projects, scheduled tasks and custom GPTs, noting which depend on your plan
+- [Data Analysis with ChatGPT – OpenAI Help Center](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt) — OpenAI's guide to analyzing uploaded spreadsheets and files in ChatGPT: preparing data, building tables and interactive charts, reviewing the Python code behind results, plus file limits and sandbox constraints
 
 ---
 
