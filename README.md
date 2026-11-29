@@ -349,6 +349,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Generative AI for Software Development Specialization – DeepLearning.AI](https://www.deeplearning.ai/courses/generative-ai-for-software-development/) — DeepLearning.AI specialization on using generative AI in software development
 - [AI-Powered Software Development – Coursera](https://www.coursera.org/specializations/ai-powered-software-development-certification) — Coursera specialization on AI-powered software development practices
 - [GitHub Copilot Fundamentals – Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/copilot/) — Microsoft Learn path covering GitHub Copilot fundamentals
+- [Learn 99% of Claude Code in One Video – Tech With Tim](https://www.youtube.com/watch?v=3TwbE7gv6qo) — 48-minute walkthrough of setting up and using Claude Code well: models and effort, permission and plan modes, CLAUDE.md, memory, settings, skills, subagents, MCP, hooks, plugins, context management, parallel sessions and code review
 
 ---
 

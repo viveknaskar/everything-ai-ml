@@ -409,6 +409,7 @@ export const sections: Section[] = [
       { title: "Generative AI for Software Development Specialization – DeepLearning.AI", url: "https://www.deeplearning.ai/courses/generative-ai-for-software-development/", description: "DeepLearning.AI specialization on using generative AI in software development" },
       { title: "AI-Powered Software Development – Coursera", url: "https://www.coursera.org/specializations/ai-powered-software-development-certification", description: "Coursera specialization on AI-powered software development practices" },
       { title: "GitHub Copilot Fundamentals – Microsoft Learn", url: "https://learn.microsoft.com/en-us/training/paths/copilot/", description: "Microsoft Learn path covering GitHub Copilot fundamentals" },
+      { title: "Learn 99% of Claude Code in One Video – Tech With Tim", url: "https://www.youtube.com/watch?v=3TwbE7gv6qo", description: "48-minute walkthrough of setting up and using Claude Code well: models and effort, permission and plan modes, CLAUDE.md, memory, settings, skills, subagents, MCP, hooks, plugins, context management, parallel sessions and code review", badge: "NEW" },
     ],
   },
   {
