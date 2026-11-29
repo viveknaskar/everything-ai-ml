@@ -191,6 +191,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Claude Code Prompt Library](https://code.claude.com/docs/en/prompt-library) — Copy-paste prompt examples for Claude Code, tagged by task and role
 - [ChatGPT Prompt Engineering for Developers – DeepLearning.AI](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) — DeepLearning.AI short course on prompt engineering with ChatGPT
 - [Google Prompting Essentials](https://grow.google/prompting-essentials/) — Google's free course on prompting essentials
+- [Tips to Write Prompts for Gemini – Google Workspace](https://support.google.com/a/users/answer/14200040?hl=en) — Google's short guide to prompting Gemini in Workspace: use natural language, be clear and concise, give context, use specific keywords and split complex tasks, with before-and-after examples
 - [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608) — Comprehensive survey of 58 LLM prompting techniques with a unified taxonomy and vocabulary
 - [Anthropic Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) — Hands-on Jupyter notebook tutorial covering prompt engineering techniques for Claude
 - [OpenAI Tokenizer](https://platform.openai.com/tokenizer) — Interactive tool to visualize how text is tokenized and count tokens for OpenAI models
