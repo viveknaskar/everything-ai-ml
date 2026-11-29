@@ -403,6 +403,7 @@ export const sections: Section[] = [
       { title: "Claude 101 – Claude Academy", url: "https://academy.claude.com/courses/claude-101", description: "Anthropic's 13-lesson course on using Claude for everyday work: first conversations, effective prompting, projects, artifacts, skills and connected tools, with a quiz and completion badge", badge: "NEW" },
       { title: "ChatGPT Capabilities Overview – OpenAI Help Center", url: "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview", description: "OpenAI's overview of what ChatGPT can do: web search, deep research, image and file input, data analysis, voice mode, memory, projects, scheduled tasks and custom GPTs, noting which depend on your plan", badge: "NEW" },
       { title: "Data Analysis with ChatGPT – OpenAI Help Center", url: "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", description: "OpenAI's guide to analyzing uploaded spreadsheets and files in ChatGPT: preparing data, building tables and interactive charts, reviewing the Python code behind results, plus file limits and sandbox constraints", badge: "NEW" },
+      { title: "Turn a Forecast Spreadsheet into a Planning Tool – ChatGPT Work (YouTube)", url: "https://www.youtube.com/watch?v=TryfaGZwvIE", description: "2-minute OpenAI demo of turning a forecast spreadsheet into an interactive scenario-planning dashboard with ChatGPT Work, without writing code", badge: "NEW" },
     ],
   },
   {
