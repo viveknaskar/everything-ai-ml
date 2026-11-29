@@ -186,6 +186,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Prompt Engineering Guide](https://www.promptingguide.ai/) — Comprehensive guide to prompt engineering techniques
 - [Prompt Engineering – OpenAI API](https://platform.openai.com/docs/guides/prompt-engineering) — OpenAI's official guide to prompt engineering techniques
 - [Prompt Engineering – OpenAI Developer Docs](https://developers.openai.com/api/docs/guides/prompt-engineering) — Official OpenAI developer documentation on prompt engineering best practices
+- [Prompt Engineering Best Practices for ChatGPT – OpenAI Help Center](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt) — OpenAI's short beginner guide to prompting in ChatGPT: be clear and specific, give context, refine prompts iteratively, and steer tone, with links to deeper guides
 - [Prompt Engineering Overview – Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Official Anthropic guide to prompt engineering for Claude
 - [Claude Code Prompt Library](https://code.claude.com/docs/en/prompt-library) — Copy-paste prompt examples for Claude Code, tagged by task and role
 - [ChatGPT Prompt Engineering for Developers – DeepLearning.AI](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) — DeepLearning.AI short course on prompt engineering with ChatGPT
@@ -332,6 +333,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Generative AI for Executives and Business Leaders Specialization – Coursera (IBM)](https://www.coursera.org/specializations/generative-ai-for-executives-and-business-leaders) — Coursera specialization on generative AI strategy for executives
 - [GenAI for Execs & Business Leaders: Integration Strategy – Coursera](https://www.coursera.org/learn/generative-ai-for-executives-and-business-leaders-integration-strategy) — Coursera course on integrating generative AI into business strategy
 - [GenAI for Everyone – Coursera (DeepLearning.AI)](https://www.coursera.org/learn/genai-for-everyone) — DeepLearning.AI's beginner-friendly course on generative AI for everyone
+- [AI Fluency: Framework and Foundations – Claude Academy](https://academy.claude.com/courses/ai-fluency-framework-foundations) — Anthropic's 14-lesson course on working with AI effectively, efficiently, ethically and safely using the 4D framework (Delegation, Description, Discernment and Diligence); tool-agnostic, with a quiz
 
 ---
 

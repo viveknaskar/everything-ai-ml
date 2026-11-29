@@ -208,6 +208,7 @@ export const sections: Section[] = [
       { title: "Prompt Engineering Guide", url: "https://www.promptingguide.ai/", description: "Comprehensive guide to prompt engineering techniques" },
       { title: "Prompt Engineering – OpenAI API", url: "https://platform.openai.com/docs/guides/prompt-engineering", description: "OpenAI's official guide to prompt engineering techniques" },
       { title: "Prompt Engineering – OpenAI Developer Docs", url: "https://developers.openai.com/api/docs/guides/prompt-engineering", description: "Official OpenAI developer documentation on prompt engineering best practices" },
+      { title: "Prompt Engineering Best Practices for ChatGPT – OpenAI Help Center", url: "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt", description: "OpenAI's short beginner guide to prompting in ChatGPT: be clear and specific, give context, refine prompts iteratively, and steer tone, with links to deeper guides", badge: "NEW" },
       { title: "Prompt Engineering Overview – Anthropic", url: "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview", description: "Official Anthropic guide to prompt engineering for Claude" },
       { title: "Claude Code Prompt Library", url: "https://code.claude.com/docs/en/prompt-library", description: "Copy-paste prompt examples for Claude Code, tagged by task and role" },
       { title: "ChatGPT Prompt Engineering for Developers – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/", description: "DeepLearning.AI short course on prompt engineering with ChatGPT" },
@@ -386,6 +387,7 @@ export const sections: Section[] = [
       { title: "Generative AI for Executives and Business Leaders Specialization – Coursera (IBM)", url: "https://www.coursera.org/specializations/generative-ai-for-executives-and-business-leaders", description: "Coursera specialization on generative AI strategy for executives" },
       { title: "GenAI for Execs & Business Leaders: Integration Strategy – Coursera", url: "https://www.coursera.org/learn/generative-ai-for-executives-and-business-leaders-integration-strategy", description: "Coursera course on integrating generative AI into business strategy" },
       { title: "GenAI for Everyone – Coursera (DeepLearning.AI)", url: "https://www.coursera.org/learn/genai-for-everyone", description: "DeepLearning.AI's beginner-friendly course on generative AI for everyone" },
+      { title: "AI Fluency: Framework and Foundations – Claude Academy", url: "https://academy.claude.com/courses/ai-fluency-framework-foundations", description: "Anthropic's 14-lesson course on working with AI effectively, efficiently, ethically and safely using the 4D framework (Delegation, Description, Discernment and Diligence); tool-agnostic, with a quiz", badge: "NEW" },
     ],
   },
   {
