@@ -343,6 +343,8 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Maximize Productivity with AI Tools – Coursera (Google)](https://www.coursera.org/learn/google-maximize-productivity-with-ai-tools) — Google's Coursera course on using AI tools to boost productivity
 - [Google AI Professional Certificate – Coursera](https://www.coursera.org/professional-certificates/google-ai) — Google's professional certificate covering practical AI skills
 - [Microsoft 365 Copilot for Productivity – Coursera (Microsoft)](https://www.coursera.org/professional-certificates/microsoft-365-copilot-for-productivity) — Microsoft's Coursera course on using Copilot in Microsoft 365
+- [Claude 101 – Claude Academy](https://academy.claude.com/courses/claude-101) — Anthropic's 13-lesson course on using Claude for everyday work: first conversations, effective prompting, projects, artifacts, skills and connected tools, with a quiz and completion badge
+- [ChatGPT Capabilities Overview – OpenAI Help Center](https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview) — OpenAI's overview of what ChatGPT can do: web search, deep research, image and file input, data analysis, voice mode, memory, projects, scheduled tasks and custom GPTs, noting which depend on your plan
 
 ---
 

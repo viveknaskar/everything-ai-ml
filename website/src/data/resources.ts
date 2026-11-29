@@ -399,6 +399,8 @@ export const sections: Section[] = [
       { title: "Maximize Productivity with AI Tools – Coursera (Google)", url: "https://www.coursera.org/learn/google-maximize-productivity-with-ai-tools", description: "Google's Coursera course on using AI tools to boost productivity" },
       { title: "Google AI Professional Certificate – Coursera", url: "https://www.coursera.org/professional-certificates/google-ai", description: "Google's professional certificate covering practical AI skills" },
       { title: "Microsoft 365 Copilot for Productivity – Coursera (Microsoft)", url: "https://www.coursera.org/professional-certificates/microsoft-365-copilot-for-productivity", description: "Microsoft's Coursera course on using Copilot in Microsoft 365" },
+      { title: "Claude 101 – Claude Academy", url: "https://academy.claude.com/courses/claude-101", description: "Anthropic's 13-lesson course on using Claude for everyday work: first conversations, effective prompting, projects, artifacts, skills and connected tools, with a quiz and completion badge", badge: "NEW" },
+      { title: "ChatGPT Capabilities Overview – OpenAI Help Center", url: "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview", description: "OpenAI's overview of what ChatGPT can do: web search, deep research, image and file input, data analysis, voice mode, memory, projects, scheduled tasks and custom GPTs, noting which depend on your plan", badge: "NEW" },
     ],
   },
   {
