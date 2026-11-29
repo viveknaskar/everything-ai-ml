@@ -329,6 +329,7 @@ export const sections: Section[] = [
       { title: "MLOps.org", url: "https://ml-ops.org/", description: "Community resource hub for MLOps best practices" },
       { title: "Full Stack Deep Learning", url: "https://fullstackdeeplearning.com/course/2022/", description: "Course on building and deploying production ML systems" },
       { title: "Systems & Networking for AI Engineers – PixelBank", url: "https://pixelbank.dev/systems", description: "PixelBank course on systems and networking fundamentals for AI engineers" },
+      { title: "Throttling vs. Rate Limiting: Backoff Strategies – n8n Blog", url: "https://blog.n8n.io/throttling-vs-rate-limiting/", description: "Guide to handling API limits with Retry-After, exponential backoff and jitter, with retry patterns for n8n workflows; useful for working around LLM API 429 errors", badge: "NEW" },
     ],
   },
   {

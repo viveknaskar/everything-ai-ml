@@ -286,6 +286,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [MLOps.org](https://ml-ops.org/) — Community resource hub for MLOps best practices
 - [Full Stack Deep Learning](https://fullstackdeeplearning.com/course/2022/) — Course on building and deploying production ML systems
 - [Systems & Networking for AI Engineers – PixelBank](https://pixelbank.dev/systems) — PixelBank course on systems and networking fundamentals for AI engineers
+- [Throttling vs. Rate Limiting: Backoff Strategies – n8n Blog](https://blog.n8n.io/throttling-vs-rate-limiting/) — Guide to handling API limits with Retry-After, exponential backoff and jitter, with retry patterns for n8n workflows; useful for working around LLM API 429 errors
 
 ---
 
