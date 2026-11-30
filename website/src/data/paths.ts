@@ -179,6 +179,56 @@ export const paths: LearningPath[] = [
       "Help me find where AI can save me time at work. Ask me about my role and my typical week, one question at a time. Then suggest three tasks I could hand to an AI assistant, ranked by value and risk. For each, tell me which assistant feature to use and what I must still check myself.",
   },
   {
+    id: "research",
+    title: "Research with AI and check the sources",
+    icon: "🔎",
+    question: "How do I use AI to research something without being fooled?",
+    summary:
+      "Use AI search and deep-research modes to gather information quickly, then verify what you find with a simple fact-checking routine before you rely on it.",
+    level: "Beginner",
+    hours: [2, 4],
+    prerequisites: ["everyday-ai"],
+    steps: [
+      {
+        url: "https://hapgood.us/2019/06/19/sift-the-four-moves/",
+        focus:
+          "Learn the four moves first. You'll use them on every AI answer in this path, not just on web pages.",
+      },
+      {
+        url: "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview",
+        focus:
+          "Read the search and deep research sections. Note when each one is worth the extra time, and what it cites.",
+      },
+      {
+        url: "https://www.youtube.com/watch?v=EWvNQjAaOHw",
+        focus:
+          "Watch how Karpathy uses search and deep research, and how he double-checks what comes back.",
+      },
+      {
+        url: "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+        focus:
+          "Revisit the Discernment lessons: judging an AI's output, its process and its behaviour, not just whether it sounds right.",
+      },
+      {
+        url: "https://asta.allen.ai",
+        focus:
+          "If your question is academic, try a research assistant built on scientific papers and compare it with a general chatbot.",
+      },
+    ],
+    project: {
+      brief:
+        "Pick a real question you care about (a purchase, a health claim, a decision at work). Research it with an AI assistant, then write a one-page brief that you'd be comfortable sharing.",
+      checks: [
+        "Every key claim links to a source you opened yourself.",
+        "You traced at least one claim back to its original source, not a summary of it.",
+        "You noted at least one thing the AI got wrong or overstated.",
+        "The brief separates what's well supported from what's uncertain.",
+      ],
+    },
+    tutorPrompt:
+      "Coach me through researching a question with AI. Ask me for my question first. Then help me break it into sub-questions, suggest search queries, and, as I bring back answers and sources, quiz me using the SIFT moves: Stop, Investigate the source, Find better coverage, Trace claims to the original. Point out when I'm trusting a source too quickly.",
+  },
+  {
     id: "data-analysis",
     title: "Analyze data with Python and AI",
     icon: "📊",
@@ -220,6 +270,66 @@ export const paths: LearningPath[] = [
     },
     tutorPrompt:
       "Be my data-analysis tutor. Generate a small CSV (about 15 rows) with a realistic mess in it: a duplicate row, a missing value, and one inconsistent category name. Ask me to clean it and compute a few totals in pandas, one step at a time. Check my code and answers, and don't reveal the solution until I've tried.",
+  },
+  {
+    id: "n8n-automation",
+    title: "Automate your work with n8n",
+    icon: "⚙️",
+    question: "Can I automate the repetitive parts of my job without writing much code?",
+    summary:
+      "Build workflows in n8n that move data between your apps, call APIs and keep running when things go wrong, then add an AI step with a human check before it acts.",
+    level: "Beginner",
+    hours: [5, 8],
+    prerequisites: [],
+    steps: [
+      {
+        url: "https://docs.n8n.io/build-your-first-workflow",
+        focus: "Build the tutorial workflow end to end. Run it, then change one node and run it again.",
+      },
+      {
+        url: "https://docs.n8n.io/build/work-with-data/understand-n8ns-data-structure",
+        focus:
+          "Understand items: most confusing n8n behaviour comes from a node running once per item. Inspect the input and output of each node.",
+      },
+      {
+        url: "https://docs.n8n.io/build/work-with-data/expressions-versus-data-nodes",
+        focus: "Try the same transformation with an expression and with a data node, and note which is easier to read later.",
+      },
+      {
+        url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest",
+        focus: "Call one public API that has no built-in n8n node. This is how you connect to almost anything.",
+      },
+      {
+        url: "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+        focus: "Set up an error workflow that notifies you, then break a node on purpose to check it fires.",
+      },
+      {
+        url: "https://blog.n8n.io/throttling-vs-rate-limiting/",
+        focus: "Add retries with backoff to your HTTP Request node so a temporary rate limit doesn't fail the run.",
+      },
+      {
+        url: "https://blog.n8n.io/api-versioning-strategies/",
+        focus: "Check which API version your workflow depends on and where the provider announces deprecations.",
+      },
+      {
+        url: "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools",
+        focus:
+          "If you add an AI step, require approval before it does anything you can't undo, like sending a message.",
+      },
+    ],
+    project: {
+      brief:
+        "Automate one small, real chore: for example, collect new form responses into a spreadsheet and send yourself a daily summary. Run it for a few days before calling it done.",
+      checks: [
+        "It runs on a trigger or schedule, without you starting it.",
+        "It calls at least one API or app and transforms the data in between.",
+        "A failure notifies you instead of failing silently.",
+        "Anything irreversible needs your approval first.",
+        "It ran correctly on several days of real data.",
+      ],
+    },
+    tutorPrompt:
+      "Help me design my first n8n automation. Ask me what repetitive task I want to automate and which apps it involves, one question at a time. Then sketch the workflow as a list of nodes with what each one does, point out where it could fail, and tell me what to check in each node's output while I build it.",
   },
   {
     id: "local-models",
@@ -320,6 +430,50 @@ export const paths: LearningPath[] = [
     },
     tutorPrompt:
       "You are reviewing the design of my first AI agent. Ask me what task it does, which tools it has and what it is allowed to do on its own, one question at a time. Then point out the three most likely ways it will fail or be misused, and suggest a test case for each. Push back if the scope is too broad for a first agent.",
+  },
+  {
+    id: "web-dev",
+    title: "Build and publish your first website",
+    icon: "🌐",
+    question: "How do I get my own page on the internet, and understand how it works?",
+    summary:
+      "Learn the basics of HTML, CSS and JavaScript by building a real page and publishing it, so you can read and fix web code, including code an AI writes for you.",
+    level: "Beginner",
+    hours: [10, 20],
+    prerequisites: [],
+    steps: [
+      {
+        url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website",
+        focus: "Work through the whole module and publish your page by the end. A live link is the goal.",
+      },
+      {
+        url: "https://github.com/microsoft/Web-Dev-For-Beginners",
+        focus:
+          "Do the getting-started and JavaScript basics lessons, then one project, such as the typing game. Skip the rest for now.",
+      },
+      {
+        url: "https://www.theodinproject.com/paths/foundations/courses/foundations",
+        focus:
+          "Use it for more depth and practice when a topic doesn't stick. Foundations is long, so don't try to finish it within this path.",
+      },
+      {
+        url: "https://code.claude.com/docs/en/best-practices",
+        focus:
+          "Once you can read your own code, try having a coding agent add a feature. Review every change before keeping it.",
+      },
+    ],
+    project: {
+      brief:
+        "Build and publish a small personal site, such as a one-page portfolio or a page about a hobby, with at least one interactive element written in JavaScript.",
+      checks: [
+        "It's live at a public URL you can share.",
+        "It works and stays readable on a phone.",
+        "It has at least one interactive element you wrote or can fully explain.",
+        "You can explain what every file in the project does.",
+      ],
+    },
+    tutorPrompt:
+      "Be my web development tutor. I'm a beginner building my first website. Teach me HTML, CSS and JavaScript one small step at a time, with an exercise after each step. When I paste my code, point out mistakes and explain why, but let me fix them myself. Don't write the whole site for me.",
   },
   {
     id: "code-with-agents",
