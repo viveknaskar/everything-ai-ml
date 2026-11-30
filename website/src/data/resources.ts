@@ -151,6 +151,7 @@ export const sections: Section[] = [
       {
         heading: "Visual Explainers",
         resources: [
+          { title: "Large Language Models Explained Briefly – 3Blue1Brown", url: "https://www.youtube.com/watch?v=LPZh9BOjkQs", description: "8-minute animated intro to how LLMs and chatbots work, covering next-word prediction, pretraining and transformers; part of the Neural Networks series", badge: "NEW" },
           { title: "The Illustrated Transformer – Jay Alammar", url: "http://jalammar.github.io/illustrated-transformer/", description: "Definitive visual guide to the Transformer architecture" },
           { title: "3D Visualization of LLMs – Brendan Bycroft", url: "http://bbycroft.net/llm", description: "Step-by-step 3D walkthrough of transformer execution" },
         ],

@@ -146,6 +146,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 
 **Visual Explainers:**
 
+- [Large Language Models Explained Briefly – 3Blue1Brown](https://www.youtube.com/watch?v=LPZh9BOjkQs) — 8-minute animated intro to how LLMs and chatbots work, covering next-word prediction, pretraining and transformers; part of the Neural Networks series
 - [The Illustrated Transformer – Jay Alammar](http://jalammar.github.io/illustrated-transformer/) — Definitive visual guide to the Transformer architecture
 - [3D Visualization of LLMs – Brendan Bycroft](http://bbycroft.net/llm) — Step-by-step 3D walkthrough of transformer execution
 
