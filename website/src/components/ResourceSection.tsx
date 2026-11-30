@@ -19,7 +19,7 @@ function badgeStyle(badge: string) {
   };
 }
 
-export function ResourceLink({ resource }: { resource: Resource }) {
+function ResourceLink({ resource }: { resource: Resource }) {
   return (
     <a
       href={resource.url}
@@ -73,8 +73,6 @@ export function ResourceLink({ resource }: { resource: Resource }) {
 interface Props {
   section: Section;
   searchQuery: string;
-  /** Show only resources marked NEW. */
-  newOnly?: boolean;
 }
 
 function matchesSearch(resource: Resource, query: string): boolean {
@@ -87,8 +85,8 @@ function matchesSearch(resource: Resource, query: string): boolean {
   );
 }
 
-export default function ResourceSection({ section, searchQuery, newOnly = false }: Props) {
-  const keep = (r: Resource) => matchesSearch(r, searchQuery) && (!newOnly || r.badge === "NEW");
+export default function ResourceSection({ section, searchQuery }: Props) {
+  const keep = (r: Resource) => matchesSearch(r, searchQuery);
   const filtered = {
     resources: (section.resources ?? []).filter(keep),
     subsections: (section.subsections ?? [])
@@ -100,7 +98,7 @@ export default function ResourceSection({ section, searchQuery, newOnly = false 
     filtered.resources.length +
     filtered.subsections.reduce((a, s) => a + s.resources.length, 0);
 
-  if ((searchQuery || newOnly) && totalVisible === 0) return null;
+  if (searchQuery && totalVisible === 0) return null;
 
   return (
     <section id={section.id} className="mb-14">
