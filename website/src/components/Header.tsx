@@ -29,8 +29,7 @@ export default function Header({ onSearch }: HeaderProps) {
     <header
       className="sticky top-0 z-50 border-b"
       style={{
-        background:
-          "linear-gradient(135deg, #0d0d14 0%, #12121c 100%)",
+        background: "var(--header-bg)",
         borderColor: "var(--border)",
         backdropFilter: "blur(12px)",
       }}
@@ -45,12 +44,7 @@ export default function Header({ onSearch }: HeaderProps) {
           <div className="hidden sm:block">
             <div
               className="font-bold text-base leading-tight"
-              style={{
-                background:
-                  "linear-gradient(90deg, #818cf8 0%, #a78bfa 50%, #60a5fa 100%)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-              }}
+              style={{ color: "var(--text-primary)" }}
             >
               Everything AI/ML
             </div>
@@ -151,7 +145,7 @@ export default function Header({ onSearch }: HeaderProps) {
             }}
           >
             <span>🧭</span>
-            <span className="hidden sm:inline">Learning Paths</span>
+            <span className="hidden sm:inline">Learning paths</span>
             <span className="sm:hidden">Paths</span>
           </a>
           <a
@@ -160,9 +154,8 @@ export default function Header({ onSearch }: HeaderProps) {
             rel="noopener noreferrer"
             className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium transition-all"
             style={{
-              background:
-                "linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%)",
-              color: "#fff",
+              background: "var(--button-bg)",
+              color: "var(--on-accent)",
             }}
           >
             <span>📬</span> Newsletter

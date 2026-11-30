@@ -17,6 +17,12 @@ export interface LearningPath {
   id: string;
   title: string;
   icon: string;
+  /**
+   * The path's route-line colour, used for its line, stops and markers.
+   * Must stay at 3:1 or more against both themes' backgrounds
+   * (tests/paths.test.ts checks this).
+   */
+  color: string;
   /** The question the path answers, in the learner's words. */
   question: string;
   summary: string;
@@ -39,6 +45,7 @@ export const paths: LearningPath[] = [
     id: "how-llms-work",
     title: "Understand how LLMs work",
     icon: "🧠",
+    color: "#3b72e8",
     question: "What is actually happening when a chatbot answers me?",
     summary:
       "Build a working mental model of large language models: next-word prediction, training, transformers and attention, without needing the maths up front.",
@@ -89,6 +96,7 @@ export const paths: LearningPath[] = [
     id: "prompting",
     title: "Write prompts you can rely on",
     icon: "✍️",
+    color: "#d9661a",
     question: "Why do I get great answers sometimes and useless ones other times?",
     summary:
       "Learn the habits behind consistently good results: clear instructions, context, examples, structure and iterating on a prompt like a draft.",
@@ -138,6 +146,7 @@ export const paths: LearningPath[] = [
     id: "everyday-ai",
     title: "Use AI assistants for everyday work",
     icon: "💼",
+    color: "#0d9488",
     question: "Which AI features are actually worth using in my day-to-day work?",
     summary:
       "Go beyond chatting: projects, file uploads, research, memory and connected tools, plus a framework for deciding what to hand to AI and what to keep.",
@@ -182,6 +191,7 @@ export const paths: LearningPath[] = [
     id: "research",
     title: "Research with AI and check the sources",
     icon: "🔎",
+    color: "#ad7d00",
     question: "How do I use AI to research something without being fooled?",
     summary:
       "Use AI search and deep-research modes to gather information quickly, then verify what you find with a simple fact-checking routine before you rely on it.",
@@ -237,6 +247,7 @@ export const paths: LearningPath[] = [
     id: "data-analysis",
     title: "Analyze data with Python and AI",
     icon: "📊",
+    color: "#2f9e44",
     question: "Can I trust the numbers when AI analyzes my spreadsheet?",
     summary:
       "Learn enough pandas to load, clean, summarize and chart a dataset yourself, then use AI as a fast assistant whose work you can verify.",
@@ -280,6 +291,7 @@ export const paths: LearningPath[] = [
     id: "n8n-automation",
     title: "Automate your work with n8n",
     icon: "⚙️",
+    color: "#e5484d",
     question: "Can I automate the repetitive parts of my job without writing much code?",
     summary:
       "Build workflows in n8n that move data between your apps, call APIs and keep running when things go wrong, then add an AI step with a human check before it acts.",
@@ -340,6 +352,7 @@ export const paths: LearningPath[] = [
     id: "local-models",
     title: "Run AI models on your own computer",
     icon: "💻",
+    color: "#a5704a",
     question: "Can I use AI without sending my data to the cloud?",
     summary:
       "Check what your hardware can handle, run an open model locally with Ollama, and call it from code, including tool calling.",
@@ -383,6 +396,7 @@ export const paths: LearningPath[] = [
     id: "first-agent",
     title: "Build your first AI agent",
     icon: "🤖",
+    color: "#6e56cf",
     question: "How do I build an agent that does a real task without going off the rails?",
     summary:
       "Learn what makes something an agent (a model, tools and a loop), build one, then make it reliable with debugging, evaluation, retries and basic security.",
@@ -440,6 +454,7 @@ export const paths: LearningPath[] = [
     id: "web-dev",
     title: "Build and publish your first website",
     icon: "🌐",
+    color: "#0891b2",
     question: "How do I get my own page on the internet, and understand how it works?",
     summary:
       "Learn the basics of HTML, CSS and JavaScript by building a real page and publishing it, so you can read and fix web code, including code an AI writes for you.",
@@ -484,6 +499,7 @@ export const paths: LearningPath[] = [
     id: "code-with-agents",
     title: "Code with AI coding agents",
     icon: "🛠️",
+    color: "#d6409f",
     question: "How do I get a coding agent to do real work in my codebase?",
     summary:
       "Set up and steer an AI coding agent: project instructions, plan mode, skills, MCP and reviewing what it changes.",

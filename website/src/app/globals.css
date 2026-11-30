@@ -2,18 +2,90 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * Colour tokens. Dark is the default; light follows the visitor's system
+ * setting. Every text colour meets WCAG AA (4.5:1) on --bg-card and
+ * --bg-primary in its own theme. Route-line colours for learning paths live
+ * in src/data/paths.ts and are tested against both themes.
+ */
 :root {
+  color-scheme: dark;
+
   --bg-primary: #0d0d14;
   --bg-secondary: #12121c;
   --bg-card: #16161f;
   --bg-hover: #1e1e2e;
   --border: #2a2a3d;
-  --accent: #6366f1;
-  --accent-glow: rgba(99, 102, 241, 0.15);
+  /* Unticked stops and checkboxes: 5.6:1 on --bg-card */
+  --border-strong: #8291a7;
+  --header-bg: rgba(13, 13, 20, 0.88);
+  --overlay: rgba(0, 0, 0, 0.6);
+
   --text-primary: #e2e8f0;
   --text-secondary: #94a3b8;
-  /* 5.6:1 on --bg-card and 6.0:1 on --bg-primary (WCAG AA needs 4.5:1 for small text) */
+  /* 5.6:1 on --bg-card and 6.0:1 on --bg-primary */
   --text-muted: #8291a7;
+
+  /* Indigo means "you can click or tick this" and nothing else. */
+  --accent: #6366f1;
+  --accent-text: #818cf8;
+  --accent-glow: rgba(99, 102, 241, 0.15);
+  /* Solid button fill: white text is 6.3:1 */
+  --button-bg: #4f46e5;
+  --button-bg-hover: #4338ca;
+  --on-accent: #ffffff;
+
+  --badge-ok-fg: #4ade80;
+  --badge-ok-bg: rgba(34, 197, 94, 0.15);
+  --badge-ok-border: rgba(34, 197, 94, 0.3);
+  --badge-warn-fg: #fbbf24;
+  --badge-warn-bg: rgba(251, 191, 36, 0.15);
+  --badge-warn-border: rgba(251, 191, 36, 0.3);
+  --badge-danger-fg: #f87171;
+  --badge-danger-bg: rgba(239, 68, 68, 0.15);
+  --badge-danger-border: rgba(239, 68, 68, 0.3);
+  --badge-neutral-fg: #94a3b8;
+  --badge-neutral-bg: rgba(148, 163, 184, 0.1);
+  --badge-neutral-border: rgba(148, 163, 184, 0.25);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+
+    --bg-primary: #f5f6fa;
+    --bg-secondary: #eef0f6;
+    --bg-card: #ffffff;
+    --bg-hover: #f0f2f8;
+    --border: #dde1ea;
+    --border-strong: #6b7488;
+    --header-bg: rgba(245, 246, 250, 0.9);
+    --overlay: rgba(20, 24, 36, 0.4);
+
+    --text-primary: #141824;
+    --text-secondary: #404859;
+    --text-muted: #5a6478;
+
+    --accent: #4f46e5;
+    --accent-text: #4338ca;
+    --accent-glow: rgba(79, 70, 229, 0.1);
+    --button-bg: #4f46e5;
+    --button-bg-hover: #4338ca;
+    --on-accent: #ffffff;
+
+    --badge-ok-fg: #166534;
+    --badge-ok-bg: #e3f4e9;
+    --badge-ok-border: #bfe5cc;
+    --badge-warn-fg: #a15c07;
+    --badge-warn-bg: #faefe1;
+    --badge-warn-border: #f0d5b0;
+    --badge-danger-fg: #b91c1c;
+    --badge-danger-bg: #fbe5e5;
+    --badge-danger-border: #f3c4c4;
+    --badge-neutral-fg: #404859;
+    --badge-neutral-bg: #eceef1;
+    --badge-neutral-border: #d6dae2;
+  }
 }
 
 html {
@@ -40,6 +112,13 @@ body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Visible keyboard focus everywhere, in both themes */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
 }
 
 /* Scrollbar */

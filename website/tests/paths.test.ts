@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { paths, findResource, getPath, formatHours } from "@/data/paths";
+import { contrast } from "./contrast";
 
 describe("learning paths data", () => {
   it("has paths", () => {
@@ -53,6 +54,27 @@ describe("learning paths data", () => {
       expect(min, p.id).toBeGreaterThan(0);
       expect(max, p.id).toBeGreaterThanOrEqual(min);
     }
+  });
+});
+
+describe("learning path colours", () => {
+  // Both themes' page and card backgrounds (see globals.css).
+  const backgrounds = ["#0d0d14", "#16161f", "#f5f6fa", "#ffffff"];
+
+  it("gives every path a unique #rrggbb colour", () => {
+    const colors = paths.map((p) => p.color.toLowerCase());
+    for (const c of colors) expect(c).toMatch(/^#[0-9a-f]{6}$/);
+    expect(new Set(colors).size).toBe(colors.length);
+  });
+
+  it("keeps every route line at 3:1 or more against both themes", () => {
+    for (const p of paths)
+      for (const bg of backgrounds)
+        expect(contrast(p.color, bg), `${p.id} on ${bg}`).toBeGreaterThanOrEqual(3);
+  });
+
+  it("keeps the white tick on a filled stop at 3:1 or more", () => {
+    for (const p of paths) expect(contrast("#ffffff", p.color), p.id).toBeGreaterThanOrEqual(3);
   });
 });
 

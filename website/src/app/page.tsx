@@ -3,13 +3,30 @@
 import { useState, useCallback } from "react";
 import Header from "@/components/Header";
 import Sidebar from "@/components/Sidebar";
-import ResourceSection from "@/components/ResourceSection";
-import { sections } from "@/data/resources";
+import ResourceSection, { ResourceLink } from "@/components/ResourceSection";
+import { sections, type Resource } from "@/data/resources";
 import { paths } from "@/data/paths";
 import visitorCount from "@/data/visitor-count.json";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+const allResources: Resource[] = sections.flatMap((s) => [
+  ...(s.resources ?? []),
+  ...(s.subsections ?? []).flatMap((sub) => sub.resources),
+]);
+
+// Unique NEW resources, and a sample of six spread across different sections.
+const newResources = allResources.filter(
+  (r, i) => r.badge === "NEW" && allResources.findIndex((x) => x.url === r.url) === i
+);
+const recentSample: Resource[] = sections
+  .map((s) => [...(s.resources ?? []), ...(s.subsections ?? []).flatMap((sub) => sub.resources)].find((r) => r.badge === "NEW"))
+  .filter((r): r is Resource => Boolean(r))
+  .slice(0, 6);
+
 export default function Home() {
   const [searchQuery, setSearchQuery] = useState("");
+  const [newOnly, setNewOnly] = useState(false);
 
   const handleSearch = useCallback((query: string) => {
     setSearchQuery(query);
@@ -34,107 +51,124 @@ export default function Home() {
 
         <main className="flex-1 min-w-0 px-4 md:px-8 py-8">
           {/* Hero */}
-          {!searchQuery && (
+          {!searchQuery && !newOnly && (
             <div
-              className="mb-10 p-6 rounded-2xl relative overflow-hidden"
-              style={{
-                background:
-                  "linear-gradient(135deg, rgba(99,102,241,0.12) 0%, rgba(139,92,246,0.08) 50%, rgba(59,130,246,0.06) 100%)",
-                border: "1px solid rgba(99,102,241,0.2)",
-              }}
+              className="mb-10 p-6 md:p-8 rounded-2xl"
+              style={{ background: "var(--bg-card)", border: "1px solid var(--border)" }}
             >
-              <div
-                className="absolute -top-12 -right-12 w-48 h-48 rounded-full opacity-10"
-                style={{
-                  background:
-                    "radial-gradient(circle, #6366f1 0%, transparent 70%)",
-                }}
-              />
-              <div className="relative">
-                <div className="flex flex-wrap items-center gap-2 mb-3">
-                  <span
-                    className="text-xs font-semibold px-2.5 py-1 rounded-full"
-                    style={{
-                      background: "rgba(99,102,241,0.2)",
-                      color: "#818cf8",
-                      border: "1px solid rgba(99,102,241,0.3)",
-                    }}
-                  >
-                    🚀 Open Source
-                  </span>
-                  <span
-                    className="text-xs font-semibold px-2.5 py-1 rounded-full"
-                    style={{
-                      background: "rgba(34,197,94,0.15)",
-                      color: "#4ade80",
-                      border: "1px solid rgba(34,197,94,0.3)",
-                    }}
-                  >
-                    Free Resources
-                  </span>
-                  <span
-                    className="text-xs font-semibold px-2.5 py-1 rounded-full"
-                    style={{
-                      background: "rgba(251,191,36,0.15)",
-                      color: "#fbbf24",
-                      border: "1px solid rgba(251,191,36,0.3)",
-                    }}
-                  >
-                    Actively Maintained
-                  </span>
-                </div>
-                <h1
-                  className="text-2xl md:text-3xl font-bold mb-2"
-                  style={{
-                    background:
-                      "linear-gradient(90deg, #e2e8f0 0%, #818cf8 60%, #a78bfa 100%)",
-                    WebkitBackgroundClip: "text",
-                    WebkitTextFillColor: "transparent",
-                  }}
-                >
-                  Everything AI/ML
-                </h1>
-                <p className="text-sm md:text-base mb-4" style={{ color: "var(--text-secondary)" }}>
-                  A curated cheatsheet of learning resources for Generative AI, Machine Learning,
-                  Agentic AI, Prompt Engineering, RAG, Fine-tuning, MLOps, and more.
-                </p>
-                <div className="flex flex-wrap gap-4 text-sm" style={{ color: "var(--text-muted)" }}>
-                  <span className="flex items-center gap-1.5">
-                    <span style={{ color: "#6366f1" }}>◆</span>
-                    <strong style={{ color: "var(--text-secondary)" }}>{sections.length}</strong> sections
-                  </span>
-                  <span className="flex items-center gap-1.5">
-                    <span style={{ color: "#8b5cf6" }}>◆</span>
-                    <strong style={{ color: "var(--text-secondary)" }}>{totalResources}+</strong> curated resources
-                  </span>
+              <p className="text-sm font-semibold mb-2" style={{ color: "var(--text-muted)" }}>
+                Open source · Free resources · Actively maintained
+              </p>
+              <h1
+                className="text-3xl md:text-4xl font-bold tracking-tight mb-3"
+                style={{ color: "var(--text-primary)" }}
+              >
+                Everything AI/ML
+              </h1>
+              <p className="text-base max-w-2xl mb-4 leading-relaxed" style={{ color: "var(--text-secondary)" }}>
+                A curated cheatsheet of learning resources for Generative AI, Machine Learning, Agentic AI, Prompt
+                Engineering, RAG, Fine-tuning, MLOps, and more.
+              </p>
+              <p className="text-sm mb-7 tabular-nums" style={{ color: "var(--text-muted)" }}>
+                <strong style={{ color: "var(--text-secondary)" }}>{sections.length}</strong> sections ·{" "}
+                <strong style={{ color: "var(--text-secondary)" }}>{totalResources}+</strong> curated resources ·{" "}
+                <strong style={{ color: "var(--text-secondary)" }}>{totalGithubVisitors.toLocaleString()}+</strong>{" "}
+                GitHub visitors
+              </p>
+
+              <div className="pt-6 border-t" style={{ borderColor: "var(--border)" }}>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+                  <h2 className="text-base font-semibold" style={{ color: "var(--text-primary)" }}>
+                    Not sure where to start? Follow a learning path.
+                  </h2>
                   <a
-                    href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/paths`}
-                    className="flex items-center gap-1.5 hover:underline"
+                    href={`${basePath}/paths`}
+                    className="text-sm font-medium hover:underline"
+                    style={{ color: "var(--accent-text)" }}
                   >
-                    <span style={{ color: "#60a5fa" }}>◆</span>
-                    <strong style={{ color: "var(--text-secondary)" }}>{paths.length}</strong> guided learning paths →
+                    All {paths.length} guided learning paths →
                   </a>
-                  <span className="flex items-center gap-1.5">
-                    <span style={{ color: "#f472b6" }}>◆</span>
-                    <strong style={{ color: "var(--text-secondary)" }}>
-                      {totalGithubVisitors.toLocaleString()}+
-                    </strong>{" "}
-                    GitHub visitors
-                  </span>
                 </div>
+                <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                  {paths.map((path) => (
+                    <li key={path.id}>
+                      <a
+                        href={`${basePath}/paths/${path.id}`}
+                        className="flex items-center gap-3 px-3 min-h-11 rounded-lg text-sm transition-colors hover:underline"
+                        style={{
+                          background: "var(--bg-primary)",
+                          border: "1px solid var(--border)",
+                          borderLeft: `4px solid ${path.color}`,
+                          color: "var(--text-secondary)",
+                        }}
+                      >
+                        {path.title}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
           )}
 
-          {/* Search result header */}
-          {searchQuery && (
-            <div className="mb-6 flex items-center gap-3">
+          {/* Recently added */}
+          {!searchQuery && !newOnly && recentSample.length > 0 && (
+            <section className="mb-14" aria-labelledby="recently-added">
+              <div className="flex flex-wrap items-baseline justify-between gap-3 mb-4 pb-2 border-b" style={{ borderColor: "var(--border)" }}>
+                <h2 id="recently-added" className="text-2xl font-bold tracking-tight" style={{ color: "var(--text-primary)" }}>
+                  Recently added
+                </h2>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setNewOnly(true);
+                    window.scrollTo({ top: 0 });
+                  }}
+                  className="text-sm font-medium hover:underline min-h-11 px-1"
+                  style={{ color: "var(--accent-text)" }}
+                >
+                  Show all {newResources.length} new resources →
+                </button>
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {recentSample.map((r) => (
+                  <ResourceLink key={r.url} resource={r} />
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* Filter / search result header */}
+          {(searchQuery || newOnly) && (
+            <div className="mb-8 flex flex-wrap items-center gap-3">
               <span style={{ color: "var(--text-secondary)" }}>
-                Results for{" "}
-                <strong style={{ color: "var(--text-primary)" }}>
-                  &quot;{searchQuery}&quot;
-                </strong>
+                {newOnly ? (
+                  <>
+                    Showing{" "}
+                    <strong style={{ color: "var(--text-primary)" }}>
+                      {newResources.length} recently added
+                    </strong>{" "}
+                    resources
+                  </>
+                ) : null}
+                {newOnly && searchQuery ? " matching " : null}
+                {searchQuery ? (
+                  <>
+                    {newOnly ? "" : "Results for "}
+                    <strong style={{ color: "var(--text-primary)" }}>&quot;{searchQuery}&quot;</strong>
+                  </>
+                ) : null}
               </span>
+              {newOnly && (
+                <button
+                  type="button"
+                  onClick={() => setNewOnly(false)}
+                  className="text-sm font-medium px-3 min-h-11 rounded-lg"
+                  style={{ background: "var(--bg-card)", border: "1px solid var(--border)", color: "var(--text-secondary)" }}
+                >
+                  Show everything
+                </button>
+              )}
             </div>
           )}
 
@@ -144,6 +178,7 @@ export default function Home() {
               key={section.id}
               section={section}
               searchQuery={searchQuery}
+              newOnly={newOnly}
             />
           ))}
 
@@ -159,7 +194,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline"
-                style={{ color: "#818cf8" }}
+                style={{ color: "var(--accent-text)" }}
               >
                 Vivek Naskar
               </a>
@@ -171,7 +206,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline"
-                style={{ color: "#818cf8" }}
+                style={{ color: "var(--accent-text)" }}
               >
                 SavvyMonk Newsletter
               </a>
@@ -181,7 +216,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline"
-                style={{ color: "#818cf8" }}
+                style={{ color: "var(--accent-text)" }}
               >
                 GitHub
               </a>
@@ -191,7 +226,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline"
-                style={{ color: "#818cf8" }}
+                style={{ color: "var(--accent-text)" }}
               >
                 Contribute
               </a>
@@ -201,7 +236,7 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline"
-                style={{ color: "#818cf8" }}
+                style={{ color: "var(--accent-text)" }}
               >
                 MIT License
               </a>

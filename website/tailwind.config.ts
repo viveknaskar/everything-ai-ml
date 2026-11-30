@@ -2,7 +2,9 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"],
-  darkMode: "class",
+  // Light and dark themes come from CSS variables in globals.css
+  // (prefers-color-scheme), not Tailwind dark: variants.
+  darkMode: "media",
   theme: {
     extend: {
       colors: {

@@ -41,11 +41,11 @@ export default function Sidebar() {
               active === section.id ? "var(--accent-glow)" : "transparent",
             color:
               active === section.id
-                ? "#818cf8"
+                ? "var(--accent-text)"
                 : "var(--text-secondary)",
             borderLeft:
               active === section.id
-                ? "2px solid #6366f1"
+                ? "2px solid var(--accent)"
                 : "2px solid transparent",
             fontWeight: active === section.id ? 500 : 400,
           }}
@@ -75,8 +75,8 @@ export default function Sidebar() {
       <button
         className="fixed bottom-4 right-4 z-50 md:hidden flex items-center gap-2 px-4 py-3 rounded-full shadow-lg text-sm font-medium"
         style={{
-          background: "linear-gradient(135deg, #6366f1, #8b5cf6)",
-          color: "#fff",
+          background: "var(--button-bg)",
+          color: "var(--on-accent)",
         }}
         onClick={() => setIsOpen(!isOpen)}
       >
@@ -90,7 +90,7 @@ export default function Sidebar() {
       {isOpen && (
         <div
           className="fixed inset-0 z-40 md:hidden"
-          style={{ background: "rgba(0,0,0,0.6)" }}
+          style={{ background: "var(--overlay)" }}
           onClick={() => setIsOpen(false)}
         />
       )}
@@ -102,7 +102,12 @@ export default function Sidebar() {
       >
         <div className="flex items-center justify-between mb-3">
           <span className="font-semibold text-sm" style={{ color: "var(--text-primary)" }}>Jump to section</span>
-          <button onClick={() => setIsOpen(false)} style={{ color: "var(--text-muted)" }}>
+          <button
+            onClick={() => setIsOpen(false)}
+            aria-label="Close sections"
+            className="w-11 h-11 -m-2.5 flex items-center justify-center"
+            style={{ color: "var(--text-muted)" }}
+          >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
             </svg>
@@ -135,7 +140,7 @@ export default function Sidebar() {
             target="_blank"
             rel="noopener noreferrer"
             className="mt-1 block hover:underline"
-            style={{ color: "#818cf8" }}
+            style={{ color: "var(--accent-text)" }}
           >
             + Contribute a resource
           </a>

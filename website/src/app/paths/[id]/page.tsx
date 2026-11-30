@@ -45,33 +45,37 @@ export default async function PathPage({ params }: { params: Promise<Params> }) 
   return (
     <div style={{ minHeight: "100vh", background: "var(--bg-primary)" }}>
       <Header />
+      {/* The path's line, running across the top of the page */}
+      <div aria-hidden className="h-1.5" style={{ background: path.color }} />
 
       <main className="max-w-3xl mx-auto px-4 md:px-8 py-8">
-        <Link href="/paths" className="text-sm hover:underline" style={{ color: "#818cf8" }}>
+        <Link href="/paths" className="text-sm hover:underline" style={{ color: "var(--accent-text)" }}>
           ← All learning paths
         </Link>
 
-        <header className="mt-4 mb-8">
-          <div className="flex items-start gap-3 mb-3">
-            <span className="text-3xl leading-none" aria-hidden>
-              {path.icon}
-            </span>
-            <h1 className="text-2xl md:text-3xl font-bold leading-tight" style={{ color: "var(--text-primary)" }}>
+        <header className="mt-6 mb-10">
+          <p className="flex items-center gap-2 text-sm font-semibold mb-3" style={{ color: "var(--text-secondary)" }}>
+            <span aria-hidden className="w-3 h-3 rounded-full shrink-0" style={{ background: path.color }} />
+            <span>
+              <span className="sr-only">Learning path: </span>
               {path.title}
-            </h1>
-          </div>
-          <p className="text-base italic mb-3" style={{ color: "var(--text-secondary)" }}>
-            “{path.question}”
+            </span>
           </p>
-          <p className="text-sm leading-relaxed mb-4" style={{ color: "var(--text-secondary)" }}>
+          <h1
+            className="text-3xl md:text-4xl font-bold tracking-tight leading-tight mb-4"
+            style={{ color: "var(--text-primary)" }}
+          >
+            {path.question}
+          </h1>
+          <p className="text-base leading-relaxed mb-4" style={{ color: "var(--text-secondary)" }}>
             {path.summary}
           </p>
           <div className="flex flex-wrap items-center gap-2 text-xs" style={{ color: "var(--text-muted)" }}>
             <span className="px-1.5 py-0.5 rounded-md font-medium" style={levelStyle(path.level)}>
               {path.level}
             </span>
-            <span>⏱ about {formatHours(path.hours)}</span>
-            <span>· {steps.length} steps</span>
+            <span>about {formatHours(path.hours)}</span>
+            <span>· {steps.length} stops</span>
           </div>
           {path.prerequisites.length > 0 && (
             <p className="text-sm mt-3" style={{ color: "var(--text-muted)" }}>
@@ -81,7 +85,7 @@ export default async function PathPage({ params }: { params: Promise<Params> }) 
                 return (
                   <span key={pid}>
                     {i > 0 && ", "}
-                    <Link href={`/paths/${pid}`} className="hover:underline" style={{ color: "#818cf8" }}>
+                    <Link href={`/paths/${pid}`} className="hover:underline" style={{ color: "var(--accent-text)" }}>
                       {pre?.title ?? pid}
                     </Link>
                   </span>
@@ -97,11 +101,16 @@ export default async function PathPage({ params }: { params: Promise<Params> }) 
           className="pt-6 border-t flex flex-wrap justify-between gap-4 text-sm"
           style={{ borderColor: "var(--border)" }}
         >
-          <Link href="/paths" className="hover:underline" style={{ color: "#818cf8" }}>
+          <Link href="/paths" className="hover:underline" style={{ color: "var(--accent-text)" }}>
             ← All learning paths
           </Link>
           {next && (
-            <Link href={`/paths/${next.id}`} className="hover:underline" style={{ color: "#818cf8" }}>
+            <Link
+              href={`/paths/${next.id}`}
+              className="flex items-center gap-2 hover:underline"
+              style={{ color: "var(--accent-text)" }}
+            >
+              <span aria-hidden className="w-2.5 h-2.5 rounded-full" style={{ background: next.color }} />
               Next: {next.title} →
             </Link>
           )}

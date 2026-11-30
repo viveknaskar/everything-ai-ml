@@ -3,48 +3,28 @@
 import { useEffect, useState } from "react";
 import type { LearningPath } from "@/data/paths";
 import type { Resource } from "@/data/resources";
+import RouteLine from "@/components/RouteLine";
+import { loadProgress, saveProgress, type Progress } from "@/components/pathStorage";
 
-type Progress = { steps: string[]; checks: number[] };
-
-const storageKey = (id: string) => `path-progress:${id}`;
-
-function loadProgress(id: string): Progress {
-  try {
-    const raw = window.localStorage.getItem(storageKey(id));
-    if (!raw) return { steps: [], checks: [] };
-    const parsed = JSON.parse(raw) as Partial<Progress>;
-    return {
-      steps: Array.isArray(parsed.steps) ? parsed.steps : [],
-      checks: Array.isArray(parsed.checks) ? parsed.checks : [],
-    };
-  } catch {
-    return { steps: [], checks: [] };
-  }
-}
-
-function saveProgress(id: string, progress: Progress) {
-  try {
-    window.localStorage.setItem(storageKey(id), JSON.stringify(progress));
-  } catch {
-    // Storage can be unavailable (private mode, blocked site data); progress just won't persist.
-  }
+function CheckIcon({ className = "w-3.5 h-3.5" }: { className?: string }) {
+  return (
+    <svg className={className} fill="none" stroke="#fff" viewBox="0 0 24 24" aria-hidden>
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
+    </svg>
+  );
 }
 
 function Checkbox({ checked }: { checked: boolean }) {
   return (
     <span
       aria-hidden
-      className="mt-0.5 w-5 h-5 shrink-0 rounded-md flex items-center justify-center transition-all"
+      className="w-5 h-5 shrink-0 rounded-md flex items-center justify-center transition-colors"
       style={{
-        border: `1.5px solid ${checked ? "#6366f1" : "var(--text-muted)"}`,
-        background: checked ? "#6366f1" : "transparent",
+        border: `1.5px solid ${checked ? "var(--accent)" : "var(--border-strong)"}`,
+        background: checked ? "var(--accent)" : "transparent",
       }}
     >
-      {checked && (
-        <svg className="w-3.5 h-3.5" fill="none" stroke="#fff" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
-        </svg>
-      )}
+      {checked && <CheckIcon />}
     </span>
   );
 }
@@ -90,79 +70,96 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
     }
   };
 
-  const done = steps.filter((s) => progress.steps.includes(s.url)).length;
+  const doneFlags = steps.map((s) => progress.steps.includes(s.url));
+  const done = doneFlags.filter(Boolean).length;
   const pct = steps.length ? Math.round((done / steps.length) * 100) : 0;
 
   return (
     <>
       {/* Steps */}
-      <section className="mb-10">
+      <section className="mb-12">
         <div className="flex items-center justify-between gap-4 mb-3">
           <h2 className="text-lg font-semibold" style={{ color: "var(--text-primary)" }}>
-            Steps
+            The route
           </h2>
-          <span className="text-xs" style={{ color: "var(--text-muted)" }}>
+          <span className="text-xs tabular-nums" style={{ color: "var(--text-muted)" }}>
             {done} of {steps.length} done
           </span>
         </div>
         <div
-          className="h-1.5 rounded-full mb-5 overflow-hidden"
-          style={{ background: "var(--bg-hover)" }}
+          className="mb-8"
           role="progressbar"
           aria-valuenow={pct}
           aria-valuemin={0}
           aria-valuemax={100}
-          aria-label="Path progress"
+          aria-label={`Path progress: ${done} of ${steps.length} steps done`}
         >
-          <div
-            className="h-full rounded-full transition-all"
-            style={{ width: `${pct}%`, background: "linear-gradient(90deg, #6366f1, #8b5cf6)" }}
-          />
+          <RouteLine color={path.color} done={doneFlags} />
         </div>
 
-        <ol className="space-y-3">
+        <ol>
           {steps.map((step, i) => {
-            const checked = progress.steps.includes(step.url);
+            const checked = doneFlags[i];
+            const isLast = i === steps.length - 1;
+            const segmentDone = checked && (doneFlags[i + 1] ?? false);
             return (
-              <li
-                key={step.url}
-                className="flex gap-3 p-4 rounded-xl"
-                style={{
-                  background: "var(--bg-card)",
-                  border: `1px solid ${checked ? "rgba(99,102,241,0.4)" : "var(--border)"}`,
-                }}
-              >
+              <li key={step.url} className="relative flex gap-4 pb-6">
+                {/* The line down to the next stop */}
+                {!isLast && (
+                  <span
+                    aria-hidden
+                    className="absolute w-1 rounded-full"
+                    style={{
+                      left: 20,
+                      top: 34,
+                      bottom: -12,
+                      background: path.color,
+                      opacity: segmentDone ? 1 : 0.35,
+                    }}
+                  />
+                )}
+                {/* The stop: a 44px target around a 24px circle */}
                 <button
                   type="button"
                   onClick={() => toggleStep(step.url)}
                   aria-pressed={checked}
                   aria-label={`Mark step ${i + 1} as ${checked ? "not done" : "done"}`}
-                  className="self-start p-3 -m-3"
+                  className="relative w-11 h-11 shrink-0 flex items-center justify-center rounded-full"
                 >
-                  <Checkbox checked={checked} />
+                  <span
+                    className="w-6 h-6 rounded-full flex items-center justify-center transition-colors"
+                    style={{
+                      border: `3px solid ${path.color}`,
+                      background: checked ? path.color : "var(--bg-primary)",
+                    }}
+                  >
+                    {checked && <CheckIcon className="w-3 h-3" />}
+                  </span>
                 </button>
-                <div className="flex-1 min-w-0">
-                  <div className="text-xs font-semibold mb-1" style={{ color: "#818cf8" }}>
-                    Step {i + 1}
+
+                <div className="flex-1 min-w-0 pt-2">
+                  <div className="text-xs font-semibold mb-1 tabular-nums" style={{ color: "var(--text-muted)" }}>
+                    Stop {i + 1}
                   </div>
                   <a
                     href={step.resource.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-medium hover:underline break-words"
-                    style={{ color: "var(--text-primary)", opacity: checked ? 0.7 : 1 }}
+                    className="text-base font-semibold hover:underline break-words"
+                    style={{ color: "var(--text-primary)" }}
                   >
-                    {step.resource.title} ↗
+                    {step.resource.title}
+                    <span aria-hidden> ↗</span>
+                    <span className="sr-only"> (opens in a new tab)</span>
                   </a>
+                  <p className="text-sm mt-2 leading-relaxed" style={{ color: "var(--text-secondary)" }}>
+                    {step.focus}
+                  </p>
                   {step.resource.description && (
-                    <p className="text-xs mt-1 leading-relaxed" style={{ color: "var(--text-muted)" }}>
+                    <p className="text-xs mt-1.5 leading-relaxed" style={{ color: "var(--text-muted)" }}>
                       {step.resource.description}
                     </p>
                   )}
-                  <p className="text-sm mt-2 leading-relaxed" style={{ color: "var(--text-secondary)" }}>
-                    <strong style={{ color: "var(--text-primary)" }}>Focus: </strong>
-                    {step.focus}
-                  </p>
                 </div>
               </li>
             );
@@ -171,31 +168,34 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
       </section>
 
       {/* Project */}
-      <section className="mb-10">
+      <section className="mb-12">
         <h2 className="text-lg font-semibold mb-3" style={{ color: "var(--text-primary)" }}>
           Project
         </h2>
-        <div className="p-5 rounded-xl" style={{ background: "var(--bg-card)", border: "1px solid var(--border)" }}>
+        <div
+          className="p-5 rounded-xl"
+          style={{ background: "var(--bg-card)", border: "1px solid var(--border)", borderLeft: `4px solid ${path.color}` }}
+        >
           <p className="text-sm leading-relaxed mb-4" style={{ color: "var(--text-secondary)" }}>
             {path.project.brief}
           </p>
-          <div className="text-xs font-semibold mb-2 uppercase tracking-wide" style={{ color: "var(--text-muted)" }}>
+          <div className="text-xs font-semibold mb-1" style={{ color: "var(--text-muted)" }}>
             You&apos;re done when
           </div>
-          <ul className="space-y-2">
+          <ul>
             {path.project.checks.map((check, i) => {
-              const checked = progress.checks.includes(i);
+              const isChecked = progress.checks.includes(i);
               return (
                 <li key={check}>
                   <button
                     type="button"
                     onClick={() => toggleCheck(i)}
-                    aria-pressed={checked}
+                    aria-pressed={isChecked}
                     className="flex items-center gap-3 text-left text-sm w-full min-h-11 py-1"
-                    style={{ color: checked ? "var(--text-muted)" : "var(--text-secondary)" }}
+                    style={{ color: isChecked ? "var(--text-muted)" : "var(--text-secondary)" }}
                   >
-                    <Checkbox checked={checked} />
-                    <span className={checked ? "line-through" : ""}>{check}</span>
+                    <Checkbox checked={isChecked} />
+                    <span className={isChecked ? "line-through" : ""}>{check}</span>
                   </button>
                 </li>
               );
@@ -205,7 +205,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
       </section>
 
       {/* Tutor prompt */}
-      <section className="mb-10">
+      <section className="mb-12">
         <div className="flex items-center justify-between gap-4 mb-3">
           <h2 className="text-lg font-semibold" style={{ color: "var(--text-primary)" }}>
             Learn with an AI tutor
@@ -213,8 +213,10 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
           <button
             type="button"
             onClick={copyPrompt}
-            className="px-3 py-1.5 rounded-lg text-xs font-medium shrink-0"
-            style={{ background: "linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%)", color: "#fff" }}
+            className="px-4 min-h-11 rounded-lg text-sm font-medium shrink-0 transition-colors"
+            style={{ background: "var(--button-bg)", color: "var(--on-accent)" }}
+            onMouseEnter={(e) => (e.currentTarget.style.background = "var(--button-bg-hover)")}
+            onMouseLeave={(e) => (e.currentTarget.style.background = "var(--button-bg)")}
           >
             {copied ? "Copied ✓" : "Copy prompt"}
           </button>
