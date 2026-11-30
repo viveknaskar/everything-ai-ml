@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Sidebar from "@/components/Sidebar";
 import ResourceSection from "@/components/ResourceSection";
 import { sections } from "@/data/resources";
+import { paths } from "@/data/paths";
 import visitorCount from "@/data/visitor-count.json";
 
 export default function Home() {
@@ -106,10 +107,13 @@ export default function Home() {
                     <span style={{ color: "#8b5cf6" }}>◆</span>
                     <strong style={{ color: "var(--text-secondary)" }}>{totalResources}+</strong> curated resources
                   </span>
-                  <span className="flex items-center gap-1.5">
+                  <a
+                    href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/paths`}
+                    className="flex items-center gap-1.5 hover:underline"
+                  >
                     <span style={{ color: "#60a5fa" }}>◆</span>
-                    Beginner → Advanced learning paths
-                  </span>
+                    <strong style={{ color: "var(--text-secondary)" }}>{paths.length}</strong> guided learning paths →
+                  </a>
                   <span className="flex items-center gap-1.5">
                     <span style={{ color: "#f472b6" }}>◆</span>
                     <strong style={{ color: "var(--text-secondary)" }}>

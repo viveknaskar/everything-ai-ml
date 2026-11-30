@@ -5,7 +5,8 @@ import { useState, useCallback } from "react";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 interface HeaderProps {
-  onSearch: (query: string) => void;
+  /** When omitted (e.g. on the learning-path pages), the search box is hidden. */
+  onSearch?: (query: string) => void;
 }
 
 export default function Header({ onSearch }: HeaderProps) {
@@ -14,14 +15,14 @@ export default function Header({ onSearch }: HeaderProps) {
   const handleChange = useCallback(
     (e: React.ChangeEvent<HTMLInputElement>) => {
       setQuery(e.target.value);
-      onSearch(e.target.value);
+      onSearch?.(e.target.value);
     },
     [onSearch]
   );
 
   const clearSearch = () => {
     setQuery("");
-    onSearch("");
+    onSearch?.("");
   };
 
   return (
@@ -63,6 +64,7 @@ export default function Header({ onSearch }: HeaderProps) {
         </a>
 
         {/* Search */}
+        {onSearch ? (
         <div className="flex-1 max-w-xl relative">
           <div
             className="absolute inset-y-0 left-3 flex items-center pointer-events-none"
@@ -125,9 +127,33 @@ export default function Header({ onSearch }: HeaderProps) {
             </button>
           )}
         </div>
+        ) : (
+          <div className="flex-1" />
+        )}
 
         {/* Right links */}
         <div className="flex items-center gap-2 shrink-0 ml-auto">
+          <a
+            href={`${basePath}/paths`}
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium transition-all"
+            style={{
+              background: "var(--bg-card)",
+              border: "1px solid var(--border)",
+              color: "var(--text-secondary)",
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.borderColor = "var(--accent)";
+              e.currentTarget.style.color = "var(--text-primary)";
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.borderColor = "var(--border)";
+              e.currentTarget.style.color = "var(--text-secondary)";
+            }}
+          >
+            <span>🧭</span>
+            <span className="hidden sm:inline">Learning Paths</span>
+            <span className="sm:hidden">Paths</span>
+          </a>
           <a
             href="https://savvymonk.substack.com/"
             target="_blank"
