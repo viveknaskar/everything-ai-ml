@@ -161,7 +161,7 @@ export default function Header({ onSearch }: HeaderProps) {
             className="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium transition-all"
             style={{
               background:
-                "linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%)",
+                "linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%)",
               color: "#fff",
             }}
           >

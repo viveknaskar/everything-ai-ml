@@ -137,7 +137,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
                   onClick={() => toggleStep(step.url)}
                   aria-pressed={checked}
                   aria-label={`Mark step ${i + 1} as ${checked ? "not done" : "done"}`}
-                  className="self-start"
+                  className="self-start p-3 -m-3"
                 >
                   <Checkbox checked={checked} />
                 </button>
@@ -191,7 +191,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
                     type="button"
                     onClick={() => toggleCheck(i)}
                     aria-pressed={checked}
-                    className="flex gap-3 text-left text-sm w-full"
+                    className="flex items-center gap-3 text-left text-sm w-full min-h-11 py-1"
                     style={{ color: checked ? "var(--text-muted)" : "var(--text-secondary)" }}
                   >
                     <Checkbox checked={checked} />
@@ -214,7 +214,7 @@ export default function PathProgress({ path, steps }: { path: LearningPath; step
             type="button"
             onClick={copyPrompt}
             className="px-3 py-1.5 rounded-lg text-xs font-medium shrink-0"
-            style={{ background: "linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%)", color: "#fff" }}
+            style={{ background: "linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%)", color: "#fff" }}
           >
             {copied ? "Copied ✓" : "Copy prompt"}
           </button>

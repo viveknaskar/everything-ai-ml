@@ -12,11 +12,28 @@
   --accent-glow: rgba(99, 102, 241, 0.15);
   --text-primary: #e2e8f0;
   --text-secondary: #94a3b8;
-  --text-muted: #64748b;
+  /* 5.6:1 on --bg-card and 6.0:1 on --bg-primary (WCAG AA needs 4.5:1 for small text) */
+  --text-muted: #8291a7;
 }
 
 html {
   scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+  .hover\:-translate-y-0\.5:hover {
+    transform: none;
+  }
 }
 
 body {
