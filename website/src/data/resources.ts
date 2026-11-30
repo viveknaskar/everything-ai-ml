@@ -13,7 +13,6 @@ export interface SubSection {
 export interface Section {
   id: string;
   title: string;
-  icon: string;
   resources?: Resource[];
   subsections?: SubSection[];
 }
@@ -22,7 +21,6 @@ export const sections: Section[] = [
   {
     id: "key-concepts",
     title: "AI/ML Key Concepts",
-    icon: "🧠",
     resources: [
       { title: "Supervised Learning", url: "https://medium.com/@kodeinkgp/supervised-learning-a-comprehensive-guide-7032b34d5097", description: "Comprehensive guide to supervised learning algorithms and use cases" },
       { title: "Unsupervised Learning", url: "https://cloud.google.com/discover/what-is-unsupervised-learning", description: "Google Cloud's explainer on unsupervised learning techniques" },
@@ -52,7 +50,6 @@ export const sections: Section[] = [
   {
     id: "building-blocks",
     title: "AI/ML Building Blocks",
-    icon: "🔧",
     resources: [
       { title: "Mathematics for Machine Learning (UC Berkeley)", url: "https://gwthomas.github.io/docs/math4ml.pdf", description: "UC Berkeley lecture notes covering the math foundations for ML" },
       { title: "Linear Algebra for ML – MIT OpenCourseWare", url: "https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/", description: "MIT's full linear algebra course, free and self-paced" },
@@ -71,7 +68,6 @@ export const sections: Section[] = [
   {
     id: "roadmap",
     title: "AI/ML Roadmap",
-    icon: "🗺️",
     subsections: [
       {
         heading: "1. Learn Python and Core Libraries",
@@ -139,7 +135,6 @@ export const sections: Section[] = [
   {
     id: "genai-general",
     title: "Generative AI – General",
-    icon: "✨",
     subsections: [
       {
         heading: "Recommended Talks",
@@ -179,7 +174,6 @@ export const sections: Section[] = [
   {
     id: "genai-advanced",
     title: "Generative AI – Advanced",
-    icon: "🚀",
     subsections: [
       {
         heading: "Gemini",
@@ -207,7 +201,6 @@ export const sections: Section[] = [
   {
     id: "prompt-engineering",
     title: "Prompt Engineering",
-    icon: "💬",
     resources: [
       { title: "Prompt Engineering Guide", url: "https://www.promptingguide.ai/", description: "Comprehensive guide to prompt engineering techniques" },
       { title: "Prompt Engineering – OpenAI API", url: "https://platform.openai.com/docs/guides/prompt-engineering", description: "OpenAI's official guide to prompt engineering techniques" },
@@ -227,7 +220,6 @@ export const sections: Section[] = [
   {
     id: "rag",
     title: "RAG (Retrieval-Augmented Generation)",
-    icon: "🔍",
     resources: [
       { title: "Building and Evaluating Advanced RAG Applications – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/", description: "DeepLearning.AI short course on building and evaluating RAG systems" },
       { title: "Knowledge Graphs for RAG – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/knowledge-graphs-rag/", description: "DeepLearning.AI short course on combining knowledge graphs with RAG" },
@@ -237,7 +229,6 @@ export const sections: Section[] = [
   {
     id: "fine-tuning",
     title: "Fine-tuning",
-    icon: "⚙️",
     resources: [
       { title: "Finetuning Large Language Models – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/finetuning-large-language-models/", description: "DeepLearning.AI short course on fine-tuning LLMs" },
       { title: "Generative AI Advanced Fine-Tuning for LLMs – Coursera (IBM)", url: "https://www.coursera.org/learn/generative-ai-advanced-fine-tuning-for-llms", description: "IBM's Coursera course on advanced LLM fine-tuning techniques" },
@@ -247,7 +238,6 @@ export const sections: Section[] = [
   {
     id: "frameworks",
     title: "Frameworks",
-    icon: "🛠️",
     subsections: [
       {
         heading: "LangChain",
@@ -295,7 +285,6 @@ export const sections: Section[] = [
   {
     id: "agentic-ai",
     title: "Agentic AI",
-    icon: "🤖",
     resources: [
       { title: "Agent QA – Self-Improving QA Agent", url: "https://github.com/vostride/agent-qa", description: "Runs natural-language web and mobile tests with persistent memory and UI-change adaptation", badge: "NEW" },
       { title: "Zero – Open-Source Coding Agent", url: "https://github.com/gitlawb/zero", description: "The coding agent that answers to you, your model, your machine, your rules", badge: "NEW" },
@@ -334,7 +323,6 @@ export const sections: Section[] = [
   {
     id: "automation",
     title: "Workflow Automation with n8n",
-    icon: "⚙️",
     resources: [
       { title: "Build Your First Workflow – n8n Docs", url: "https://docs.n8n.io/build-your-first-workflow", description: "Official step-by-step tutorial for creating a first n8n workflow and learning its key concepts", badge: "NEW" },
       { title: "Understand n8n's Data Structure – n8n Docs", url: "https://docs.n8n.io/build/work-with-data/understand-n8ns-data-structure", description: "How n8n passes data between nodes as arrays of items, and how that data flows through a workflow", badge: "NEW" },
@@ -353,7 +341,6 @@ export const sections: Section[] = [
   {
     id: "mlops",
     title: "MLOps and GenAIOps",
-    icon: "⚡",
     resources: [
       { title: "MLOps for Generative AI – Google Cloud Skill Boost", url: "https://www.cloudskillsboost.google/course_templates/927", description: "Google Cloud Skills Boost course on MLOps for generative AI" },
       { title: "GenAIOps: Operationalize Generative AI (YouTube)", url: "https://www.youtube.com/watch?v=UfUoG_Ijgq4", description: "Video overview of operationalizing generative AI systems" },
@@ -365,7 +352,6 @@ export const sections: Section[] = [
   {
     id: "security",
     title: "Security",
-    icon: "🔒",
     resources: [
       { title: "OWASP Top 10 for Large Language Model Applications", url: "https://owasp.org/www-project-top-10-for-large-language-model-applications/", description: "OWASP's list of the top 10 security risks for LLM applications" },
       { title: "Google's Secure AI Framework (SAIF)", url: "https://safety.google/cybersecurity-advancements/saif/", description: "Google's framework for building AI systems securely" },
@@ -376,7 +362,6 @@ export const sections: Section[] = [
   {
     id: "google-cloud",
     title: "Google Cloud AI and ML",
-    icon: "☁️",
     subsections: [
       {
         heading: "Learning Paths on Cloud Skills Boost",
@@ -396,7 +381,6 @@ export const sections: Section[] = [
   {
     id: "cost-optimization",
     title: "AI Cost Optimization",
-    icon: "💰",
     resources: [
       { title: "Three Proven Strategies for Optimizing AI Costs – Google Cloud", url: "https://cloud.google.com/transform/three-proven-strategies-for-optimizing-ai-costs", description: "Google Cloud blog on strategies to reduce AI costs" },
       { title: "Reduce Cost and Improve Your AI Workloads – Google Cloud", url: "https://cloud.google.com/blog/products/ai-machine-learning/reduce-cost-and-improve-your-ai-workloads", description: "Google Cloud blog on optimizing AI workload cost and performance" },
@@ -406,7 +390,6 @@ export const sections: Section[] = [
   {
     id: "adopting-genai",
     title: "Adopting GenAI in Organizations",
-    icon: "🏢",
     resources: [
       { title: "Generative AI for Executives and Business Leaders Specialization – Coursera (IBM)", url: "https://www.coursera.org/specializations/generative-ai-for-executives-and-business-leaders", description: "Coursera specialization on generative AI strategy for executives" },
       { title: "GenAI for Execs & Business Leaders: Integration Strategy – Coursera", url: "https://www.coursera.org/learn/generative-ai-for-executives-and-business-leaders-integration-strategy", description: "Coursera course on integrating generative AI into business strategy" },
@@ -417,7 +400,6 @@ export const sections: Section[] = [
   {
     id: "ai-productivity",
     title: "AI Tools for Productivity",
-    icon: "⚡",
     resources: [
       { title: "Maximize Productivity with AI Tools – Coursera (Google)", url: "https://www.coursera.org/learn/google-maximize-productivity-with-ai-tools", description: "Google's Coursera course on using AI tools to boost productivity" },
       { title: "Google AI Professional Certificate – Coursera", url: "https://www.coursera.org/professional-certificates/google-ai", description: "Google's professional certificate covering practical AI skills" },
@@ -436,7 +418,6 @@ export const sections: Section[] = [
   {
     id: "quantum",
     title: "Quantum Computing and PQC",
-    icon: "⚛️",
     resources: [
       { title: "Introduction to Post-Quantum Cryptography – edX (UMBC)", url: "https://www.edx.org/learn/computer-science/university-system-of-maryland-introduction-to-post-quantum-cryptography", description: "University of Maryland's edX course on post-quantum cryptography" },
       { title: "Practical Introduction to Quantum-Safe Cryptography – IBM Quantum", url: "https://learning.quantum.ibm.com/course/practical-introduction-to-quantum-safe-cryptography/quantum-safe-cryptography", description: "IBM Quantum's course on quantum-safe cryptography" },
@@ -445,7 +426,6 @@ export const sections: Section[] = [
   {
     id: "ai-sdlc",
     title: "AI Augmented SDLC",
-    icon: "💻",
     resources: [
       { title: "Generative AI for Software Development Specialization – DeepLearning.AI", url: "https://www.deeplearning.ai/courses/generative-ai-for-software-development/", description: "DeepLearning.AI specialization on using generative AI in software development" },
       { title: "AI-Powered Software Development – Coursera", url: "https://www.coursera.org/specializations/ai-powered-software-development-certification", description: "Coursera specialization on AI-powered software development practices" },
@@ -457,7 +437,6 @@ export const sections: Section[] = [
   {
     id: "web-dev",
     title: "Web Development Basics",
-    icon: "🌐",
     resources: [
       { title: "Your First Website – MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website", description: "MDN's beginner module: gather assets, write the HTML, CSS and JavaScript for a simple page, then publish it online", badge: "NEW" },
       { title: "Foundations – The Odin Project", url: "https://www.theodinproject.com/paths/foundations/courses/foundations", description: "Free, community-run foundations course for aspiring web developers, learning together through hands-on projects", badge: "NEW" },
@@ -467,7 +446,6 @@ export const sections: Section[] = [
   {
     id: "innovations",
     title: "Coming Innovations in LLMs",
-    icon: "🔮",
     resources: [
       { title: "Google DeepMind Blog", url: "https://deepmind.google/discover/blog/", description: "Latest research and announcements from Google DeepMind" },
     ],
@@ -475,7 +453,6 @@ export const sections: Section[] = [
   {
     id: "release-notes",
     title: "Release Notes",
-    icon: "📰",
     resources: [
       { title: "ChatGPT Release Notes – OpenAI", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", description: "Official log of new ChatGPT features and changes", badge: "NEW" },
       { title: "Claude Release Notes – Anthropic", url: "https://support.claude.com/en/articles/12138966-release-notes", description: "Official log of new features and changes across the Claude apps", badge: "NEW" },
@@ -486,7 +463,6 @@ export const sections: Section[] = [
   {
     id: "courses",
     title: "Courses",
-    icon: "🎓",
     resources: [
       { title: "Machine Learning by Andrew Ng (Coursera)", url: "https://www.coursera.org/learn/machine-learning", description: "Andrew Ng's foundational machine learning course on Coursera" },
       { title: "AI For Everyone by Andrew Ng (Coursera)", url: "https://www.coursera.org/learn/ai-for-everyone", description: "Andrew Ng's non-technical introduction to AI for business" },
@@ -505,7 +481,6 @@ export const sections: Section[] = [
   {
     id: "certifications",
     title: "Certifications",
-    icon: "🏆",
     resources: [
       { title: "AWS Certified Machine Learning Engineer – Associate", url: "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/", description: "AWS certification validating machine learning engineering skills" },
       { title: "AWS Certified AI Practitioner – Skill Builder", url: "https://skillbuilder.aws/", description: "AWS certification covering foundational AI and ML knowledge" },
@@ -516,7 +491,6 @@ export const sections: Section[] = [
   {
     id: "books",
     title: "Books",
-    icon: "📚",
     resources: [
       { title: "Hands-On Large Language Models – Jay Alammar & Maarten Grootendorst", url: "https://www.amazon.com/Hands-Large-Language-Models-Understanding/dp/1098150961", description: "GitHub notebooks available" },
       { title: "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow", url: "https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/", description: "Practical guide to ML and deep learning with popular Python libraries" },
@@ -531,7 +505,6 @@ export const sections: Section[] = [
   {
     id: "papers",
     title: "Must-Read Research Papers",
-    icon: "📄",
     resources: [
       { title: "Attention Is All You Need (Google)", url: "https://arxiv.org/pdf/1706.03762", description: "The paper that introduced the Transformer architecture" },
       { title: "Language Models are Few-Shot Learners – GPT-3 (OpenAI)", url: "https://arxiv.org/abs/2005.14165", description: "Introduces GPT-3, a 175B parameter model demonstrating strong few-shot learning across NLP tasks" },
@@ -556,7 +529,6 @@ export const sections: Section[] = [
   {
     id: "tools-frameworks",
     title: "Tools and Frameworks",
-    icon: "🔨",
     resources: [
       { title: "PyTorch", url: "https://www.youtube.com/watch?v=V_xro1bcAuA", description: "Video introduction to the PyTorch deep learning framework" },
       { title: "TensorFlow", url: "https://www.youtube.com/watch?v=tPYj3fFJGjk", description: "Video introduction to the TensorFlow deep learning framework" },
@@ -577,7 +549,6 @@ export const sections: Section[] = [
   {
     id: "youtube",
     title: "YouTube Channels",
-    icon: "▶️",
     resources: [
       { title: "Stanford Online", url: "https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU", description: "Stanford's YouTube channel featuring AI and ML lecture series" },
       { title: "Andrej Karpathy", url: "https://www.youtube.com/watch?v=VMj-3S1tku0&list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ", description: "Andrej Karpathy's channel on deep learning and LLMs from scratch" },
@@ -589,7 +560,6 @@ export const sections: Section[] = [
   {
     id: "research-blogs",
     title: "Research Blogs",
-    icon: "🔬",
     resources: [
       { title: "OpenAI Blog", url: "https://openai.com/news/", description: "Official news and research updates from OpenAI" },
       { title: "Google DeepMind", url: "https://deepmind.google/discover/blog/", description: "Official blog covering DeepMind's research and announcements" },
@@ -603,7 +573,6 @@ export const sections: Section[] = [
   {
     id: "applied-blogs",
     title: "Applied AI/ML Blogs",
-    icon: "📝",
     resources: [
       { title: "Everything You Need To Know About AI Agent Engineering, In Brief", url: "https://thedeveloperstory.com/2026/06/24/everything-you-need-to-know-about-ai-agent-engineering-in-brief/", description: "Explains how Context, Memory, and Harness Engineering differ for AI agents, through one simple analogy" },
       { title: "AWS Machine Learning Blog", url: "https://aws.amazon.com/blogs/machine-learning/", description: "AWS's blog on applied machine learning and ML services" },
@@ -618,7 +587,6 @@ export const sections: Section[] = [
   {
     id: "communities",
     title: "Communities",
-    icon: "👥",
     resources: [
       { title: "r/LearnMachineLearning", url: "https://www.reddit.com/r/learnmachinelearning/", description: "Reddit community for people learning machine learning" },
       { title: "Chip Huyen MLOps Discord", url: "https://discord.com/invite/dzh728c5t3", description: "Discord community focused on MLOps discussions" },
@@ -628,7 +596,6 @@ export const sections: Section[] = [
   {
     id: "practice",
     title: "Practice Problems",
-    icon: "🏋️",
     subsections: [
       {
         heading: "Easy",
@@ -660,7 +627,6 @@ export const sections: Section[] = [
   {
     id: "interview",
     title: "Interview Preparation",
-    icon: "🎯",
     resources: [
       { title: "Introduction to Machine Learning Interviews – Chip Huyen", url: "https://huyenchip.com/ml-interviews-book/", description: "Chip Huyen's free book preparing candidates for ML interviews" },
       { title: "ML Interviews MVP – GitHub", url: "https://github.com/khangich/machine-learning-interview", description: "Curated GitHub repo of resources for ML interview preparation" },

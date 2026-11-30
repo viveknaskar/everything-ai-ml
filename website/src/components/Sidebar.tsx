@@ -62,7 +62,6 @@ export default function Sidebar() {
             }
           }}
         >
-          <span className="text-base leading-none">{section.icon}</span>
           <span className="truncate">{section.title}</span>
         </a>
       ))}

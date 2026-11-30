@@ -144,7 +144,6 @@ export default function Header({ onSearch }: HeaderProps) {
               e.currentTarget.style.color = "var(--text-secondary)";
             }}
           >
-            <span>🧭</span>
             <span className="hidden sm:inline">Learning paths</span>
             <span className="sm:hidden">Paths</span>
           </a>
@@ -158,7 +157,7 @@ export default function Header({ onSearch }: HeaderProps) {
               color: "var(--on-accent)",
             }}
           >
-            <span>📬</span> Newsletter
+            Newsletter
           </a>
           <a
             href="https://github.com/viveknaskar/everything-ai-ml"

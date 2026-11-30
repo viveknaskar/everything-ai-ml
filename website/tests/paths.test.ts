@@ -45,7 +45,7 @@ describe("learning paths data", () => {
 
   it("gives every path its content", () => {
     for (const p of paths) {
-      for (const field of [p.title, p.icon, p.question, p.summary, p.project.brief, p.tutorPrompt])
+      for (const field of [p.title, p.question, p.summary, p.project.brief, p.tutorPrompt])
         expect(field.trim(), p.id).not.toBe("");
       expect(p.steps.length, p.id).toBeGreaterThanOrEqual(3);
       expect(p.project.checks.length, p.id).toBeGreaterThan(0);

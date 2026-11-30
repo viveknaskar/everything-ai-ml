@@ -17,10 +17,9 @@ describe("resources data", () => {
     for (const id of ids) expect(id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
   });
 
-  it("gives every section a title, icon, and some content", () => {
+  it("gives every section a title and some content", () => {
     for (const s of sections) {
       expect(s.title.trim(), s.id).not.toBe("");
-      expect(s.icon.trim(), s.id).not.toBe("");
       const count =
         (s.resources?.length ?? 0) +
         (s.subsections?.reduce((n, sub) => n + sub.resources.length, 0) ?? 0);

@@ -16,7 +16,6 @@ export interface PathStep {
 export interface LearningPath {
   id: string;
   title: string;
-  icon: string;
   /**
    * The path's route-line colour, used for its line, stops and markers.
    * Must stay at 3:1 or more against both themes' backgrounds
@@ -44,7 +43,6 @@ export const paths: LearningPath[] = [
   {
     id: "how-llms-work",
     title: "Understand how LLMs work",
-    icon: "🧠",
     color: "#3b72e8",
     question: "What is actually happening when a chatbot answers me?",
     summary:
@@ -95,7 +93,6 @@ export const paths: LearningPath[] = [
   {
     id: "prompting",
     title: "Write prompts you can rely on",
-    icon: "✍️",
     color: "#d9661a",
     question: "Why do I get great answers sometimes and useless ones other times?",
     summary:
@@ -145,7 +142,6 @@ export const paths: LearningPath[] = [
   {
     id: "everyday-ai",
     title: "Use AI assistants for everyday work",
-    icon: "💼",
     color: "#0d9488",
     question: "Which AI features are actually worth using in my day-to-day work?",
     summary:
@@ -190,7 +186,6 @@ export const paths: LearningPath[] = [
   {
     id: "research",
     title: "Research with AI and check the sources",
-    icon: "🔎",
     color: "#ad7d00",
     question: "How do I use AI to research something without being fooled?",
     summary:
@@ -246,7 +241,6 @@ export const paths: LearningPath[] = [
   {
     id: "data-analysis",
     title: "Analyze data with Python and AI",
-    icon: "📊",
     color: "#2f9e44",
     question: "Can I trust the numbers when AI analyzes my spreadsheet?",
     summary:
@@ -290,7 +284,6 @@ export const paths: LearningPath[] = [
   {
     id: "n8n-automation",
     title: "Automate your work with n8n",
-    icon: "⚙️",
     color: "#e5484d",
     question: "Can I automate the repetitive parts of my job without writing much code?",
     summary:
@@ -351,7 +344,6 @@ export const paths: LearningPath[] = [
   {
     id: "local-models",
     title: "Run AI models on your own computer",
-    icon: "💻",
     color: "#a5704a",
     question: "Can I use AI without sending my data to the cloud?",
     summary:
@@ -395,7 +387,6 @@ export const paths: LearningPath[] = [
   {
     id: "first-agent",
     title: "Build your first AI agent",
-    icon: "🤖",
     color: "#6e56cf",
     question: "How do I build an agent that does a real task without going off the rails?",
     summary:
@@ -453,7 +444,6 @@ export const paths: LearningPath[] = [
   {
     id: "web-dev",
     title: "Build and publish your first website",
-    icon: "🌐",
     color: "#0891b2",
     question: "How do I get my own page on the internet, and understand how it works?",
     summary:
@@ -498,7 +488,6 @@ export const paths: LearningPath[] = [
   {
     id: "code-with-agents",
     title: "Code with AI coding agents",
-    icon: "🛠️",
     color: "#d6409f",
     question: "How do I get a coding agent to do real work in my codebase?",
     summary:
