@@ -200,6 +200,11 @@ export const paths: LearningPath[] = [
           "Read the search and deep research sections. Note when each one is worth the extra time, and what it cites.",
       },
       {
+        url: "https://support.google.com/gemininotebook/answer/16179559?hl=en",
+        focus:
+          "Optional: when you already have the documents, ask questions of them in a notebook instead of the open web. Click a few citations to check each quote says what the answer claims.",
+      },
+      {
         url: "https://www.youtube.com/watch?v=EWvNQjAaOHw",
         focus:
           "Watch how Karpathy uses search and deep research, and how he double-checks what comes back.",
