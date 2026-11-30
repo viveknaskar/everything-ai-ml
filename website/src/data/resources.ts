@@ -28,6 +28,7 @@ export const sections: Section[] = [
       { title: "Unsupervised Learning", url: "https://cloud.google.com/discover/what-is-unsupervised-learning", description: "Google Cloud's explainer on unsupervised learning techniques" },
       { title: "Reinforcement Learning", url: "https://spinningup.openai.com/en/latest/user/introduction.html", description: "OpenAI Spinning Up's introduction to reinforcement learning concepts" },
       { title: "Deep Learning", url: "https://www.datacamp.com/tutorial/tutorial-deep-learning-tutorial", description: "DataCamp tutorial covering deep learning fundamentals" },
+      { title: "Neural Networks Series – 3Blue1Brown", url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi", description: "Grant Sanderson's animated series that builds intuition from neural network basics, gradient descent and backpropagation to LLMs, transformers, attention and how LLMs store facts", badge: "NEW" },
       { title: "Natural Language Processing (NLP)", url: "https://medium.com/@ageitgey/natural-language-processing-is-fun-9a0bff37854e", description: "Beginner-friendly introduction to natural language processing" },
       { title: "Computer Vision", url: "https://www.geeksforgeeks.org/computer-vision/", description: "GeeksforGeeks overview of computer vision fundamentals" },
       { title: "Generative Adversarial Networks (GANs)", url: "https://aws.amazon.com/what-is/gan/", description: "AWS explainer on how generative adversarial networks work" },

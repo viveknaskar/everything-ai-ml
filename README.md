@@ -51,6 +51,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Unsupervised Learning](https://cloud.google.com/discover/what-is-unsupervised-learning) — Google Cloud's explainer on unsupervised learning techniques
 - [Reinforcement Learning](https://spinningup.openai.com/en/latest/user/introduction.html) — OpenAI Spinning Up's introduction to reinforcement learning concepts
 - [Deep Learning](https://www.datacamp.com/tutorial/tutorial-deep-learning-tutorial) — DataCamp tutorial covering deep learning fundamentals
+- [Neural Networks Series – 3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) — Grant Sanderson's animated series that builds intuition from neural network basics, gradient descent and backpropagation to LLMs, transformers, attention and how LLMs store facts
 - [Natural Language Processing (NLP)](https://medium.com/@ageitgey/natural-language-processing-is-fun-9a0bff37854e) — Beginner-friendly introduction to natural language processing
 - [Computer Vision](https://www.geeksforgeeks.org/computer-vision/) — GeeksforGeeks overview of computer vision fundamentals
 - [Generative Adversarial Networks (GANs)](https://aws.amazon.com/what-is/gan/) — AWS explainer on how generative adversarial networks work
