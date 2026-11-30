@@ -22,6 +22,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Fine-tuning](#fine-tuning)
 - [Frameworks](#frameworks)
 - [Agentic AI](#agentic-ai)
+- [Workflow Automation with n8n](#workflow-automation-with-n8n)
 - [MLOps and GenAIOps](#mlops-and-genaiops)
 - [Security](#security)
 - [Google Cloud AI and ML](#google-cloud-ai-and-ml)
@@ -30,7 +31,9 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [AI Tools for Productivity](#ai-tools-for-productivity)
 - [Quantum Computing and PQC](#quantum-computing-and-pqc)
 - [AI Augmented SDLC](#ai-augmented-sdlc)
+- [Web Development Basics](#web-development-basics)
 - [Coming Innovations in LLMs](#coming-innovations-in-llms)
+- [Release Notes](#release-notes)
 - [Courses](#courses)
 - [Certifications](#certifications)
 - [Books](#books)
@@ -143,6 +146,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 
 - [Andrej Karpathy – How I Use LLMs](https://www.youtube.com/watch?v=EWvNQjAaOHw) — Andrej Karpathy's walkthrough of his personal LLM workflow
 - [Andrej Karpathy – Intro to Large Language Models (1hr)](https://www.youtube.com/watch?v=zjkBMFhNj_g) — Andrej Karpathy's hour-long introduction to large language models
+- [Andrej Karpathy – Deep Dive into LLMs like ChatGPT (3.5hr)](https://www.youtube.com/watch?v=7xTGNNLPyMI) — General-audience deep dive into the full LLM training stack, how to think about a model's 'psychology', and how to get the best out of LLMs in practice; the follow-up to his Intro to LLMs talk
 
 **Visual Explainers:**
 
@@ -273,6 +277,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [AI Agents Series – FuturMinds (YouTube Playlist)](https://www.youtube.com/playlist?list=PL51gEhIbWzJESLuGJUGkG2VZzrPO0H0Rc) — YouTube playlist covering AI agent concepts and tutorials
 - [AI Agents for Beginners – Microsoft](https://github.com/microsoft/ai-agents-for-beginners) — Free MIT course from Microsoft with 18 lessons, each with text, code and a short video, covering agent design patterns (tool use, planning, multi-agent, metacognition), agentic RAG, MCP and A2A, context engineering, memory, computer use, security and production deployment
 - [AI Agents Course – Hugging Face](https://huggingface.co/learn/agents-course/en/unit0/introduction) — Free Hugging Face course on agent fundamentals and building agents with smolagents, LlamaIndex and LangGraph, with use-case assignments, a final challenge, bonus units on function-calling fine-tuning and agent observability, and an optional certificate
+- [Building Effective AI Agents – Anthropic](https://www.anthropic.com/research/building-effective-agents) — Anthropic's practical guide to agent design, from simple composable workflow patterns to fully autonomous agents, and when the extra complexity is worth it
 - [Evaluating AI Agents – DeepLearning.AI](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) — DeepLearning.AI short course on evaluating AI agent performance
 - [AI Agent Node – n8n Docs](https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent) — Reference for building an AI agent in n8n workflows: connect a chat model and tool sub-nodes (including MCP servers) and the LangChain-based agent decides which tools to call; links to templates and common issues
 - [How to Debug AI Agent Failures – n8n Blog](https://blog.n8n.io/how-to-debug-failures-or-missteps-in-ai-agent-behavior/) — Three-level approach to debugging agents that fail silently or hallucinate: tag and filter executions, trace the decision chain from input to output, then tweak LLM parameters or compare models; also covers when to move from debugging to evaluation
@@ -287,6 +292,19 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Orbi – Open-Source Coding Agent for GitHub Issues](https://github.com/orbi-build/orbi) — Self-hostable (AGPL-3.0) agent that implements labeled GitHub Issues in isolated worktrees, runs tests, opens PRs, and merges after a separate AI review
 - [deed.page – Hosting for AI Coding Agents](https://deed.page) — Lets an agent publish the HTML it builds to a public HTTPS link with one HTTP PUT or a remote MCP server, then update or delete it later with the owner token; MIT agent skill for Claude Code, Codex, Cursor and others
 - [Oh My Android – Android Emulator Control Panel with MCP Server](https://github.com/ateymoori/oh-my-android) — Free macOS app and built-in MCP server (18 tools) that lets Claude Code, Codex and Cursor see and drive the Android Emulator
+
+---
+
+## Workflow Automation with n8n
+
+- [Build Your First Workflow – n8n Docs](https://docs.n8n.io/build-your-first-workflow) — Official step-by-step tutorial for creating a first n8n workflow and learning its key concepts
+- [Understand n8n's Data Structure – n8n Docs](https://docs.n8n.io/build/work-with-data/understand-n8ns-data-structure) — How n8n passes data between nodes as arrays of items, and how that data flows through a workflow
+- [Expressions versus Data Nodes – n8n Docs](https://docs.n8n.io/build/work-with-data/expressions-versus-data-nodes) — When to transform data with expressions, the Code node, the AI Transform node or dedicated data nodes
+- [HTTP Request Node – n8n Docs](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest) — Reference for calling any REST API from a workflow, including services without a built-in n8n node
+- [Handle Errors Gracefully – n8n Docs](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully) — Set up an error workflow, see what data it receives, and fail a run on purpose with the Stop and Error node
+- [Human-in-the-Loop for Tools – n8n Docs](https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools) — Require human approval before an AI Agent runs specific tools, such as sending email or changing records
+- [Self-Hosted AI Starter Kit – n8n Docs](https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit) — n8n's curated self-hosted bundle of n8n and local AI components for building private AI workflows quickly
+- [API Versioning Strategies for Stable Workflows – n8n Blog](https://blog.n8n.io/api-versioning-strategies/) — Compares URI, header and date-based API versioning, and how to handle a provider's deprecation without breaking integrations
 
 ---
 
@@ -351,6 +369,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [ChatGPT Capabilities Overview – OpenAI Help Center](https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview) — OpenAI's overview of what ChatGPT can do: web search, deep research, image and file input, data analysis, voice mode, memory, projects, scheduled tasks and custom GPTs, noting which depend on your plan
 - [Data Analysis with ChatGPT – OpenAI Help Center](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt) — OpenAI's guide to analyzing uploaded spreadsheets and files in ChatGPT: preparing data, building tables and interactive charts, reviewing the Python code behind results, plus file limits and sandbox constraints
 - [Turn a Forecast Spreadsheet into a Planning Tool – ChatGPT Work (YouTube)](https://www.youtube.com/watch?v=TryfaGZwvIE) — 2-minute OpenAI demo of turning a forecast spreadsheet into an interactive scenario-planning dashboard with ChatGPT Work, without writing code
+- [SIFT: The Four Moves – Mike Caulfield](https://hapgood.us/2019/06/19/sift-the-four-moves/) — Simple method for checking information online: Stop, Investigate the source, Find better coverage, Trace claims to their origin; useful for verifying AI-generated answers
 
 ---
 
@@ -367,12 +386,30 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [AI-Powered Software Development – Coursera](https://www.coursera.org/specializations/ai-powered-software-development-certification) — Coursera specialization on AI-powered software development practices
 - [GitHub Copilot Fundamentals – Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/copilot/) — Microsoft Learn path covering GitHub Copilot fundamentals
 - [Learn 99% of Claude Code in One Video – Tech With Tim](https://www.youtube.com/watch?v=3TwbE7gv6qo) — 48-minute walkthrough of setting up and using Claude Code well: models and effort, permission and plan modes, CLAUDE.md, memory, settings, skills, subagents, MCP, hooks, plugins, context management, parallel sessions and code review
+- [Best Practices for Claude Code – Claude Code Docs](https://code.claude.com/docs/en/best-practices) — Official guide to steering Claude Code: telling it what it can't see, giving it checks to run, enforcing must-follow rules, steering sessions and letting it run unattended
+
+---
+
+## Web Development Basics
+
+- [Your First Website – MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website) — MDN's beginner module: gather assets, write the HTML, CSS and JavaScript for a simple page, then publish it online
+- [Foundations – The Odin Project](https://www.theodinproject.com/paths/foundations/courses/foundations) — Free, community-run foundations course for aspiring web developers, learning together through hands-on projects
+- [Web Development for Beginners – Microsoft](https://github.com/microsoft/Web-Dev-For-Beginners) — Free MIT 12-week, 24-lesson course from Microsoft teaching JavaScript, HTML and CSS through projects like a typing game, browser extension, space game and banking app
 
 ---
 
 ## Coming Innovations in LLMs
 
 - [Google DeepMind Blog](https://deepmind.google/discover/blog/) — Latest research and announcements from Google DeepMind
+
+---
+
+## Release Notes
+
+- [ChatGPT Release Notes – OpenAI](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — Official log of new ChatGPT features and changes
+- [Claude Release Notes – Anthropic](https://support.claude.com/en/articles/12138966-release-notes) — Official log of new features and changes across the Claude apps
+- [Gemini Apps Release Notes – Google](https://gemini.google/release-notes/) — Official log of updates to the Gemini apps, including new capabilities and wider access
+- [n8n Changelog – n8n Docs](https://docs.n8n.io/changelog) — Curated summary of the most important new n8n features as they roll out
 
 ---
 
@@ -388,6 +425,8 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [NLP with Deep Learning – Stanford CS224n](https://www.youtube.com/watch?v=rmVRLeJRkl4&list=PLoROMvodv4rMFqRtEuo6SGjY4XbRIVRd4) — Stanford's CS224n course on deep learning for NLP
 - [Practical Deep Learning for Coders – fast.ai](https://course.fast.ai/) — fast.ai's hands-on deep learning course for coders
 - [CV, LLM, VLM Courses – PixelBank](https://pixelbank.dev) — PixelBank's course collection on CV, LLMs, and VLMs
+- [Generative AI for Beginners – Microsoft](https://github.com/microsoft/generative-ai-for-beginners) — Free MIT course from Microsoft with 21 lessons on building generative AI apps: prompting, chat and search apps, function calling, RAG and vector databases, AI agents, fine-tuning and security
+- [Data Science for Beginners – Microsoft](https://github.com/microsoft/Data-Science-For-Beginners) — Free MIT 10-week, 20-lesson course from Microsoft covering data ethics, statistics, relational and NoSQL data, Python, data preparation, visualization and the data science lifecycle
 
 ---
 
@@ -445,6 +484,9 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Can I Run AI?](https://www.canirun.ai/) — Check if your hardware can run AI models locally
 - [Ollama Quickstart](https://docs.ollama.com/quickstart) — Official guide to running open models locally or in Ollama Cloud on macOS, Windows and Linux, connecting them to Claude Code, Codex and OpenCode with ollama launch, and calling the API from your own apps
 - [Tool Calling – Ollama Docs](https://docs.ollama.com/capabilities/tool-calling) — Official guide to function calling with Ollama models in Python, JavaScript and cURL: single and parallel tool calls, multi-turn agent loops, streaming with tools, and passing Python functions directly as tools
+- [Learn Local AI in 30 Minutes – Dave Ebbelaar (YouTube)](https://www.youtube.com/watch?v=OSnAd5SuT_k) — 30-minute follow-along on running LLMs locally with Ollama, how local models work, the Ollama API, and building a local chat app
+- [Local AI Chat App: Written Walkthrough – Datalumina](https://learn.datalumina.com/docs/local-chat) — Written guide to the video: run models with Ollama, learn what makes them fast, then connect them to a desktop app with a ChatGPT-style chat and a coding agent
+- [local-chat – Dave Ebbelaar](https://github.com/daveebbelaar/local-chat) — Code for the walkthrough: a local ChatGPT and Claude Code-style desktop app built with Tauri, Ollama and the Pi coding agent that runs fully on your computer
 
 ---
 

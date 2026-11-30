@@ -146,6 +146,7 @@ export const sections: Section[] = [
         resources: [
           { title: "Andrej Karpathy – How I Use LLMs", url: "https://www.youtube.com/watch?v=EWvNQjAaOHw", description: "Andrej Karpathy's walkthrough of his personal LLM workflow" },
           { title: "Andrej Karpathy – Intro to Large Language Models (1hr)", url: "https://www.youtube.com/watch?v=zjkBMFhNj_g", description: "Andrej Karpathy's hour-long introduction to large language models" },
+          { title: "Andrej Karpathy – Deep Dive into LLMs like ChatGPT (3.5hr)", url: "https://www.youtube.com/watch?v=7xTGNNLPyMI", description: "General-audience deep dive into the full LLM training stack, how to think about a model's 'psychology', and how to get the best out of LLMs in practice; the follow-up to his Intro to LLMs talk", badge: "NEW" },
         ],
       },
       {
@@ -314,6 +315,7 @@ export const sections: Section[] = [
       { title: "AI Agents Series – FuturMinds (YouTube Playlist)", url: "https://www.youtube.com/playlist?list=PL51gEhIbWzJESLuGJUGkG2VZzrPO0H0Rc", description: "YouTube playlist covering AI agent concepts and tutorials" },
       { title: "AI Agents for Beginners – Microsoft", url: "https://github.com/microsoft/ai-agents-for-beginners", description: "Free MIT course from Microsoft with 18 lessons, each with text, code and a short video, covering agent design patterns (tool use, planning, multi-agent, metacognition), agentic RAG, MCP and A2A, context engineering, memory, computer use, security and production deployment", badge: "NEW" },
       { title: "AI Agents Course – Hugging Face", url: "https://huggingface.co/learn/agents-course/en/unit0/introduction", description: "Free Hugging Face course on agent fundamentals and building agents with smolagents, LlamaIndex and LangGraph, with use-case assignments, a final challenge, bonus units on function-calling fine-tuning and agent observability, and an optional certificate", badge: "NEW" },
+      { title: "Building Effective AI Agents – Anthropic", url: "https://www.anthropic.com/research/building-effective-agents", description: "Anthropic's practical guide to agent design, from simple composable workflow patterns to fully autonomous agents, and when the extra complexity is worth it", badge: "NEW" },
       { title: "Evaluating AI Agents – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/evaluating-ai-agents/", description: "DeepLearning.AI short course on evaluating AI agent performance" },
       { title: "AI Agent Node – n8n Docs", url: "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent", description: "Reference for building an AI agent in n8n workflows: connect a chat model and tool sub-nodes (including MCP servers) and the LangChain-based agent decides which tools to call; links to templates and common issues", badge: "NEW" },
       { title: "How to Debug AI Agent Failures – n8n Blog", url: "https://blog.n8n.io/how-to-debug-failures-or-missteps-in-ai-agent-behavior/", description: "Three-level approach to debugging agents that fail silently or hallucinate: tag and filter executions, trace the decision chain from input to output, then tweak LLM parameters or compare models; also covers when to move from debugging to evaluation", badge: "NEW" },
@@ -328,6 +330,21 @@ export const sections: Section[] = [
       { title: "Orbi – Open-Source Coding Agent for GitHub Issues", url: "https://github.com/orbi-build/orbi", description: "Self-hostable (AGPL-3.0) agent that implements labeled GitHub Issues in isolated worktrees, runs tests, opens PRs, and merges after a separate AI review" },
       { title: "deed.page – Hosting for AI Coding Agents", url: "https://deed.page", description: "Lets an agent publish the HTML it builds to a public HTTPS link with one HTTP PUT or a remote MCP server, then update or delete it later with the owner token; MIT agent skill for Claude Code, Codex, Cursor and others" },
       { title: "Oh My Android – Android Emulator Control Panel with MCP Server", url: "https://github.com/ateymoori/oh-my-android", description: "Free macOS app and built-in MCP server (18 tools) that lets Claude Code, Codex and Cursor see and drive the Android Emulator" },
+    ],
+  },
+  {
+    id: "automation",
+    title: "Workflow Automation with n8n",
+    icon: "⚙️",
+    resources: [
+      { title: "Build Your First Workflow – n8n Docs", url: "https://docs.n8n.io/build-your-first-workflow", description: "Official step-by-step tutorial for creating a first n8n workflow and learning its key concepts", badge: "NEW" },
+      { title: "Understand n8n's Data Structure – n8n Docs", url: "https://docs.n8n.io/build/work-with-data/understand-n8ns-data-structure", description: "How n8n passes data between nodes as arrays of items, and how that data flows through a workflow", badge: "NEW" },
+      { title: "Expressions versus Data Nodes – n8n Docs", url: "https://docs.n8n.io/build/work-with-data/expressions-versus-data-nodes", description: "When to transform data with expressions, the Code node, the AI Transform node or dedicated data nodes", badge: "NEW" },
+      { title: "HTTP Request Node – n8n Docs", url: "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest", description: "Reference for calling any REST API from a workflow, including services without a built-in n8n node", badge: "NEW" },
+      { title: "Handle Errors Gracefully – n8n Docs", url: "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully", description: "Set up an error workflow, see what data it receives, and fail a run on purpose with the Stop and Error node", badge: "NEW" },
+      { title: "Human-in-the-Loop for Tools – n8n Docs", url: "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools", description: "Require human approval before an AI Agent runs specific tools, such as sending email or changing records", badge: "NEW" },
+      { title: "Self-Hosted AI Starter Kit – n8n Docs", url: "https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit", description: "n8n's curated self-hosted bundle of n8n and local AI components for building private AI workflows quickly", badge: "NEW" },
+      { title: "API Versioning Strategies for Stable Workflows – n8n Blog", url: "https://blog.n8n.io/api-versioning-strategies/", description: "Compares URI, header and date-based API versioning, and how to handle a provider's deprecation without breaking integrations", badge: "NEW" },
     ],
   },
   {
@@ -407,6 +424,7 @@ export const sections: Section[] = [
       { title: "ChatGPT Capabilities Overview – OpenAI Help Center", url: "https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview", description: "OpenAI's overview of what ChatGPT can do: web search, deep research, image and file input, data analysis, voice mode, memory, projects, scheduled tasks and custom GPTs, noting which depend on your plan", badge: "NEW" },
       { title: "Data Analysis with ChatGPT – OpenAI Help Center", url: "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt", description: "OpenAI's guide to analyzing uploaded spreadsheets and files in ChatGPT: preparing data, building tables and interactive charts, reviewing the Python code behind results, plus file limits and sandbox constraints", badge: "NEW" },
       { title: "Turn a Forecast Spreadsheet into a Planning Tool – ChatGPT Work (YouTube)", url: "https://www.youtube.com/watch?v=TryfaGZwvIE", description: "2-minute OpenAI demo of turning a forecast spreadsheet into an interactive scenario-planning dashboard with ChatGPT Work, without writing code", badge: "NEW" },
+      { title: "SIFT: The Four Moves – Mike Caulfield", url: "https://hapgood.us/2019/06/19/sift-the-four-moves/", description: "Simple method for checking information online: Stop, Investigate the source, Find better coverage, Trace claims to their origin; useful for verifying AI-generated answers", badge: "NEW" },
     ],
   },
   {
@@ -427,6 +445,17 @@ export const sections: Section[] = [
       { title: "AI-Powered Software Development – Coursera", url: "https://www.coursera.org/specializations/ai-powered-software-development-certification", description: "Coursera specialization on AI-powered software development practices" },
       { title: "GitHub Copilot Fundamentals – Microsoft Learn", url: "https://learn.microsoft.com/en-us/training/paths/copilot/", description: "Microsoft Learn path covering GitHub Copilot fundamentals" },
       { title: "Learn 99% of Claude Code in One Video – Tech With Tim", url: "https://www.youtube.com/watch?v=3TwbE7gv6qo", description: "48-minute walkthrough of setting up and using Claude Code well: models and effort, permission and plan modes, CLAUDE.md, memory, settings, skills, subagents, MCP, hooks, plugins, context management, parallel sessions and code review", badge: "NEW" },
+      { title: "Best Practices for Claude Code – Claude Code Docs", url: "https://code.claude.com/docs/en/best-practices", description: "Official guide to steering Claude Code: telling it what it can't see, giving it checks to run, enforcing must-follow rules, steering sessions and letting it run unattended", badge: "NEW" },
+    ],
+  },
+  {
+    id: "web-dev",
+    title: "Web Development Basics",
+    icon: "🌐",
+    resources: [
+      { title: "Your First Website – MDN Web Docs", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website", description: "MDN's beginner module: gather assets, write the HTML, CSS and JavaScript for a simple page, then publish it online", badge: "NEW" },
+      { title: "Foundations – The Odin Project", url: "https://www.theodinproject.com/paths/foundations/courses/foundations", description: "Free, community-run foundations course for aspiring web developers, learning together through hands-on projects", badge: "NEW" },
+      { title: "Web Development for Beginners – Microsoft", url: "https://github.com/microsoft/Web-Dev-For-Beginners", description: "Free MIT 12-week, 24-lesson course from Microsoft teaching JavaScript, HTML and CSS through projects like a typing game, browser extension, space game and banking app", badge: "NEW" },
     ],
   },
   {
@@ -435,6 +464,17 @@ export const sections: Section[] = [
     icon: "🔮",
     resources: [
       { title: "Google DeepMind Blog", url: "https://deepmind.google/discover/blog/", description: "Latest research and announcements from Google DeepMind" },
+    ],
+  },
+  {
+    id: "release-notes",
+    title: "Release Notes",
+    icon: "📰",
+    resources: [
+      { title: "ChatGPT Release Notes – OpenAI", url: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", description: "Official log of new ChatGPT features and changes", badge: "NEW" },
+      { title: "Claude Release Notes – Anthropic", url: "https://support.claude.com/en/articles/12138966-release-notes", description: "Official log of new features and changes across the Claude apps", badge: "NEW" },
+      { title: "Gemini Apps Release Notes – Google", url: "https://gemini.google/release-notes/", description: "Official log of updates to the Gemini apps, including new capabilities and wider access", badge: "NEW" },
+      { title: "n8n Changelog – n8n Docs", url: "https://docs.n8n.io/changelog", description: "Curated summary of the most important new n8n features as they roll out", badge: "NEW" },
     ],
   },
   {
@@ -452,6 +492,8 @@ export const sections: Section[] = [
       { title: "NLP with Deep Learning – Stanford CS224n", url: "https://www.youtube.com/watch?v=rmVRLeJRkl4&list=PLoROMvodv4rMFqRtEuo6SGjY4XbRIVRd4", description: "Stanford's CS224n course on deep learning for NLP" },
       { title: "Practical Deep Learning for Coders – fast.ai", url: "https://course.fast.ai/", description: "fast.ai's hands-on deep learning course for coders" },
       { title: "CV, LLM, VLM Courses – PixelBank", url: "https://pixelbank.dev", description: "PixelBank's course collection on CV, LLMs, and VLMs" },
+      { title: "Generative AI for Beginners – Microsoft", url: "https://github.com/microsoft/generative-ai-for-beginners", description: "Free MIT course from Microsoft with 21 lessons on building generative AI apps: prompting, chat and search apps, function calling, RAG and vector databases, AI agents, fine-tuning and security", badge: "NEW" },
+      { title: "Data Science for Beginners – Microsoft", url: "https://github.com/microsoft/Data-Science-For-Beginners", description: "Free MIT 10-week, 20-lesson course from Microsoft covering data ethics, statistics, relational and NoSQL data, Python, data preparation, visualization and the data science lifecycle", badge: "NEW" },
     ],
   },
   {
@@ -521,6 +563,9 @@ export const sections: Section[] = [
       { title: "Can I Run AI?", url: "https://www.canirun.ai/", description: "Check if your hardware can run AI models locally" },
       { title: "Ollama Quickstart", url: "https://docs.ollama.com/quickstart", description: "Official guide to running open models locally or in Ollama Cloud on macOS, Windows and Linux, connecting them to Claude Code, Codex and OpenCode with ollama launch, and calling the API from your own apps", badge: "NEW" },
       { title: "Tool Calling – Ollama Docs", url: "https://docs.ollama.com/capabilities/tool-calling", description: "Official guide to function calling with Ollama models in Python, JavaScript and cURL: single and parallel tool calls, multi-turn agent loops, streaming with tools, and passing Python functions directly as tools", badge: "NEW" },
+      { title: "Learn Local AI in 30 Minutes – Dave Ebbelaar (YouTube)", url: "https://www.youtube.com/watch?v=OSnAd5SuT_k", description: "30-minute follow-along on running LLMs locally with Ollama, how local models work, the Ollama API, and building a local chat app", badge: "NEW" },
+      { title: "Local AI Chat App: Written Walkthrough – Datalumina", url: "https://learn.datalumina.com/docs/local-chat", description: "Written guide to the video: run models with Ollama, learn what makes them fast, then connect them to a desktop app with a ChatGPT-style chat and a coding agent", badge: "NEW" },
+      { title: "local-chat – Dave Ebbelaar", url: "https://github.com/daveebbelaar/local-chat", description: "Code for the walkthrough: a local ChatGPT and Claude Code-style desktop app built with Tauri, Ollama and the Pi coding agent that runs fully on your computer", badge: "NEW" },
     ],
   },
   {
