@@ -279,9 +279,6 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [AI Agents Course – Hugging Face](https://huggingface.co/learn/agents-course/en/unit0/introduction) — Free Hugging Face course on agent fundamentals and building agents with smolagents, LlamaIndex and LangGraph, with use-case assignments, a final challenge, bonus units on function-calling fine-tuning and agent observability, and an optional certificate
 - [Building Effective AI Agents – Anthropic](https://www.anthropic.com/research/building-effective-agents) — Anthropic's practical guide to agent design, from simple composable workflow patterns to fully autonomous agents, and when the extra complexity is worth it
 - [Evaluating AI Agents – DeepLearning.AI](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) — DeepLearning.AI short course on evaluating AI agent performance
-- [AI Agent Node – n8n Docs](https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent) — Reference for building an AI agent in n8n workflows: connect a chat model and tool sub-nodes (including MCP servers) and the LangChain-based agent decides which tools to call; links to templates and common issues
-- [How to Debug AI Agent Failures – n8n Blog](https://blog.n8n.io/how-to-debug-failures-or-missteps-in-ai-agent-behavior/) — Three-level approach to debugging agents that fail silently or hallucinate: tag and filter executions, trace the decision chain from input to output, then tweak LLM parameters or compare models; also covers when to move from debugging to evaluation
-- [Why Test AI Workflows: Evaluations – n8n Docs](https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/understand-why-to-test) — Explains why LLM workflows need evaluation, comparing light pre-deployment checks on a few hand-picked cases with metric-based post-deployment evaluation and regression testing on datasets built from production runs
 - [LLMs as Operating Systems: Agent Memory – DeepLearning.AI](https://www.deeplearning.ai/short-courses/llms-as-operating-systems-agent-memory/) — DeepLearning.AI short course on agent memory architectures
 - [AI Agents in LangGraph – DeepLearning.AI](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/) — DeepLearning.AI short course on building agents with LangGraph
 - [AI Agentic Design Patterns with AutoGen – DeepLearning.AI](https://www.deeplearning.ai/short-courses/ai-agentic-design-patterns-with-autogen/) — DeepLearning.AI short course on agentic design patterns using AutoGen
@@ -302,9 +299,13 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Expressions versus Data Nodes – n8n Docs](https://docs.n8n.io/build/work-with-data/expressions-versus-data-nodes) — When to transform data with expressions, the Code node, the AI Transform node or dedicated data nodes
 - [HTTP Request Node – n8n Docs](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest) — Reference for calling any REST API from a workflow, including services without a built-in n8n node
 - [Handle Errors Gracefully – n8n Docs](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully) — Set up an error workflow, see what data it receives, and fail a run on purpose with the Stop and Error node
-- [Human-in-the-Loop for Tools – n8n Docs](https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools) — Require human approval before an AI Agent runs specific tools, such as sending email or changing records
-- [Self-Hosted AI Starter Kit – n8n Docs](https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit) — n8n's curated self-hosted bundle of n8n and local AI components for building private AI workflows quickly
+- [Throttling vs. Rate Limiting: Backoff Strategies – n8n Blog](https://blog.n8n.io/throttling-vs-rate-limiting/) — Guide to handling API limits with Retry-After, exponential backoff and jitter, with retry patterns for n8n workflows; useful for working around LLM API 429 errors
 - [API Versioning Strategies for Stable Workflows – n8n Blog](https://blog.n8n.io/api-versioning-strategies/) — Compares URI, header and date-based API versioning, and how to handle a provider's deprecation without breaking integrations
+- [AI Agent Node – n8n Docs](https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent) — Reference for building an AI agent in n8n workflows: connect a chat model and tool sub-nodes (including MCP servers) and the LangChain-based agent decides which tools to call; links to templates and common issues
+- [Human-in-the-Loop for Tools – n8n Docs](https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools) — Require human approval before an AI Agent runs specific tools, such as sending email or changing records
+- [How to Debug AI Agent Failures – n8n Blog](https://blog.n8n.io/how-to-debug-failures-or-missteps-in-ai-agent-behavior/) — Three-level approach to debugging agents that fail silently or hallucinate: tag and filter executions, trace the decision chain from input to output, then tweak LLM parameters or compare models; also covers when to move from debugging to evaluation
+- [Why Test AI Workflows: Evaluations – n8n Docs](https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/understand-why-to-test) — Explains why LLM workflows need evaluation, comparing light pre-deployment checks on a few hand-picked cases with metric-based post-deployment evaluation and regression testing on datasets built from production runs
+- [Self-Hosted AI Starter Kit – n8n Docs](https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit) — n8n's curated self-hosted bundle of n8n and local AI components for building private AI workflows quickly
 
 ---
 
@@ -315,7 +316,6 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [MLOps.org](https://ml-ops.org/) — Community resource hub for MLOps best practices
 - [Full Stack Deep Learning](https://fullstackdeeplearning.com/course/2022/) — Course on building and deploying production ML systems
 - [Systems & Networking for AI Engineers – PixelBank](https://pixelbank.dev/systems) — PixelBank course on systems and networking fundamentals for AI engineers
-- [Throttling vs. Rate Limiting: Backoff Strategies – n8n Blog](https://blog.n8n.io/throttling-vs-rate-limiting/) — Guide to handling API limits with Retry-After, exponential backoff and jitter, with retry patterns for n8n workflows; useful for working around LLM API 429 errors
 
 ---
 
