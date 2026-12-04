@@ -350,6 +350,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Three Proven Strategies for Optimizing AI Costs – Google Cloud](https://cloud.google.com/transform/three-proven-strategies-for-optimizing-ai-costs) — Google Cloud blog on strategies to reduce AI costs
 - [Reduce Cost and Improve Your AI Workloads – Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/reduce-cost-and-improve-your-ai-workloads) — Google Cloud blog on optimizing AI workload cost and performance
 - [Vertex AI Pricing](https://cloud.google.com/vertex-ai/pricing) — Official pricing page for Google Cloud's Vertex AI
+- [Free LLM API Hub](https://freellmapihub.com/) — Dated, sourced directory of free-tier and trial-credit LLM APIs for prototyping at zero cost
 
 ---
 
