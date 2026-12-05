@@ -416,6 +416,7 @@ export const sections: Section[] = [
       { title: "Use Chat in Gemini Notebook – Google", url: "https://support.google.com/gemininotebook/answer/16179559?hl=en", description: "Ask questions about your own sources and get answers with clickable citations that jump to the quoted passage, and choose which sources each answer uses", badge: "NEW" },
       { title: "SIFT: The Four Moves – Mike Caulfield", url: "https://hapgood.us/2019/06/19/sift-the-four-moves/", description: "Simple method for checking information online: Stop, Investigate the source, Find better coverage, Trace claims to their origin; useful for verifying AI-generated answers", badge: "NEW" },
       { title: "OpenWhispr – Open-Source Voice Dictation App", url: "https://github.com/OpenWhispr/openwhispr", description: "MIT desktop app for macOS, Windows and Linux that types what you say into any app with a hotkey, using local Whisper or NVIDIA Parakeet models that keep audio on your device, or cloud models with your own keys; also transcribes meetings with speaker labels, keeps searchable notes and includes a voice AI assistant", badge: "NEW" },
+      { title: "AppFlowy – Open-Source AI Workspace and Notion Alternative", url: "https://appflowy.com/", description: "Open-source (AGPL-3.0) workspace for docs, wikis, databases and kanban boards, with built-in AI to ask questions of team wikis and summarize pages; desktop and mobile apps, and you can self-host it to keep control of your data", badge: "NEW" },
     ],
   },
   {
