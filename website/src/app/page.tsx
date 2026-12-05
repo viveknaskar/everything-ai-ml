@@ -4,6 +4,7 @@ import { useState, useCallback } from "react";
 import Header from "@/components/Header";
 import Sidebar from "@/components/Sidebar";
 import ResourceSection from "@/components/ResourceSection";
+import PageViews from "@/components/PageViews";
 import { sections } from "@/data/resources";
 import { paths } from "@/data/paths";
 import visitorCount from "@/data/visitor-count.json";
@@ -54,12 +55,40 @@ export default function Home() {
                 A curated cheatsheet of learning resources for Generative AI, Machine Learning, Agentic AI, Prompt
                 Engineering, RAG, Fine-tuning, MLOps, and more.
               </p>
-              <p className="text-sm mb-7 tabular-nums" style={{ color: "var(--text-muted)" }}>
+              <p className="text-sm mb-5 tabular-nums" style={{ color: "var(--text-muted)" }}>
                 <strong style={{ color: "var(--text-secondary)" }}>{sections.length}</strong> sections ·{" "}
                 <strong style={{ color: "var(--text-secondary)" }}>{totalResources}+</strong> curated resources ·{" "}
                 <strong style={{ color: "var(--text-secondary)" }}>{totalGithubVisitors.toLocaleString()}+</strong>{" "}
                 GitHub visitors
+                <PageViews />
               </p>
+
+              <div className="flex flex-wrap gap-2.5 mb-7">
+                <a
+                  href="https://buymeacoffee.com/viveknaskar"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 min-h-9 rounded-lg text-[13px] font-semibold transition-all hover:brightness-95 hover:-translate-y-px"
+                  style={{ background: "#FFDD00", color: "#1a1a1a" }}
+                >
+                  <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8h1a4 4 0 010 8h-1M3 8h14v9a4 4 0 01-4 4H7a4 4 0 01-4-4V8zM6 1v3M10 1v3M14 1v3" />
+                  </svg>
+                  Buy me a coffee
+                </a>
+                <a
+                  href="https://github.com/viveknaskar/everything-ai-ml"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 min-h-9 rounded-lg text-[13px] font-semibold transition-all hover:-translate-y-px"
+                  style={{ background: "var(--bg-primary)", border: "1px solid var(--border)", color: "var(--text-primary)" }}
+                >
+                  <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11.48 3.5a.56.56 0 011.04 0l2.13 5.11a.56.56 0 00.48.35l5.52.44c.5.04.7.66.32.99l-4.2 3.6a.56.56 0 00-.18.56l1.28 5.39a.56.56 0 01-.84.61l-4.73-2.89a.56.56 0 00-.59 0l-4.73 2.89a.56.56 0 01-.84-.61l1.28-5.39a.56.56 0 00-.18-.56l-4.2-3.6a.56.56 0 01.32-.99l5.52-.44a.56.56 0 00.48-.35L11.48 3.5z" />
+                  </svg>
+                  Star on GitHub
+                </a>
+              </div>
 
               <div className="pt-6 border-t" style={{ borderColor: "var(--border)" }}>
                 <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
@@ -174,6 +203,16 @@ export default function Home() {
                 style={{ color: "var(--accent-text)" }}
               >
                 MIT License
+              </a>
+              {" · "}
+              <a
+                href="https://buymeacoffee.com/viveknaskar"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+                style={{ color: "var(--accent-text)" }}
+              >
+                ☕ Buy me a coffee
               </a>
             </p>
           </footer>

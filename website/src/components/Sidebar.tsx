@@ -143,6 +143,15 @@ export default function Sidebar() {
           >
             + Contribute a resource
           </a>
+          <a
+            href="https://buymeacoffee.com/viveknaskar"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-1 block hover:underline"
+            style={{ color: "var(--accent-text)" }}
+          >
+            ☕ Buy me a coffee
+          </a>
         </div>
       </aside>
     </>

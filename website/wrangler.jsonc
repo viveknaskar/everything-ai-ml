@@ -5,9 +5,17 @@
 	"observability": {
 		"enabled": true
 	},
+	// Serves ./out as static assets; the script only handles /api/* (page-visit counter).
+	"main": "worker/index.js",
 	"assets": {
-		"directory": "out"
+		"directory": "out",
+		"binding": "ASSETS",
+		"run_worker_first": ["/api/*"]
 	},
+	"durable_objects": {
+		"bindings": [{ "name": "VIEW_COUNTER", "class_name": "ViewCounter" }]
+	},
+	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["ViewCounter"] }],
 	"routes": [
 		{ "pattern": "everythingaiml.thedeveloperstory.com", "custom_domain": true }
 	]

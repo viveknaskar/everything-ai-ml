@@ -1,6 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
+// Cloudflare Web Analytics (private, cookie-free visitor stats). Paste the
+// token from Cloudflare dashboard > Web Analytics > Add a site; the beacon is
+// only added to pages once this is set.
+const CF_WEB_ANALYTICS_TOKEN = "";
+
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 // Canonical, SEO-primary origin. The same static build is also published to
@@ -52,7 +57,16 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        {CF_WEB_ANALYTICS_TOKEN && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: CF_WEB_ANALYTICS_TOKEN })}
+          />
+        )}
+      </body>
     </html>
   );
 }
