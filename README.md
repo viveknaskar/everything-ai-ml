@@ -291,6 +291,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Orbi – Open-Source Coding Agent for GitHub Issues](https://github.com/orbi-build/orbi) — Self-hostable (AGPL-3.0) agent that implements labeled GitHub Issues in isolated worktrees, runs tests, opens PRs, and merges after a separate AI review
 - [deed.page – Hosting for AI Coding Agents](https://deed.page) — Lets an agent publish the HTML it builds to a public HTTPS link with one HTTP PUT or a remote MCP server, then update or delete it later with the owner token; MIT agent skill for Claude Code, Codex, Cursor and others
 - [Oh My Android – Android Emulator Control Panel with MCP Server](https://github.com/ateymoori/oh-my-android) — Free macOS app and built-in MCP server (18 tools) that lets Claude Code, Codex and Cursor see and drive the Android Emulator
+- [agy-fast – MCP Accelerator Plugin for Google Antigravity](https://github.com/INK-Q/agy-fast) — MIT, zero-dependency local MCP plugin for Google Antigravity (CLI, Desktop and IDE) that batches searches, symbol outlines, multi-file edits and build/test checks into single calls, cutting agent turns by about a third and token quota and upload traffic by 31–40%; also runs as a standalone MCP server
 
 ---
 
