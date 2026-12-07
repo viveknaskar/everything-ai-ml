@@ -363,6 +363,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [GenAI for Execs & Business Leaders: Integration Strategy – Coursera](https://www.coursera.org/learn/generative-ai-for-executives-and-business-leaders-integration-strategy) — Coursera course on integrating generative AI into business strategy
 - [GenAI for Everyone – Coursera (DeepLearning.AI)](https://www.coursera.org/learn/genai-for-everyone) — DeepLearning.AI's beginner-friendly course on generative AI for everyone
 - [AI Fluency: Framework and Foundations – Claude Academy](https://academy.claude.com/courses/ai-fluency-framework-foundations) — Anthropic's 14-lesson course on working with AI effectively, efficiently, ethically and safely using the 4D framework (Delegation, Description, Discernment and Diligence); tool-agnostic, with a quiz
+- [Client Data in ChatGPT, Claude or Copilot: 10 Checks – Agents Finance](https://agentsfinance.io/entries/guide-chatgpt-claude-copilot-confidential-client-data-checklist/) — Ten-point checklist for accountants and finance teams before putting client or company data into ChatGPT, Claude, Gemini or Microsoft 365 Copilot: which plan you are on, the setting that stops model training, temporary chats, what to strip from a file and what to log
 
 ---
 
