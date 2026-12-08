@@ -331,6 +331,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Google's Secure AI Framework (SAIF)](https://safety.google/cybersecurity-advancements/saif/) — Google's framework for building AI systems securely
 - [The Dawn of Agentic AI in Security Operations – Google Cloud](https://cloud.google.com/blog/products/identity-security/the-dawn-of-agentic-ai-in-security-operations-at-rsac-2025) — Google Cloud blog on agentic AI's role in security operations
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) — Open database of real-world AI agent security incidents from January 2025 on, each record linked to a primary source and marked for confirmed harm vs. research demo
+- [MCP & AI Coding Agent Security Hardening Checklist – shipvet](https://bradley0710.github.io/shipvet/guides/mcp-security-hardening-checklist.html) — Free ad-free hardening guide and MIT-core static scanner auditing mcp.json, invisible Unicode/BiDi prompt injection, leaked secrets, IaC/OpenAPI flaws, copyleft licenses, and offline 7-ecosystem typosquatting (plus optional online registry checks for hallucinated packages)
 
 ---
 
