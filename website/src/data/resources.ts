@@ -399,6 +399,7 @@ export const sections: Section[] = [
       { title: "GenAI for Execs & Business Leaders: Integration Strategy – Coursera", url: "https://www.coursera.org/learn/generative-ai-for-executives-and-business-leaders-integration-strategy", description: "Coursera course on integrating generative AI into business strategy" },
       { title: "GenAI for Everyone – Coursera (DeepLearning.AI)", url: "https://www.coursera.org/learn/genai-for-everyone", description: "DeepLearning.AI's beginner-friendly course on generative AI for everyone" },
       { title: "AI Fluency: Framework and Foundations – Claude Academy", url: "https://academy.claude.com/courses/ai-fluency-framework-foundations", description: "Anthropic's 14-lesson course on working with AI effectively, efficiently, ethically and safely using the 4D framework (Delegation, Description, Discernment and Diligence); tool-agnostic, with a quiz", badge: "NEW" },
+      { title: "Client Data in ChatGPT, Claude or Copilot: 10 Checks – Agents Finance", url: "https://agentsfinance.io/entries/guide-chatgpt-claude-copilot-confidential-client-data-checklist/", description: "Ten-point checklist for accountants and finance teams before putting client or company data into ChatGPT, Claude, Gemini or Microsoft 365 Copilot: which plan you are on, the setting that stops model training, temporary chats, what to strip from a file and what to log", badge: "NEW" },
     ],
   },
   {
