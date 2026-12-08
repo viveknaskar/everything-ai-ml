@@ -584,6 +584,10 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 
 <!-- AUTOGEN:END -->
 
+## How It Works
+
+![Architecture diagram: resources.ts generates the README and feeds a Next.js static build that GitHub Actions deploys to GitHub Pages and Cloudflare Workers, with a shared visit counter and a daily traffic job](docs/architecture.png)
+
 ## Contributing
 
 Feel free to open a PR if you have useful resources to add.
