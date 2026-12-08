@@ -384,6 +384,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [OpenWhispr – Open-Source Voice Dictation App](https://github.com/OpenWhispr/openwhispr) — MIT desktop app for macOS, Windows and Linux that types what you say into any app with a hotkey, using local Whisper or NVIDIA Parakeet models that keep audio on your device, or cloud models with your own keys; also transcribes meetings with speaker labels, keeps searchable notes and includes a voice AI assistant
 - [AppFlowy – Open-Source AI Workspace and Notion Alternative](https://appflowy.com/) — Open-source (AGPL-3.0) workspace for docs, wikis, databases and kanban boards, with built-in AI to ask questions of team wikis and summarize pages; desktop and mobile apps, and you can self-host it to keep control of your data
 - [Juice-1 – AI Design Model by MagicPath](https://tryjuice.ai/) — Paid (prepaid credits) LLM trained to reason like a designer: describe a page and it returns finished HTML with its own generated images; use it in the browser, through an API, or from agents like Claude Code, Codex and Cursor over MCP
+- [Plainsay – Native macOS On-Device Dictation App](https://plainsay.app/) — MIT-licensed native macOS (Swift/AppKit + SwiftUI) menu bar dictation app for Apple silicon (~12 MB, signed & notarized, Homebrew cask) running WhisperKit and NVIDIA Parakeet TDT v3 locally with no account required, plus optional BYOK or Cloud polishing
 
 ---
 
