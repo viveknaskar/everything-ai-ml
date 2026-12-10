@@ -211,6 +211,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Building and Evaluating Advanced RAG Applications – DeepLearning.AI](https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/) — DeepLearning.AI short course on building and evaluating RAG systems
 - [Knowledge Graphs for RAG – DeepLearning.AI](https://www.deeplearning.ai/short-courses/knowledge-graphs-rag/) — DeepLearning.AI short course on combining knowledge graphs with RAG
 - [Building Agentic RAG with LlamaIndex – DeepLearning.AI](https://www.deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex/) — DeepLearning.AI short course on building agentic RAG pipelines with LlamaIndex
+- [RAG-Anything – Multimodal RAG Framework (HKUDS)](https://github.com/HKUDS/RAG-Anything) — Needs Python 3.10+ and an LLM and vision model, through an API key or local Ollama, LM Studio or vLLM. MIT framework from the University of Hong Kong, built on LightRAG, that parses PDFs, Office files and images with MinerU and answers questions across their text, images, tables and equations using a multimodal knowledge graph; with an arXiv technical report
 
 ---
 

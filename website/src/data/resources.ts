@@ -224,6 +224,7 @@ export const sections: Section[] = [
       { title: "Building and Evaluating Advanced RAG Applications – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/", description: "DeepLearning.AI short course on building and evaluating RAG systems" },
       { title: "Knowledge Graphs for RAG – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/knowledge-graphs-rag/", description: "DeepLearning.AI short course on combining knowledge graphs with RAG" },
       { title: "Building Agentic RAG with LlamaIndex – DeepLearning.AI", url: "https://www.deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex/", description: "DeepLearning.AI short course on building agentic RAG pipelines with LlamaIndex" },
+      { title: "RAG-Anything – Multimodal RAG Framework (HKUDS)", url: "https://github.com/HKUDS/RAG-Anything", description: "Needs Python 3.10+ and an LLM and vision model, through an API key or local Ollama, LM Studio or vLLM. MIT framework from the University of Hong Kong, built on LightRAG, that parses PDFs, Office files and images with MinerU and answers questions across their text, images, tables and equations using a multimodal knowledge graph; with an arXiv technical report", badge: "NEW" },
     ],
   },
   {
