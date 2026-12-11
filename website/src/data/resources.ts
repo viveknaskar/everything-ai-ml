@@ -558,6 +558,7 @@ export const sections: Section[] = [
       { title: "Learn Local AI in 30 Minutes – Dave Ebbelaar (YouTube)", url: "https://www.youtube.com/watch?v=OSnAd5SuT_k", description: "30-minute follow-along on running LLMs locally with Ollama, how local models work, the Ollama API, and building a local chat app", badge: "NEW" },
       { title: "Local AI Chat App: Written Walkthrough – Datalumina", url: "https://learn.datalumina.com/docs/local-chat", description: "Written guide to the video: run models with Ollama, learn what makes them fast, then connect them to a desktop app with a ChatGPT-style chat and a coding agent", badge: "NEW" },
       { title: "local-chat – Dave Ebbelaar", url: "https://github.com/daveebbelaar/local-chat", description: "Code for the walkthrough: a local ChatGPT and Claude Code-style desktop app built with Tauri, Ollama and the Pi coding agent that runs fully on your computer", badge: "NEW" },
+      { title: "ComfyUI – Node-Based Local AI Image and Video Engine", url: "https://github.com/Comfy-Org/ComfyUI", description: "Free to run on your own GPU, from as little as 4 GB of VRAM; paid cloud and closed-model nodes are optional. GPL-3.0 visual node editor and engine for Windows, macOS and Linux that runs open image, video, audio and 3D models such as Flux, Stable Diffusion, Wan and LTX-Video fully offline, with reusable workflows and a local API", badge: "NEW" },
     ],
   },
   {

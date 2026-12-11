@@ -507,6 +507,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Learn Local AI in 30 Minutes – Dave Ebbelaar (YouTube)](https://www.youtube.com/watch?v=OSnAd5SuT_k) — 30-minute follow-along on running LLMs locally with Ollama, how local models work, the Ollama API, and building a local chat app
 - [Local AI Chat App: Written Walkthrough – Datalumina](https://learn.datalumina.com/docs/local-chat) — Written guide to the video: run models with Ollama, learn what makes them fast, then connect them to a desktop app with a ChatGPT-style chat and a coding agent
 - [local-chat – Dave Ebbelaar](https://github.com/daveebbelaar/local-chat) — Code for the walkthrough: a local ChatGPT and Claude Code-style desktop app built with Tauri, Ollama and the Pi coding agent that runs fully on your computer
+- [ComfyUI – Node-Based Local AI Image and Video Engine](https://github.com/Comfy-Org/ComfyUI) — Free to run on your own GPU, from as little as 4 GB of VRAM; paid cloud and closed-model nodes are optional. GPL-3.0 visual node editor and engine for Windows, macOS and Linux that runs open image, video, audio and 3D models such as Flux, Stable Diffusion, Wan and LTX-Video fully offline, with reusable workflows and a local API
 
 ---
 
