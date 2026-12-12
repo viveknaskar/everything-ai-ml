@@ -337,6 +337,7 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 - [Google's Secure AI Framework (SAIF)](https://safety.google/cybersecurity-advancements/saif/) — Google's framework for building AI systems securely
 - [The Dawn of Agentic AI in Security Operations – Google Cloud](https://cloud.google.com/blog/products/identity-security/the-dawn-of-agentic-ai-in-security-operations-at-rsac-2025) — Google Cloud blog on agentic AI's role in security operations
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) — Open database of real-world AI agent security incidents from January 2025 on, each record linked to a primary source and marked for confirmed harm vs. research demo
+- [watermarks-remover – AI Provenance Mark Stripping Tool](https://github.com/guillaumemeyer/watermarks-remover) — Needs Python 3.10+. MIT agent skill and local service that detects and strips AI provenance marks, such as invisible Unicode, C2PA and EXIF metadata, from text and files you own; shows how fragile these labels are, but removing them may breach provider terms or AI disclosure rules
 
 ---
 
