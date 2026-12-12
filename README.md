@@ -654,7 +654,7 @@
 
 ## Star History
 
-<a href="https://www.star-history.com/viveknaskar/everything-ai-ml">
+<a href="https://www.star-history.com/#viveknaskar/everything-ai-ml&Date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=viveknaskar/everything-ai-ml&type=Date&theme=dark" />
     <img src="https://api.star-history.com/svg?repos=viveknaskar/everything-ai-ml&type=Date" alt="Star history chart for viveknaskar/everything-ai-ml" width="100%" />

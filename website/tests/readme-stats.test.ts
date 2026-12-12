@@ -71,3 +71,13 @@ describe("spliceRegion", () => {
     );
   });
 });
+
+describe("README star-history links", () => {
+  it("use the #owner/repo&Date page, which exists for unranked repos", async () => {
+    const { readFileSync } = await import("node:fs");
+    const readme = readFileSync(new URL("../../README.md", import.meta.url), "utf8");
+    const links = readme.match(/href="https:\/\/www\.star-history\.com\/[^"]*"/g) ?? [];
+    expect(links.length).toBeGreaterThan(0);
+    for (const link of links) expect(link).toContain("/#viveknaskar/everything-ai-ml&Date");
+  });
+});
