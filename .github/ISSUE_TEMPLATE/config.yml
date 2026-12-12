@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/viveknaskar/everything-ai-ml/security/advisories/new
+    about: Report security problems privately, not in a public issue.

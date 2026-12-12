@@ -1,0 +1,39 @@
+name: Suggest a resource
+description: Suggest a course, paper, tool, video or article for the list.
+title: "Suggest: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Please check the [contribution guidelines](https://github.com/viveknaskar/everything-ai-ml/blob/main/CONTRIBUTING.md) and search the list first, so it isn't already there.
+        You can also add it yourself in a pull request.
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Which section does it fit?
+      description: For example "Agentic AI", "RAG" or "Courses". Leave blank if you're not sure.
+  - type: textarea
+    id: description
+    attributes:
+      label: What is it, and why is it useful?
+      description: One or two sentences. Say if it costs money, needs an account, or has hardware or software requirements.
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you connected to it?
+      options:
+        - "No"
+        - "Yes, I made it or work on it"
+        - "Yes, another connection (please explain above)"
+    validations:
+      required: true

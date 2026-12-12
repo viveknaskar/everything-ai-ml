@@ -1,0 +1,29 @@
+name: Report a problem
+description: A broken link, a wrong description, or a bug on the website.
+labels: [bug]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Broken or moved link
+        - Wrong or outdated description
+        - Website bug
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The resource's title or link, or the page URL.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What's wrong?
+      description: For a website bug, include the browser and device, and the steps to see it.
+    validations:
+      required: true
