@@ -64,3 +64,25 @@ export function spliceRegion(readme, start, end, generated) {
   }
   return readme.slice(0, startIdx) + generated + readme.slice(endIdx + end.length);
 }
+
+export const SITE_URL = "https://everythingaiml.thedeveloperstory.com/";
+
+function countResources(section) {
+  return (
+    (section.resources?.length ?? 0) +
+    (section.subsections ?? []).reduce((n, sub) => n + sub.resources.length, 0)
+  );
+}
+
+/** Topic index for the README: one row per section, linking to it on the site. */
+export function renderIndex(sections) {
+  return [
+    "## Browse by topic",
+    "",
+    `Every resource lives on the [website](${SITE_URL}). Pick a topic to jump to it.`,
+    "",
+    "| Topic | Resources |",
+    "| --- | ---: |",
+    ...sections.map((s) => `| [${s.title}](${SITE_URL}#${s.id}) | ${countResources(s)} |`),
+  ].join("\n");
+}

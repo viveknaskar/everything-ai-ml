@@ -5,6 +5,8 @@ import {
   STATS_END,
   computeStats,
   renderStats,
+  renderIndex,
+  SITE_URL,
   spliceRegion,
 } from "../scripts/readme-stats.mjs";
 
@@ -79,5 +81,25 @@ describe("README star-history links", () => {
     const links = readme.match(/href="https:\/\/www\.star-history\.com\/[^"]*"/g) ?? [];
     expect(links.length).toBeGreaterThan(0);
     for (const link of links) expect(link).toContain("/#viveknaskar/everything-ai-ml&Date");
+  });
+});
+
+describe("renderIndex", () => {
+  it("lists each section with its resource count and a link to it on the site", () => {
+    const out = renderIndex(fixture);
+    expect(out).toContain("| Topic | Resources |");
+    expect(out).toContain(`| [Only Subsections](${SITE_URL}#only-subs) | 2 |`);
+    expect(out).toContain(`| [Flat](${SITE_URL}#flat) | 3 |`);
+  });
+
+  it("has one row per real section", () => {
+    const rows = renderIndex(sections)
+      .split("\n")
+      .filter((line) => line.startsWith("| ["));
+    expect(rows).toHaveLength(sections.length);
+  });
+
+  it("does not list individual resources", () => {
+    expect(renderIndex(fixture)).not.toContain("example.com");
   });
 });

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /**
- * Generates the curated-list portion of the root README.md from the single
+ * Generates the topic index of the root README.md from the single
  * source of truth: website/src/data/resources.ts.
  *
- * Only two regions are rewritten: the list between the AUTOGEN markers and the
+ * Only two regions are rewritten: the topic index between the AUTOGEN markers and the
  * counts table between the AUTOGEN-STATS markers. Everything else in the README
  * (hero, badges, cards, footer) is left untouched.
  *
@@ -19,7 +19,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join } from "node:path";
 import { tmpdir } from "node:os";
 import { createRequire } from "node:module";
-import { STATS_START, STATS_END, computeStats, renderStats, spliceRegion } from "./readme-stats.mjs";
+import { STATS_START, STATS_END, computeStats, renderStats, renderIndex, spliceRegion } from "./readme-stats.mjs";
 
 const require = createRequire(import.meta.url);
 const ts = require("typescript");
@@ -52,50 +52,8 @@ async function loadSections() {
   }
 }
 
-/**
- * Replicate GitHub's heading-anchor slugger for the inputs used here:
- * lowercase, strip punctuation that isn't a word char/space/hyphen, then turn
- * each remaining whitespace char into a hyphen (without collapsing runs, to
- * match GitHub exactly).
- */
-function slug(title) {
-  return title
-    .toLowerCase()
-    .trim()
-    .replace(/[^\w\s-]/g, "")
-    .replace(/\s/g, "-");
-}
-
-function renderResource({ title, url, description }) {
-  const desc = description ? ` — ${description}` : "";
-  return `- [${title}](${url})${desc}`;
-}
-
-function renderSection(section) {
-  const lines = [`## ${section.title}`, ""];
-
-  if (section.resources?.length) {
-    lines.push(...section.resources.map(renderResource), "");
-  }
-
-  for (const sub of section.subsections ?? []) {
-    lines.push(`**${sub.heading}:**`, "");
-    lines.push(...sub.resources.map(renderResource), "");
-  }
-
-  return lines.join("\n").trimEnd();
-}
-
 function renderBody(sections) {
-  const toc = [
-    "## Table of Contents",
-    "",
-    ...sections.map((s) => `- [${s.title}](#${slug(s.title)})`),
-  ].join("\n");
-
-  const body = sections.map(renderSection).join("\n\n---\n\n");
-
-  return [START, "", toc, "", "---", "", body, "", END].join("\n");
+  return [START, "", renderIndex(sections), "", END].join("\n");
 }
 
 async function main() {
