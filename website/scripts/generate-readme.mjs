@@ -3,8 +3,9 @@
  * Generates the curated-list portion of the root README.md from the single
  * source of truth: website/src/data/resources.ts.
  *
- * Only the region between the AUTOGEN markers is rewritten; the README header
- * (title/badges/intro) and footer (Contributing/License) are left untouched.
+ * Only two regions are rewritten: the list between the AUTOGEN markers and the
+ * counts table between the AUTOGEN-STATS markers. Everything else in the README
+ * (hero, badges, cards, footer) is left untouched.
  *
  * Usage:
  *   npm run gen:readme     # rewrite README.md
@@ -18,6 +19,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { dirname, join } from "node:path";
 import { tmpdir } from "node:os";
 import { createRequire } from "node:module";
+import { STATS_START, STATS_END, computeStats, renderStats, spliceRegion } from "./readme-stats.mjs";
 
 const require = createRequire(import.meta.url);
 const ts = require("typescript");
@@ -96,24 +98,16 @@ function renderBody(sections) {
   return [START, "", toc, "", "---", "", body, "", END].join("\n");
 }
 
-function splice(readme, generated) {
-  const startIdx = readme.indexOf(START);
-  const endIdx = readme.indexOf(END);
-  if (startIdx === -1 || endIdx === -1) {
-    throw new Error(
-      `README.md is missing AUTOGEN markers. Add these lines around the list:\n${START}\n${END}`
-    );
-  }
-  const before = readme.slice(0, startIdx);
-  const after = readme.slice(endIdx + END.length);
-  return `${before}${generated}${after}`;
-}
-
 async function main() {
   const check = process.argv.includes("--check");
   const sections = await loadSections();
   const current = readFileSync(readmePath, "utf8");
-  const next = splice(current, renderBody(sections));
+  const next = spliceRegion(
+    spliceRegion(current, START, END, renderBody(sections)),
+    STATS_START,
+    STATS_END,
+    renderStats(computeStats(sections))
+  );
 
   if (check) {
     if (current !== next) {

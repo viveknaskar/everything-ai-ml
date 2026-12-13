@@ -1,12 +1,64 @@
-# Everything AI/ML
+<p align="center">
+  <img src="website/public/og-image.png" alt="Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps" width="100%">
+</p>
 
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=viveknaskar.everything-ai-ml) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![Sponsor](https://img.shields.io/badge/Sponsor-viveknaskar-ea4aaa?logo=github-sponsors&logoColor=white)](https://github.com/sponsors/viveknaskar) [![Live Site](https://img.shields.io/badge/Live%20Site-everything--ai--ml-6366f1?logo=github&logoColor=white)](https://viveknaskar.github.io/everything-ai-ml/)
+<h1 align="center">Everything AI/ML</h1>
 
-A curated collection of learning resources for Generative AI, Machine Learning, Agentic AI, and related topics.
+<p align="center">
+  <a href="https://github.com/viveknaskar/everything-ai-ml/stargazers"><img src="https://img.shields.io/github/stars/viveknaskar/everything-ai-ml?style=flat" alt="GitHub stars" /></a>
+  <a href="https://github.com/viveknaskar/everything-ai-ml/forks"><img src="https://img.shields.io/github/forks/viveknaskar/everything-ai-ml?style=flat" alt="GitHub forks" /></a>
+  <a href="https://github.com/viveknaskar/everything-ai-ml/graphs/contributors"><img src="https://img.shields.io/github/contributors/viveknaskar/everything-ai-ml?style=flat" alt="Contributors" /></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=viveknaskar.everything-ai-ml" alt="Visitors" />
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license" /></a>
+  <a href="https://github.com/sponsors/viveknaskar"><img src="https://img.shields.io/badge/Sponsor-viveknaskar-ea4aaa?logo=github-sponsors&logoColor=white" alt="Sponsor" /></a>
+  <a href="https://viveknaskar.github.io/everything-ai-ml/"><img src="https://img.shields.io/badge/Live%20Site-everything--ai--ml-6366f1?logo=github&logoColor=white" alt="Live Site" /></a>
+</p>
 
-> **Browse the interactive cheatsheet:** [viveknaskar.github.io/everything-ai-ml](https://viveknaskar.github.io/everything-ai-ml/)
+<p align="center">A curated collection of learning resources for Generative AI, Machine Learning, Agentic AI, and related topics.</p>
 
-> Stay updated with the latest in AI — [SavvyMonk Newsletter](https://savvymonk.substack.com/)
+<div align="center">
+<table aria-label="Everything AI/ML links">
+<tr>
+<td width="33%" align="center">
+  <a href="https://everythingaiml.thedeveloperstory.com/">
+    🌐<br />
+    <strong>Live Site</strong>
+  </a><br />
+  <sub>Browse the interactive cheatsheet</sub>
+</td>
+<td width="33%" align="center">
+  <a href="https://github.com/sponsors/viveknaskar">
+    💖<br />
+    <strong>Sponsor</strong>
+  </a><br />
+  <sub>Fund the project</sub>
+</td>
+<td width="33%" align="center">
+  <a href="https://savvymonk.substack.com/">
+    📬<br />
+    <strong>Newsletter</strong>
+  </a><br />
+  <sub>SavvyMonk: stay updated with the latest in AI</sub>
+</td>
+</tr>
+</table>
+</div>
+
+<!-- AUTOGEN-STATS:START — generated from website/src/data/resources.ts via `npm run gen:readme` -->
+
+<div align="center">
+
+| Included | Count |
+| --- | ---: |
+| Sections | 33 |
+| Subsections | 25 |
+| Resources | 314 |
+| New (marked NEW) | 86 |
+| GitHub repos | 54 |
+
+</div>
+
+<!-- AUTOGEN-STATS:END -->
 
 <!-- AUTOGEN:START — do not edit by hand; generated from website/src/data/resources.ts via `npm run gen:readme` -->
 
@@ -599,6 +651,15 @@ A curated collection of learning resources for Generative AI, Machine Learning, 
 ## How It Works
 
 ![Architecture diagram: resources.ts generates the README and feeds a Next.js static build that GitHub Actions deploys to GitHub Pages and Cloudflare Workers, with a shared visit counter and a daily traffic job](docs/architecture.png)
+
+## Star History
+
+<a href="https://www.star-history.com/#viveknaskar/everything-ai-ml&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=viveknaskar/everything-ai-ml&type=Date&theme=dark" />
+    <img src="https://api.star-history.com/svg?repos=viveknaskar/everything-ai-ml&type=Date" alt="Star history chart for viveknaskar/everything-ai-ml" width="100%" />
+  </picture>
+</a>
 
 ## Contributing
 
