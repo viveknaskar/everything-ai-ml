@@ -21,21 +21,18 @@
 <tr>
 <td width="33%" align="center">
   <a href="https://everythingaiml.thedeveloperstory.com/">
-    🌐<br />
     <strong>Live Site</strong>
   </a><br />
   <sub>Browse the interactive cheatsheet</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://github.com/sponsors/viveknaskar">
-    💖<br />
     <strong>Sponsor</strong>
   </a><br />
   <sub>Fund the project</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://savvymonk.substack.com/">
-    📬<br />
     <strong>Newsletter</strong>
   </a><br />
   <sub>SavvyMonk: stay updated with the latest in AI</sub>
