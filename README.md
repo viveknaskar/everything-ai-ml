@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="website/public/og-image.png" alt="Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps" width="100%">
+  <img src="docs/readme-banner.png" alt="Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps" width="100%">
 </p>
 
 <h1 align="center">Everything AI/ML</h1>
