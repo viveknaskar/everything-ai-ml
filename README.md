@@ -2,8 +2,6 @@
   <img src="docs/readme-banner.png" alt="Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps" width="100%">
 </p>
 
-<h1 align="center">Everything AI/ML</h1>
-
 <p align="center">
   <a href="https://github.com/viveknaskar/everything-ai-ml/stargazers"><img src="https://img.shields.io/github/stars/viveknaskar/everything-ai-ml?style=flat" alt="GitHub stars" /></a>
   <a href="https://github.com/viveknaskar/everything-ai-ml/forks"><img src="https://img.shields.io/github/forks/viveknaskar/everything-ai-ml?style=flat" alt="GitHub forks" /></a>
@@ -13,8 +11,6 @@
   <a href="https://github.com/sponsors/viveknaskar"><img src="https://img.shields.io/badge/Sponsor-viveknaskar-ea4aaa?logo=github-sponsors&logoColor=white" alt="Sponsor" /></a>
   <a href="https://viveknaskar.github.io/everything-ai-ml/"><img src="https://img.shields.io/badge/Live%20Site-everything--ai--ml-6366f1?logo=github&logoColor=white" alt="Live Site" /></a>
 </p>
-
-<p align="center">A curated collection of learning resources for Generative AI, Machine Learning, Agentic AI, and related topics.</p>
 
 <div align="center">
 <table aria-label="Everything AI/ML links">
