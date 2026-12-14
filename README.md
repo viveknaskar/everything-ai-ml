@@ -45,9 +45,9 @@
 | --- | ---: |
 | Sections | 33 |
 | Subsections | 25 |
-| Resources | 314 |
-| New (marked NEW) | 86 |
-| GitHub repos | 54 |
+| Resources | 315 |
+| New (marked NEW) | 87 |
+| GitHub repos | 55 |
 
 </div>
 
@@ -70,7 +70,7 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [RAG (Retrieval-Augmented Generation)](https://everythingaiml.thedeveloperstory.com/#rag) | 4 |
 | [Fine-tuning](https://everythingaiml.thedeveloperstory.com/#fine-tuning) | 3 |
 | [Frameworks](https://everythingaiml.thedeveloperstory.com/#frameworks) | 16 |
-| [Agentic AI](https://everythingaiml.thedeveloperstory.com/#agentic-ai) | 43 |
+| [Agentic AI](https://everythingaiml.thedeveloperstory.com/#agentic-ai) | 44 |
 | [Workflow Automation with n8n](https://everythingaiml.thedeveloperstory.com/#automation) | 12 |
 | [MLOps and GenAIOps](https://everythingaiml.thedeveloperstory.com/#mlops) | 5 |
 | [Security](https://everythingaiml.thedeveloperstory.com/#security) | 5 |
