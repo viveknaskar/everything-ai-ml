@@ -281,6 +281,12 @@ export const sections: Section[] = [
           { title: "GitHub – agno-agi/agno", url: "https://github.com/agno-agi/agno", description: "Lightweight framework for building multi-agent systems" },
         ],
       },
+      {
+        heading: "VoltAgent",
+        resources: [
+          { title: "GitHub – VoltAgent/voltagent", url: "https://github.com/voltagent/voltagent", description: "Needs Node.js and a model API key; the VoltOps Console for observability is a separate cloud or self-hosted service. MIT TypeScript framework for building AI agents with memory, tools, MCP, RAG, guardrails, workflows and supervisor-led multi-agent teams", badge: "NEW" },
+        ],
+      },
     ],
   },
   {
