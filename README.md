@@ -45,7 +45,7 @@
 | --- | ---: |
 | Sections | 33 |
 | Subsections | 26 |
-| Resources | 317 |
+| Resources | 318 |
 | New (marked NEW) | 89 |
 | GitHub repos | 57 |
 
@@ -77,7 +77,7 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [Google Cloud AI and ML](https://everythingaiml.thedeveloperstory.com/#google-cloud) | 8 |
 | [AI Cost Optimization](https://everythingaiml.thedeveloperstory.com/#cost-optimization) | 4 |
 | [Adopting GenAI in Organizations](https://everythingaiml.thedeveloperstory.com/#adopting-genai) | 5 |
-| [AI Tools for Productivity](https://everythingaiml.thedeveloperstory.com/#ai-productivity) | 16 |
+| [AI Tools for Productivity](https://everythingaiml.thedeveloperstory.com/#ai-productivity) | 17 |
 | [Quantum Computing and PQC](https://everythingaiml.thedeveloperstory.com/#quantum) | 2 |
 | [AI Augmented SDLC](https://everythingaiml.thedeveloperstory.com/#ai-sdlc) | 5 |
 | [Web Development Basics](https://everythingaiml.thedeveloperstory.com/#web-dev) | 3 |
