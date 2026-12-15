@@ -44,10 +44,10 @@
 | Included | Count |
 | --- | ---: |
 | Sections | 33 |
-| Subsections | 25 |
-| Resources | 315 |
-| New (marked NEW) | 87 |
-| GitHub repos | 54 |
+| Subsections | 26 |
+| Resources | 318 |
+| New (marked NEW) | 90 |
+| GitHub repos | 57 |
 
 </div>
 
@@ -69,8 +69,8 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [Prompt Engineering](https://everythingaiml.thedeveloperstory.com/#prompt-engineering) | 13 |
 | [RAG (Retrieval-Augmented Generation)](https://everythingaiml.thedeveloperstory.com/#rag) | 4 |
 | [Fine-tuning](https://everythingaiml.thedeveloperstory.com/#fine-tuning) | 3 |
-| [Frameworks](https://everythingaiml.thedeveloperstory.com/#frameworks) | 16 |
-| [Agentic AI](https://everythingaiml.thedeveloperstory.com/#agentic-ai) | 43 |
+| [Frameworks](https://everythingaiml.thedeveloperstory.com/#frameworks) | 17 |
+| [Agentic AI](https://everythingaiml.thedeveloperstory.com/#agentic-ai) | 45 |
 | [Workflow Automation with n8n](https://everythingaiml.thedeveloperstory.com/#automation) | 12 |
 | [MLOps and GenAIOps](https://everythingaiml.thedeveloperstory.com/#mlops) | 5 |
 | [Security](https://everythingaiml.thedeveloperstory.com/#security) | 5 |
