@@ -442,6 +442,7 @@ export const sections: Section[] = [
       { title: "AppFlowy – Open-Source AI Workspace and Notion Alternative", url: "https://appflowy.com/", description: "Open-source (AGPL-3.0) workspace for docs, wikis, databases and kanban boards, with built-in AI to ask questions of team wikis and summarize pages; desktop and mobile apps, and you can self-host it to keep control of your data", badge: "NEW" },
       { title: "Juice-1 – AI Design Model by MagicPath", url: "https://tryjuice.ai/", description: "Paid (prepaid credits) LLM trained to reason like a designer: describe a page and it returns finished HTML with its own generated images; use it in the browser, through an API, or from agents like Claude Code, Codex and Cursor over MCP", badge: "NEW" },
       { title: "Plainsay – Native macOS On-Device Dictation App", url: "https://plainsay.app/", description: "MIT-licensed native macOS (Swift/AppKit + SwiftUI) menu bar dictation app for Apple silicon (~12 MB, signed & notarized, Homebrew cask) running WhisperKit and NVIDIA Parakeet TDT v3 locally with no account required, plus optional BYOK or Cloud polishing", badge: "NEW" },
+      { title: "MaxGrowth AI Crawler Checker – Free robots.txt & llms.txt Audit Tool", url: "https://maxgrowth.ai/en/research/ai-crawler-checker.html", description: "Free no-login web tool and MIT zero-dependency Python CLI (github.com/Pocketaigc/ai-crawler-robots-audit) that audits robots.txt policies across 22 AI search and training crawlers and checks /llms.txt readiness for AI visibility", badge: "NEW" },
     ],
   },
   {
