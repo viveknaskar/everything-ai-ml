@@ -545,6 +545,7 @@ export const sections: Section[] = [
       { title: "Playing Atari with Deep Reinforcement Learning", url: "https://arxiv.org/pdf/1312.5602", description: "DeepMind's paper introducing deep Q-networks for Atari games" },
       { title: "Distilling the Knowledge in a Neural Network", url: "https://arxiv.org/pdf/1503.02531", description: "Hinton et al.'s paper introducing knowledge distillation" },
       { title: "OpenAI Key Papers in Deep RL", url: "https://spinningup.openai.com/en/latest/spinningup/keypapers.html", description: "OpenAI's curated reading list of foundational deep RL papers" },
+      { title: "Awesome AI Papers", url: "https://awesome.papernotes.org/en/", description: "Bilingual (EN/ZH) deep-reading notes for 131 landmark AI papers (1958–2026), covering historical context, method breakdowns, failed baselines, idea lineage, and modern perspectives" },
     ],
     subsections: [
       {
