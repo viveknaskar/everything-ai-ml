@@ -635,6 +635,7 @@ export const sections: Section[] = [
           { title: "Matrix times Vector", url: "https://www.deep-ml.com/problems/1", description: "Deep-ML coding problem on matrix-vector multiplication", badge: "Easy" },
           { title: "Titanic: ML from Disaster – Kaggle", url: "https://www.kaggle.com/c/titanic", description: "Kaggle's classic beginner competition predicting Titanic survival", badge: "Easy" },
           { title: "Predicting House Prices – Kaggle", url: "https://www.kaggle.com/competitions/home-data-for-ml-course", description: "Kaggle competition on predicting house prices with regression", badge: "Easy" },
+          { title: "Attention Sink – Idlemachines", url: "https://idlemachines.co.uk/questions/attention-sink", description: "Idlemachines NumPy problem adding a learnt attention sink to softmax attention", badge: "Easy" },
         ],
       },
       {
@@ -644,6 +645,7 @@ export const sections: Section[] = [
           { title: "K-Means Clustering", url: "https://www.deep-ml.com/problems/17", description: "Deep-ML coding problem implementing K-Means clustering from scratch", badge: "Medium" },
           { title: "Predicting Loan Default Risk – Kaggle", url: "https://www.kaggle.com/c/home-credit-default-risk", description: "Kaggle competition on predicting loan default risk", badge: "Medium" },
           { title: "Sentiment Analysis on Movie Reviews – Kaggle", url: "https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews", description: "Kaggle competition on classifying movie review sentiment", badge: "Medium" },
+          { title: "Online Softmax – Idlemachines", url: "https://idlemachines.co.uk/questions/online-softmax", description: "Idlemachines NumPy problem implementing the streaming softmax behind FlashAttention", badge: "Medium" },
         ],
       },
       {
@@ -652,6 +654,7 @@ export const sections: Section[] = [
           { title: "Decision Tree Learning", url: "https://www.deep-ml.com/problems/20", description: "Deep-ML coding problem implementing decision tree learning", badge: "Hard" },
           { title: "Implement a Simple RNN with Backpropagation", url: "https://www.deep-ml.com/problems/62", description: "Deep-ML coding problem implementing an RNN with backpropagation from scratch", badge: "Hard" },
           { title: "GANs for Image Synthesis – Kaggle", url: "https://www.kaggle.com/c/generative-dog-images", description: "Kaggle competition on generating images with GANs", badge: "Hard" },
+          { title: "MLA Weight Absorption – Idlemachines", url: "https://idlemachines.co.uk/questions/mla-absorbed-inference", description: "Idlemachines NumPy problem folding DeepSeek MLA projections into the latent KV cache for inference", badge: "Hard" },
         ],
       },
     ],
