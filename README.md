@@ -45,8 +45,8 @@
 | --- | ---: |
 | Sections | 33 |
 | Subsections | 26 |
-| Resources | 323 |
-| New (marked NEW) | 92 |
+| Resources | 324 |
+| New (marked NEW) | 93 |
 | GitHub repos | 60 |
 
 </div>
@@ -87,7 +87,7 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [Certifications](https://everythingaiml.thedeveloperstory.com/#certifications) | 4 |
 | [Books](https://everythingaiml.thedeveloperstory.com/#books) | 8 |
 | [Must-Read Research Papers](https://everythingaiml.thedeveloperstory.com/#papers) | 11 |
-| [Tools and Frameworks](https://everythingaiml.thedeveloperstory.com/#tools-frameworks) | 17 |
+| [Tools and Frameworks](https://everythingaiml.thedeveloperstory.com/#tools-frameworks) | 18 |
 | [YouTube Channels](https://everythingaiml.thedeveloperstory.com/#youtube) | 5 |
 | [Research Blogs](https://everythingaiml.thedeveloperstory.com/#research-blogs) | 7 |
 | [Applied AI/ML Blogs](https://everythingaiml.thedeveloperstory.com/#applied-blogs) | 8 |
