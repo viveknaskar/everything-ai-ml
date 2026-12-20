@@ -46,7 +46,7 @@
 | Sections | 33 |
 | Subsections | 26 |
 | Resources | 325 |
-| New (marked NEW) | 93 |
+| New (marked NEW) | 94 |
 | GitHub repos | 60 |
 
 </div>
