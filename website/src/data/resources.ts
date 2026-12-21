@@ -505,6 +505,7 @@ export const sections: Section[] = [
       { title: "CV, LLM, VLM Courses – PixelBank", url: "https://pixelbank.dev", description: "PixelBank's course collection on CV, LLMs, and VLMs" },
       { title: "Generative AI for Beginners – Microsoft", url: "https://github.com/microsoft/generative-ai-for-beginners", description: "Free MIT course from Microsoft with 21 lessons on building generative AI apps: prompting, chat and search apps, function calling, RAG and vector databases, AI agents, fine-tuning and security", badge: "NEW" },
       { title: "Data Science for Beginners – Microsoft", url: "https://github.com/microsoft/Data-Science-For-Beginners", description: "Free MIT 10-week, 20-lesson course from Microsoft covering data ethics, statistics, relational and NoSQL data, Python, data preparation, visualization and the data science lifecycle", badge: "NEW" },
+      { title: "LearnMLByDoing", url: "https://learnmlbydoing.dev", description: "Interactive maths, ML and AI course from school maths to LLMs: each lesson pairs a live 3D visualisation with a Python exercise graded in the browser; 22 lessons and 65 practice problems are free without an account", badge: "NEW" },
     ],
   },
   {
@@ -638,6 +639,7 @@ export const sections: Section[] = [
           { title: "Titanic: ML from Disaster – Kaggle", url: "https://www.kaggle.com/c/titanic", description: "Kaggle's classic beginner competition predicting Titanic survival", badge: "Easy" },
           { title: "Predicting House Prices – Kaggle", url: "https://www.kaggle.com/competitions/home-data-for-ml-course", description: "Kaggle competition on predicting house prices with regression", badge: "Easy" },
           { title: "Attention Sink – Idlemachines", url: "https://idlemachines.co.uk/questions/attention-sink", description: "Idlemachines NumPy problem adding a learnt attention sink to softmax attention", badge: "Easy" },
+          { title: "Combined Padding and Causal Mask – LearnMLByDoing", url: "https://learnmlbydoing.dev/practice/padding-and-causal-mask", description: "LearnMLByDoing NumPy problem building the attention mask that hides both padding and future tokens, graded in the browser", badge: "Easy" },
         ],
       },
       {
@@ -648,6 +650,7 @@ export const sections: Section[] = [
           { title: "Predicting Loan Default Risk – Kaggle", url: "https://www.kaggle.com/c/home-credit-default-risk", description: "Kaggle competition on predicting loan default risk", badge: "Medium" },
           { title: "Sentiment Analysis on Movie Reviews – Kaggle", url: "https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews", description: "Kaggle competition on classifying movie review sentiment", badge: "Medium" },
           { title: "Online Softmax – Idlemachines", url: "https://idlemachines.co.uk/questions/online-softmax", description: "Idlemachines NumPy problem implementing the streaming softmax behind FlashAttention", badge: "Medium" },
+          { title: "Adam with Bias Correction – LearnMLByDoing", url: "https://learnmlbydoing.dev/practice/adam-step", description: "LearnMLByDoing NumPy problem implementing one Adam optimizer step with bias-corrected moments, graded in the browser", badge: "Medium" },
         ],
       },
       {
