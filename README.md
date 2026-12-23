@@ -45,9 +45,9 @@
 | --- | ---: |
 | Sections | 33 |
 | Subsections | 26 |
-| Resources | 327 |
-| New (marked NEW) | 95 |
-| GitHub repos | 62 |
+| Resources | 328 |
+| New (marked NEW) | 96 |
+| GitHub repos | 63 |
 
 </div>
 
@@ -79,7 +79,7 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [Adopting GenAI in Organizations](https://everythingaiml.thedeveloperstory.com/#adopting-genai) | 5 |
 | [AI Tools for Productivity](https://everythingaiml.thedeveloperstory.com/#ai-productivity) | 16 |
 | [Quantum Computing and PQC](https://everythingaiml.thedeveloperstory.com/#quantum) | 2 |
-| [AI Augmented SDLC](https://everythingaiml.thedeveloperstory.com/#ai-sdlc) | 5 |
+| [AI Augmented SDLC](https://everythingaiml.thedeveloperstory.com/#ai-sdlc) | 6 |
 | [Web Development Basics](https://everythingaiml.thedeveloperstory.com/#web-dev) | 3 |
 | [Coming Innovations in LLMs](https://everythingaiml.thedeveloperstory.com/#innovations) | 1 |
 | [Release Notes](https://everythingaiml.thedeveloperstory.com/#release-notes) | 4 |

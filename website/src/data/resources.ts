@@ -463,6 +463,7 @@ export const sections: Section[] = [
       { title: "GitHub Copilot Fundamentals – Microsoft Learn", url: "https://learn.microsoft.com/en-us/training/paths/copilot/", description: "Microsoft Learn path covering GitHub Copilot fundamentals" },
       { title: "Learn 99% of Claude Code in One Video – Tech With Tim", url: "https://www.youtube.com/watch?v=3TwbE7gv6qo", description: "48-minute walkthrough of setting up and using Claude Code well: models and effort, permission and plan modes, CLAUDE.md, memory, settings, skills, subagents, MCP, hooks, plugins, context management, parallel sessions and code review", badge: "NEW" },
       { title: "Best Practices for Claude Code – Claude Code Docs", url: "https://code.claude.com/docs/en/best-practices", description: "Official guide to steering Claude Code: telling it what it can't see, giving it checks to run, enforcing must-follow rules, steering sessions and letting it run unattended", badge: "NEW" },
+      { title: "nanolize – Lean-Code Skills and Repo Rewriter by NVIDIA", url: "https://github.com/NVlabs/nanolize", description: "Needs a coding agent; the rewriter also needs Python 3.11+, Git and, on Linux, bubblewrap. Apache-2.0 project from NVlabs with skills that keep agent-written code and code-rendered video lean, and a tool that rewrites an existing repository into a smaller one while checking the behaviors you select, leaving your checkout and branch untouched", badge: "NEW" },
     ],
   },
   {
