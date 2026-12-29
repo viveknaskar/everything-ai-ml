@@ -45,7 +45,7 @@
 | --- | ---: |
 | Sections | 33 |
 | Subsections | 26 |
-| Resources | 339 |
+| Resources | 340 |
 | New (marked NEW) | 107 |
 | GitHub repos | 73 |
 
@@ -75,7 +75,7 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [MLOps and GenAIOps](https://everythingaiml.thedeveloperstory.com/#mlops) | 5 |
 | [Security](https://everythingaiml.thedeveloperstory.com/#security) | 5 |
 | [Google Cloud AI and ML](https://everythingaiml.thedeveloperstory.com/#google-cloud) | 8 |
-| [AI Cost Optimization](https://everythingaiml.thedeveloperstory.com/#cost-optimization) | 4 |
+| [AI Cost Optimization](https://everythingaiml.thedeveloperstory.com/#cost-optimization) | 5 |
 | [Adopting GenAI in Organizations](https://everythingaiml.thedeveloperstory.com/#adopting-genai) | 5 |
 | [AI Tools for Productivity](https://everythingaiml.thedeveloperstory.com/#ai-productivity) | 16 |
 | [Quantum Computing and PQC](https://everythingaiml.thedeveloperstory.com/#quantum) | 2 |
