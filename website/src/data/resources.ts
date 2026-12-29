@@ -420,6 +420,7 @@ export const sections: Section[] = [
       { title: "Reduce Cost and Improve Your AI Workloads – Google Cloud", url: "https://cloud.google.com/blog/products/ai-machine-learning/reduce-cost-and-improve-your-ai-workloads", description: "Google Cloud blog on optimizing AI workload cost and performance" },
       { title: "Vertex AI Pricing", url: "https://cloud.google.com/vertex-ai/pricing", description: "Official pricing page for Google Cloud's Vertex AI" },
       { title: "Free LLM API Hub", url: "https://freellmapihub.com/", description: "Dated, sourced directory of free-tier and trial-credit LLM APIs for prototyping at zero cost" },
+      { title: "Estimating web search costs with Exa, Tavily and Brave", url: "https://agentparts.dev/guides/exa-vs-tavily-vs-brave-search/", description: "Free calculator for search and page retrieval costs, with monthly credits and pricing sources. No account required." },
     ],
   },
   {
