@@ -518,7 +518,7 @@ export const sections: Section[] = [
       { title: "CV, LLM, VLM Courses – PixelBank", url: "https://pixelbank.dev", description: "PixelBank's course collection on CV, LLMs, and VLMs" },
       { title: "Generative AI for Beginners – Microsoft", url: "https://github.com/microsoft/generative-ai-for-beginners", description: "Free MIT course from Microsoft with 21 lessons on building generative AI apps: prompting, chat and search apps, function calling, RAG and vector databases, AI agents, fine-tuning and security", badge: "NEW" },
       { title: "Data Science for Beginners – Microsoft", url: "https://github.com/microsoft/Data-Science-For-Beginners", description: "Free MIT 10-week, 20-lesson course from Microsoft covering data ethics, statistics, relational and NoSQL data, Python, data preparation, visualization and the data science lifecycle", badge: "NEW" },
-      { title: "LearnMLByDoing", url: "https://learnmlbydoing.dev", description: "24 of 71 lessons and 183 of 727 practice problems are free without an account; the rest need a paid Pro plan. Interactive maths, ML and AI course from school maths to LLMs, pairing live 3D visualisations with Python exercises graded in the browser.", badge: "NEW" },
+      { title: "LearnMLByDoing", url: "https://learnmlbydoing.dev", description: "24 of 71 lessons and 183 of 727 practice problems are free without an account; the rest need a paid Pro plan. Lowpoint, its gradient descent coding game, is completely free. Interactive maths, ML and AI course with 11 tracks from school maths to LLMs, pairing live 3D visualisations with Python exercises graded in the browser.", badge: "NEW" },
     ],
   },
   {
