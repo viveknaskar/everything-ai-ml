@@ -176,6 +176,16 @@ export default function Home() {
               </a>
               {" · "}
               <a
+                href="https://www.youtube.com/@thedeveloperstory"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+                style={{ color: "var(--accent-text)" }}
+              >
+                YouTube
+              </a>
+              {" · "}
+              <a
                 href="https://github.com/viveknaskar/everything-ai-ml"
                 target="_blank"
                 rel="noopener noreferrer"

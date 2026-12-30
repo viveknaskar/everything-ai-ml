@@ -15,23 +15,29 @@
 <div align="center">
 <table aria-label="Everything AI/ML links">
 <tr>
-<td width="33%" align="center">
+<td width="25%" align="center">
   <a href="https://everythingaiml.thedeveloperstory.com/">
     <strong>Live Site</strong>
   </a><br />
   <sub>Browse the interactive cheatsheet</sub>
 </td>
-<td width="33%" align="center">
+<td width="25%" align="center">
   <a href="https://github.com/sponsors/viveknaskar">
     <strong>Sponsor</strong>
   </a><br />
   <sub>Fund the project</sub>
 </td>
-<td width="33%" align="center">
+<td width="25%" align="center">
   <a href="https://savvymonk.substack.com/">
     <strong>Newsletter</strong>
   </a><br />
   <sub>SavvyMonk: stay updated with the latest in AI</sub>
+</td>
+<td width="25%" align="center">
+  <a href="https://www.youtube.com/@thedeveloperstory">
+    <strong>YouTube</strong>
+  </a><br />
+  <sub>Watch The Developer Story</sub>
 </td>
 </tr>
 </table>
