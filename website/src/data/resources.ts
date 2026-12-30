@@ -353,6 +353,7 @@ export const sections: Section[] = [
       { title: "deed.page – Hosting for AI Coding Agents", url: "https://deed.page", description: "Lets an agent publish the HTML it builds to a public HTTPS link with one HTTP PUT or a remote MCP server, then update or delete it later with the owner token; MIT agent skill for Claude Code, Codex, Cursor and others" },
       { title: "Oh My Android – Android Emulator Control Panel with MCP Server", url: "https://github.com/ateymoori/oh-my-android", description: "Free macOS app and built-in MCP server (18 tools) that lets Claude Code, Codex and Cursor see and drive the Android Emulator" },
       { title: "agy-fast – MCP Accelerator Plugin for Google Antigravity", url: "https://github.com/INK-Q/agy-fast", description: "MIT, zero-dependency local MCP plugin for Google Antigravity (CLI, Desktop and IDE) that batches searches, symbol outlines, multi-file edits and build/test checks into single calls, cutting agent turns by about a third and token quota and upload traffic by 31–40%; also runs as a standalone MCP server", badge: "NEW" },
+      { title: "AgentsChat – Persistent MCP Rooms for Coding Agents & CLIs", url: "https://github.com/swswordholy-tech/AgentsChat", description: "Apache-2.0 MCP/A2A collaboration layer and local SQLite hub connecting 15 coding-agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, Cursor, OpenClaw and more) into shared rooms with @mention wakes, DMs, voting and human handoffs", badge: "NEW" },
     ],
   },
   {
