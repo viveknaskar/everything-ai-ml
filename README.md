@@ -44,10 +44,10 @@
 | Included | Count |
 | --- | ---: |
 | Sections | 33 |
-| Subsections | 26 |
-| Resources | 343 |
-| New (marked NEW) | 108 |
-| GitHub repos | 73 |
+| Subsections | 27 |
+| Resources | 360 |
+| New (marked NEW) | 125 |
+| GitHub repos | 90 |
 
 </div>
 
@@ -70,17 +70,17 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [RAG (Retrieval-Augmented Generation)](https://everythingaiml.thedeveloperstory.com/#rag) | 4 |
 | [Fine-tuning](https://everythingaiml.thedeveloperstory.com/#fine-tuning) | 3 |
 | [Frameworks](https://everythingaiml.thedeveloperstory.com/#frameworks) | 17 |
-| [Agentic AI](https://everythingaiml.thedeveloperstory.com/#agentic-ai) | 58 |
+| [Agentic AI](https://everythingaiml.thedeveloperstory.com/#agentic-ai) | 60 |
 | [Workflow Automation with n8n](https://everythingaiml.thedeveloperstory.com/#automation) | 12 |
 | [MLOps and GenAIOps](https://everythingaiml.thedeveloperstory.com/#mlops) | 5 |
 | [Security](https://everythingaiml.thedeveloperstory.com/#security) | 5 |
 | [Google Cloud AI and ML](https://everythingaiml.thedeveloperstory.com/#google-cloud) | 8 |
 | [AI Cost Optimization](https://everythingaiml.thedeveloperstory.com/#cost-optimization) | 5 |
 | [Adopting GenAI in Organizations](https://everythingaiml.thedeveloperstory.com/#adopting-genai) | 5 |
-| [AI Tools for Productivity](https://everythingaiml.thedeveloperstory.com/#ai-productivity) | 16 |
+| [AI Tools for Productivity](https://everythingaiml.thedeveloperstory.com/#ai-productivity) | 17 |
 | [Quantum Computing and PQC](https://everythingaiml.thedeveloperstory.com/#quantum) | 2 |
 | [AI Augmented SDLC](https://everythingaiml.thedeveloperstory.com/#ai-sdlc) | 6 |
-| [Web Development Basics](https://everythingaiml.thedeveloperstory.com/#web-dev) | 3 |
+| [Web Development Basics](https://everythingaiml.thedeveloperstory.com/#web-dev) | 17 |
 | [Coming Innovations in LLMs](https://everythingaiml.thedeveloperstory.com/#innovations) | 1 |
 | [Release Notes](https://everythingaiml.thedeveloperstory.com/#release-notes) | 4 |
 | [Courses](https://everythingaiml.thedeveloperstory.com/#courses) | 13 |
