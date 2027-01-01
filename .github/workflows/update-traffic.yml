@@ -27,10 +27,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
         run: node website/scripts/update-traffic.mjs
 
+      # Collected daily because GitHub only keeps 14 days of traffic. The site only
+      # shows the visitor total, so just Monday's commit (or a manual run) deploys;
+      # any other push also picks up the latest numbers.
       - name: Commit updated traffic history
         run: |
+          message="chore: update traffic history"
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then
+            message="$message [skip ci]"
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add website/src/data/traffic-history.json website/src/data/visitor-count.json
-          git diff --cached --quiet || git commit -m "chore: update traffic history"
+          git diff --cached --quiet || git commit -m "$message"
           git push
