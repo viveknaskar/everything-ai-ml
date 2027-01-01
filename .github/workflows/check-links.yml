@@ -1,0 +1,59 @@
+name: Check links
+
+# Keeps one open issue listing dead resource links, and closes it once they're fixed.
+on:
+  schedule:
+    - cron: "0 7 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: check-links
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      # No npm install: the script only uses Node itself.
+      - name: Check links
+        id: check
+        run: |
+          code=0
+          npm run -s check:links --prefix website -- --out "$RUNNER_TEMP/report.md" || code=$?
+          # 1 means bad links were found; anything higher means the check broke.
+          if [ "$code" -gt 1 ]; then exit "$code"; fi
+          echo "broken=$code" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BROKEN: ${{ steps.check.outputs.broken }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Dead links in the resource list"
+          number=$(gh issue list --state open --author "app/github-actions" --limit 100 --json number,title \
+            --jq "[.[] | select(.title == \"$title\")][0].number // empty")
+          if [ "$BROKEN" = 1 ]; then
+            printf '\nUpdated by the [weekly link check](%s). Fix the entries in `website/src/data/resources.ts`; this issue closes itself once the check passes.\n' "$RUN_URL" >> "$RUNNER_TEMP/report.md"
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --body-file "$RUNNER_TEMP/report.md"
+            else
+              gh issue create --title "$title" --body-file "$RUNNER_TEMP/report.md"
+            fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "All links work again: $RUN_URL"
+          fi

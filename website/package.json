@@ -9,6 +9,7 @@
     "lint": "next lint",
     "gen:readme": "node scripts/generate-readme.mjs",
     "check:readme": "node scripts/generate-readme.mjs --check",
+    "check:links": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-links.mjs",
     "wait:ci": "node scripts/wait-for-ci.mjs",
     "test": "vitest run"
   },
