@@ -4,19 +4,18 @@ import Header from "@/components/Header";
 import PathCardProgress from "@/components/PathCardProgress";
 import { levelStyle } from "@/components/levelStyle";
 import { paths, getPath, formatHours } from "@/data/paths";
-
-const SITE_URL = "https://everythingaiml.thedeveloperstory.com";
+import { SITE_URL, socialMetadata } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Learning Paths – Everything AI/ML",
   description:
     "Free, guided AI learning paths: how LLMs work, prompting, everyday AI tools, research, data analysis, automation, local models, AI agents, web development and coding agents. Each path has steps, a project and an AI tutor prompt.",
   alternates: { canonical: `${SITE_URL}/paths` },
-  openGraph: {
+  ...socialMetadata({
     title: "Learning Paths – Everything AI/ML",
     description: "Guided, free AI learning paths with steps, a project and an AI tutor prompt.",
     url: `${SITE_URL}/paths`,
-  },
+  }),
 };
 
 export default function PathsPage() {

@@ -5,8 +5,7 @@ import Header from "@/components/Header";
 import PathProgress, { type ResolvedStep } from "@/components/PathProgress";
 import { levelStyle } from "@/components/levelStyle";
 import { paths, getPath, findResource, formatHours } from "@/data/paths";
-
-const SITE_URL = "https://everythingaiml.thedeveloperstory.com";
+import { SITE_URL, socialMetadata } from "@/data/site";
 
 type Params = { id: string };
 
@@ -25,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title,
     description: path.summary,
     alternates: { canonical: `${SITE_URL}/paths/${path.id}` },
-    openGraph: { title, description: path.summary, url: `${SITE_URL}/paths/${path.id}` },
+    ...socialMetadata({ title, description: path.summary, url: `${SITE_URL}/paths/${path.id}` }),
   };
 }
 
