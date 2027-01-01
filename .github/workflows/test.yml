@@ -1,10 +1,15 @@
 name: Test
 
-# On pushes to main, both deploy workflows call this one and wait for it to pass.
+# On pushes to main, deploy.yml calls this once and both deploys wait for it.
 on:
   pull_request:
   workflow_call:
   workflow_dispatch:
+
+# A new push to a pull request cancels its older run. Deploys are never cancelled.
+concurrency:
+  group: test-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   test:
@@ -26,5 +31,8 @@ jobs:
       - name: Run tests
         run: cd website && npm test
 
+      # Skipped when called by deploy.yml: each deploy job builds its own copy
+      # (the base path differs) and can't publish if that build fails.
       - name: Build
+        if: github.event_name == 'pull_request'
         run: cd website && npm run build
