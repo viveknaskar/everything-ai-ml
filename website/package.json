@@ -9,6 +9,7 @@
     "lint": "next lint",
     "gen:readme": "node scripts/generate-readme.mjs",
     "check:readme": "node scripts/generate-readme.mjs --check",
+    "wait:ci": "node scripts/wait-for-ci.mjs",
     "test": "vitest run"
   },
   "dependencies": {
