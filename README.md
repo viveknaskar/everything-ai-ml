@@ -51,7 +51,7 @@
 | --- | ---: |
 | Sections | 33 |
 | Subsections | 27 |
-| Resources | 362 |
+| Resources | 360 |
 | New (marked NEW) | 127 |
 | GitHub repos | 92 |
 
@@ -70,7 +70,7 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [AI/ML Key Concepts](https://everythingaiml.thedeveloperstory.com/#key-concepts) | 16 |
 | [AI/ML Building Blocks](https://everythingaiml.thedeveloperstory.com/#building-blocks) | 12 |
 | [AI/ML Roadmap](https://everythingaiml.thedeveloperstory.com/#roadmap) | 26 |
-| [Generative AI – General](https://everythingaiml.thedeveloperstory.com/#genai-general) | 13 |
+| [Generative AI – General](https://everythingaiml.thedeveloperstory.com/#genai-general) | 12 |
 | [Generative AI – Advanced](https://everythingaiml.thedeveloperstory.com/#genai-advanced) | 6 |
 | [Prompt Engineering](https://everythingaiml.thedeveloperstory.com/#prompt-engineering) | 13 |
 | [RAG (Retrieval-Augmented Generation)](https://everythingaiml.thedeveloperstory.com/#rag) | 4 |
@@ -80,7 +80,7 @@ Every resource lives on the [website](https://everythingaiml.thedeveloperstory.c
 | [Workflow Automation with n8n](https://everythingaiml.thedeveloperstory.com/#automation) | 12 |
 | [MLOps and GenAIOps](https://everythingaiml.thedeveloperstory.com/#mlops) | 5 |
 | [Security](https://everythingaiml.thedeveloperstory.com/#security) | 5 |
-| [Google Cloud AI and ML](https://everythingaiml.thedeveloperstory.com/#google-cloud) | 8 |
+| [Google Cloud AI and ML](https://everythingaiml.thedeveloperstory.com/#google-cloud) | 7 |
 | [AI Cost Optimization](https://everythingaiml.thedeveloperstory.com/#cost-optimization) | 5 |
 | [Adopting GenAI in Organizations](https://everythingaiml.thedeveloperstory.com/#adopting-genai) | 5 |
 | [AI Tools for Productivity](https://everythingaiml.thedeveloperstory.com/#ai-productivity) | 17 |

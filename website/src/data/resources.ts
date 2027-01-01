@@ -156,7 +156,6 @@ export const sections: Section[] = [
         heading: "Learning Paths",
         resources: [
           { title: "Beginner: Introduction to Generative AI", url: "https://www.cloudskillsboost.google/paths/118", description: "Google Cloud Skills Boost path introducing generative AI fundamentals", badge: "Beginner" },
-          { title: "Intermediate: Gemini for Google Cloud", url: "https://www.coursera.org/specializations/gemini-for-google-cloud-learning-path", description: "Included with Coursera Plus. Google Cloud's seven-course path on using Gemini within Google Cloud", badge: "Intermediate" },
           { title: "Advanced: Generative AI for Developers", url: "https://www.cloudskillsboost.google/paths/183", description: "Advanced Google Cloud path on building with generative AI", badge: "Advanced" },
         ],
       },
@@ -404,7 +403,6 @@ export const sections: Section[] = [
       {
         heading: "Learning Paths on Cloud Skills Boost",
         resources: [
-          { title: "Gemini for Google Cloud", url: "https://www.coursera.org/specializations/gemini-for-google-cloud-learning-path", description: "Included with Coursera Plus. Google Cloud's seven-course path on using Gemini within Google Cloud" },
           { title: "Beginner: Introduction to Generative AI", url: "https://www.cloudskillsboost.google/paths/118", description: "Google Cloud Skills Boost path introducing generative AI fundamentals", badge: "Beginner" },
           { title: "Intermediate: Generative AI Labs with Gemini", url: "https://www.cloudskillsboost.google/paths/1872", description: "Hands-on labs for generative AI with Gemini", badge: "Intermediate" },
           { title: "Deploy and Manage Generative AI Models", url: "https://www.skills.google/paths/1283", description: "Learning path on deploying and managing generative AI models on Google Cloud" },
