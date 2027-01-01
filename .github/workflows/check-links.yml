@@ -45,7 +45,8 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           title="Dead links in the resource list"
-          number=$(gh issue list --state open --author "app/github-actions" --limit 100 --json number,title \
+          # Only issues this workflow opened: anyone can open one with the same title.
+          number=$(gh api "repos/$GH_REPO/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
             --jq "[.[] | select(.title == \"$title\")][0].number // empty")
           if [ "$BROKEN" = 1 ]; then
             printf '\nUpdated by the [weekly link check](%s). Fix the entries in `website/src/data/resources.ts`; this issue closes itself once the check passes.\n' "$RUN_URL" >> "$RUNNER_TEMP/report.md"
