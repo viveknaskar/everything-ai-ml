@@ -34,7 +34,7 @@ export const sections: Section[] = [
       { title: "Clustering Algorithms", url: "https://scikit-learn.org/stable/modules/clustering.html", description: "Scikit-learn documentation on clustering algorithms" },
       { title: "Bayesian Inference", url: "https://www.statlect.com/fundamentals-of-statistics/Bayesian-inference", description: "StatLect lecture notes on Bayesian inference fundamentals" },
       { title: "Time Series Analysis", url: "https://otexts.com/fpp3/", description: "Free online textbook on forecasting and time series analysis" },
-      { title: "Self-Supervised Learning", url: "https://lilianweng.github.io/posts/2021-05-31-self-supervised-learning/", description: "Lilian Weng's deep dive into self-supervised learning methods" },
+      { title: "Self-Supervised Learning", url: "https://lilianweng.github.io/posts/2019-11-10-self-supervised/", description: "Lilian Weng's deep dive into self-supervised learning methods" },
     ],
     subsections: [
       {
@@ -111,7 +111,7 @@ export const sections: Section[] = [
         resources: [
           { title: "NLP Course – Hugging Face", url: "https://huggingface.co/learn/nlp-course/chapter1/1", description: "Hugging Face's free course on NLP with transformers" },
           { title: "Deep RL Course – Hugging Face", url: "https://huggingface.co/learn/deep-rl-course/unit0/introduction", description: "Hugging Face's free course on deep reinforcement learning" },
-          { title: "Computer Vision – Kaggle", url: "https://www.kaggle.com/learn/computer-vision", description: "Kaggle's hands-on computer vision mini-course" },
+          { title: "Computer Vision – Kaggle", url: "https://www.kaggle.com/code/ryanholbrook/the-convolutional-classifier", description: "First lesson notebook of Kaggle's hands-on computer vision mini-course; the course page itself is gone" },
           { title: "Deep Learning – CS231n Stanford", url: "https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PLSVEhWrZWDHQTBmWZufjxpw3s8sveJtnJ", description: "Stanford's CS231n course on CNNs for visual recognition" },
           { title: "Computer Vision, LLM, VLM Courses – PixelBank", url: "https://pixelbank.dev", description: "PixelBank's course collection on CV, LLMs, and VLMs" },
         ],
@@ -156,15 +156,15 @@ export const sections: Section[] = [
         heading: "Learning Paths",
         resources: [
           { title: "Beginner: Introduction to Generative AI", url: "https://www.cloudskillsboost.google/paths/118", description: "Google Cloud Skills Boost path introducing generative AI fundamentals", badge: "Beginner" },
-          { title: "Intermediate: Gemini for Google Cloud", url: "https://www.cloudskillsboost.google/paths/236", description: "Learning path on using Gemini within Google Cloud", badge: "Intermediate" },
+          { title: "Intermediate: Gemini for Google Cloud", url: "https://www.coursera.org/specializations/gemini-for-google-cloud-learning-path", description: "Included with Coursera Plus. Google Cloud's seven-course path on using Gemini within Google Cloud", badge: "Intermediate" },
           { title: "Advanced: Generative AI for Developers", url: "https://www.cloudskillsboost.google/paths/183", description: "Advanced Google Cloud path on building with generative AI", badge: "Advanced" },
         ],
       },
       {
         heading: "Coursera Courses",
         resources: [
-          { title: "GenAI for Executives & Business Leaders: An Introduction", url: "https://www.coursera.org/learn/genai-for-executives-and-business-leaders-an-introduction", description: "Coursera course introducing generative AI concepts for business leaders" },
-          { title: "GenAI for Execs & Business Leaders: Integration Strategy", url: "https://www.coursera.org/learn/genai-for-execs-and-business-leaders-integration-strategy", description: "Coursera course on integrating generative AI into business strategy" },
+          { title: "GenAI for Executives & Business Leaders: An Introduction", url: "https://www.coursera.org/learn/generative-ai-for-executives-business-leaders-introduction", description: "Coursera course introducing generative AI concepts for business leaders" },
+          { title: "GenAI for Execs & Business Leaders: Integration Strategy", url: "https://www.coursera.org/learn/generative-ai-for-executives-and-business-leaders-integration-strategy", description: "Coursera course on integrating generative AI into business strategy" },
           { title: "GenAI for Product R&D Teams", url: "https://www.coursera.org/learn/genai-for-product-rd-teams", description: "Coursera course on applying generative AI in product R&D" },
           { title: "GenAI for Product Managers", url: "https://www.coursera.org/learn/genai-for-product-managers", description: "Coursera course on generative AI for product management" },
         ],
@@ -404,14 +404,14 @@ export const sections: Section[] = [
       {
         heading: "Learning Paths on Cloud Skills Boost",
         resources: [
-          { title: "Gemini for Google Cloud", url: "https://www.cloudskillsboost.google/paths/236", description: "Learning path on using Gemini within Google Cloud" },
+          { title: "Gemini for Google Cloud", url: "https://www.coursera.org/specializations/gemini-for-google-cloud-learning-path", description: "Included with Coursera Plus. Google Cloud's seven-course path on using Gemini within Google Cloud" },
           { title: "Beginner: Introduction to Generative AI", url: "https://www.cloudskillsboost.google/paths/118", description: "Google Cloud Skills Boost path introducing generative AI fundamentals", badge: "Beginner" },
           { title: "Intermediate: Generative AI Labs with Gemini", url: "https://www.cloudskillsboost.google/paths/1872", description: "Hands-on labs for generative AI with Gemini", badge: "Intermediate" },
-          { title: "Deploy and Manage Generative AI Models", url: "https://www.cloudskillsboost.google/paths/887", description: "Learning path on deploying and managing generative AI models on Google Cloud" },
+          { title: "Deploy and Manage Generative AI Models", url: "https://www.skills.google/paths/1283", description: "Learning path on deploying and managing generative AI models on Google Cloud" },
           { title: "Machine Learning Engineer Learning Path", url: "https://www.cloudskillsboost.google/paths/17", description: "Google Cloud's learning path for machine learning engineers" },
-          { title: "Build and Modernize Applications With Generative AI", url: "https://www.cloudskillsboost.google/paths/878", description: "Learning path on modernizing applications with generative AI" },
-          { title: "Integrate Generative AI Into Your Data Workflow", url: "https://www.cloudskillsboost.google/paths/882", description: "Learning path on integrating generative AI into data workflows" },
-          { title: "Generate Smarter Generative AI Outputs", url: "https://www.cloudskillsboost.google/paths/880", description: "Learning path on improving generative AI output quality" },
+          { title: "Build and Modernize Applications With Generative AI", url: "https://www.skills.google/paths/1282", description: "Learning path on modernizing applications with generative AI" },
+          { title: "Integrate Generative AI Into Your Data Workflow", url: "https://www.skills.google/paths/1281", description: "Learning path on integrating generative AI into data workflows" },
+          { title: "Generate Smarter Generative AI Outputs", url: "https://www.skills.google/paths/1284", description: "Learning path on improving generative AI output quality" },
         ],
       },
     ],
@@ -466,7 +466,7 @@ export const sections: Section[] = [
     title: "Quantum Computing and PQC",
     resources: [
       { title: "Introduction to Post-Quantum Cryptography – edX (UMBC)", url: "https://www.edx.org/learn/computer-science/university-system-of-maryland-introduction-to-post-quantum-cryptography", description: "University of Maryland's edX course on post-quantum cryptography" },
-      { title: "Practical Introduction to Quantum-Safe Cryptography – IBM Quantum", url: "https://learning.quantum.ibm.com/course/practical-introduction-to-quantum-safe-cryptography/quantum-safe-cryptography", description: "IBM Quantum's course on quantum-safe cryptography" },
+      { title: "Fundamentals of Encryption & Quantum-Safe Techniques – IBM", url: "https://cognitiveclass.ai/courses/fundamentals-of-encryption-quantum-safe-techniques", description: "IBM's beginner course (about 3 hours) on encryption, key management and quantum-safe cryptography" },
     ],
   },
   {
@@ -655,7 +655,7 @@ export const sections: Section[] = [
       { title: "NVIDIA Deep Learning Blog", url: "https://blogs.nvidia.com/blog/category/deep-learning/", description: "NVIDIA's blog covering deep learning research and applications" },
       { title: "AirBnB Engineering – AI & ML", url: "https://medium.com/airbnb-engineering/ai/home", description: "Airbnb Engineering's posts on applied AI and ML" },
       { title: "Spotify Engineering", url: "https://engineering.atspotify.com/", description: "Spotify's engineering blog covering ML and platform work" },
-      { title: "Uber Engineering – AI", url: "https://eng.uber.com/category/articles/ai/", description: "Uber Engineering's articles on applied AI" },
+      { title: "Uber Engineering – AI", url: "https://www.uber.com/us/en/blog/engineering/uber-ai/", description: "Uber Engineering's articles on applied AI" },
       { title: "Netflix Tech Blog", url: "https://netflixtechblog.com/", description: "Netflix's engineering blog covering ML and recommendation systems" },
       { title: "Google AI Blog", url: "https://blog.google/technology/ai/", description: "Google's blog on applied AI products and research" },
     ],
