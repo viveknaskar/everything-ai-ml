@@ -2,6 +2,7 @@
 
 import { Section, Resource } from "@/data/resources";
 import { formatSource } from "@/data/source";
+import { countResources } from "@/data/search";
 
 function badgeStyle(badge: string) {
   const tone =
@@ -70,35 +71,10 @@ function ResourceLink({ resource }: { resource: Resource }) {
   );
 }
 
-interface Props {
-  section: Section;
-  searchQuery: string;
-}
-
-function matchesSearch(resource: Resource, query: string): boolean {
-  if (!query) return true;
-  const q = query.toLowerCase();
-  return (
-    resource.title.toLowerCase().includes(q) ||
-    (resource.description?.toLowerCase().includes(q) ?? false) ||
-    (resource.badge?.toLowerCase().includes(q) ?? false)
-  );
-}
-
-export default function ResourceSection({ section, searchQuery }: Props) {
-  const keep = (r: Resource) => matchesSearch(r, searchQuery);
-  const filtered = {
-    resources: (section.resources ?? []).filter(keep),
-    subsections: (section.subsections ?? [])
-      .map((sub) => ({ ...sub, resources: sub.resources.filter(keep) }))
-      .filter((sub) => sub.resources.length > 0),
-  };
-
-  const totalVisible =
-    filtered.resources.length +
-    filtered.subsections.reduce((a, s) => a + s.resources.length, 0);
-
-  if (searchQuery && totalVisible === 0) return null;
+/** One section of the list, already filtered by the search (see data/search.ts). */
+export default function ResourceSection({ section }: { section: Section }) {
+  const resources = section.resources ?? [];
+  const total = countResources(section);
 
   return (
     <section id={section.id} className="mb-14">
@@ -107,19 +83,19 @@ export default function ResourceSection({ section, searchQuery }: Props) {
           {section.title}
         </h2>
         <span className="text-sm shrink-0 tabular-nums" style={{ color: "var(--text-muted)" }}>
-          {totalVisible} {totalVisible === 1 ? "resource" : "resources"}
+          {total} {total === 1 ? "resource" : "resources"}
         </span>
       </div>
 
-      {filtered.resources.length > 0 && (
+      {resources.length > 0 && (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 mb-6">
-          {filtered.resources.map((resource) => (
+          {resources.map((resource) => (
             <ResourceLink key={resource.url} resource={resource} />
           ))}
         </div>
       )}
 
-      {filtered.subsections.map((sub) => (
+      {section.subsections?.map((sub) => (
         <div key={sub.heading} className="mb-6">
           <h3 className="text-sm font-semibold mb-2" style={{ color: "var(--text-secondary)" }}>
             {sub.heading}

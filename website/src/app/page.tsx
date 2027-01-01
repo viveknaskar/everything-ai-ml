@@ -1,11 +1,12 @@
 "use client";
 
-import { useState, useCallback } from "react";
+import { useState, useCallback, useMemo } from "react";
 import Header from "@/components/Header";
 import Sidebar from "@/components/Sidebar";
 import ResourceSection from "@/components/ResourceSection";
 import PageViews from "@/components/PageViews";
 import { sections } from "@/data/resources";
+import { countResources, filterSections } from "@/data/search";
 import { paths } from "@/data/paths";
 import visitorCount from "@/data/visitor-count.json";
 
@@ -18,13 +19,10 @@ export default function Home() {
     setSearchQuery(query);
   }, []);
 
-  const totalResources = sections.reduce(
-    (acc, s) =>
-      acc +
-      (s.resources?.length ?? 0) +
-      (s.subsections?.reduce((a, sub) => a + sub.resources.length, 0) ?? 0),
-    0
-  );
+  const isSearching = searchQuery.trim() !== "";
+  const visibleSections = useMemo(() => filterSections(sections, searchQuery), [searchQuery]);
+  const visibleCount = visibleSections.reduce((n, s) => n + countResources(s), 0);
+  const totalResources = sections.reduce((n, s) => n + countResources(s), 0);
 
   const totalGithubVisitors = visitorCount.count;
 
@@ -33,11 +31,11 @@ export default function Home() {
       <Header onSearch={handleSearch} />
 
       <div className="max-w-screen-2xl mx-auto flex">
-        <Sidebar />
+        <Sidebar visibleSections={visibleSections} />
 
         <main className="flex-1 min-w-0 px-4 md:px-8 py-8">
           {/* Hero */}
-          {!searchQuery && (
+          {!isSearching && (
             <div
               className="mb-10 p-6 md:p-8 rounded-2xl"
               style={{ background: "var(--bg-card)", border: "1px solid var(--border)" }}
@@ -126,24 +124,35 @@ export default function Home() {
           )}
 
           {/* Search result header */}
-          {searchQuery && (
-            <div className="mb-6 flex items-center gap-3">
-              <span style={{ color: "var(--text-secondary)" }}>
-                Results for{" "}
-                <strong style={{ color: "var(--text-primary)" }}>
-                  &quot;{searchQuery}&quot;
-                </strong>
-              </span>
-            </div>
+          {/* Always rendered, so screen readers announce it when it changes */}
+          <div role="status" className={isSearching ? "mb-6" : undefined} style={{ color: "var(--text-secondary)" }}>
+            {isSearching && (
+              <>
+                {visibleCount === 0 ? "No results" : `${visibleCount} ${visibleCount === 1 ? "result" : "results"}`} for{" "}
+                <strong style={{ color: "var(--text-primary)" }}>&quot;{searchQuery.trim()}&quot;</strong>
+              </>
+            )}
+          </div>
+          {visibleCount === 0 && (
+            <p className="text-sm" style={{ color: "var(--text-secondary)" }}>
+              Try fewer or shorter words, or{" "}
+              <a
+                href="https://github.com/viveknaskar/everything-ai-ml/issues/new/choose"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline"
+                style={{ color: "var(--accent-text)" }}
+              >
+                suggest a resource
+                <span className="sr-only"> (opens in a new tab)</span>
+              </a>
+              .
+            </p>
           )}
 
           {/* Sections */}
-          {sections.map((section) => (
-            <ResourceSection
-              key={section.id}
-              section={section}
-              searchQuery={searchQuery}
-            />
+          {visibleSections.map((section) => (
+            <ResourceSection key={section.id} section={section} />
           ))}
 
           {/* Footer */}

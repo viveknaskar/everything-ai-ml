@@ -1,11 +1,15 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { sections } from "@/data/resources";
+import { useEffect, useRef, useState } from "react";
+import { sections, type Section } from "@/data/resources";
+import { countResources } from "@/data/search";
 
-export default function Sidebar() {
+/** Lists only the sections on the page, so no link points at one hidden by search. */
+export default function Sidebar({ visibleSections }: { visibleSections: Section[] }) {
   const [active, setActive] = useState<string>("");
   const [isOpen, setIsOpen] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+  const closeRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -20,20 +24,41 @@ export default function Sidebar() {
       { rootMargin: "-20% 0px -70% 0px" }
     );
 
-    sections.forEach((s) => {
+    visibleSections.forEach((s) => {
       const el = document.getElementById(s.id);
       if (el) observer.observe(el);
     });
 
     return () => observer.disconnect();
-  }, []);
+    // Sections filtered out by a search come back as new elements, so observe again.
+  }, [visibleSections]);
 
-  const NavList = () => (
-    <nav className="flex flex-col gap-0.5">
-      {sections.map((section) => (
+  const close = () => {
+    setIsOpen(false);
+    toggleRef.current?.focus();
+  };
+
+  useEffect(() => {
+    if (!isOpen) return;
+    closeRef.current?.focus();
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      setIsOpen(false);
+      toggleRef.current?.focus();
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [isOpen]);
+
+  // A plain value, not a component: a component defined here would be a new type
+  // on every render, recreating the links and dropping keyboard focus.
+  const navList = (
+    <nav aria-label="Sections" className="flex flex-col gap-0.5">
+      {visibleSections.map((section) => (
         <a
           key={section.id}
           href={`#${section.id}`}
+          aria-current={active === section.id ? "location" : undefined}
           onClick={() => setIsOpen(false)}
           className="flex items-center gap-2 px-3 py-1.5 rounded-lg text-sm transition-all"
           style={{
@@ -72,6 +97,10 @@ export default function Sidebar() {
     <>
       {/* Mobile toggle */}
       <button
+        ref={toggleRef}
+        type="button"
+        aria-expanded={isOpen}
+        aria-controls="sections-drawer"
         className="fixed bottom-4 right-4 z-50 md:hidden flex items-center gap-2 px-4 py-3 rounded-full shadow-lg text-sm font-medium"
         style={{
           background: "var(--button-bg)",
@@ -90,19 +119,23 @@ export default function Sidebar() {
         <div
           className="fixed inset-0 z-40 md:hidden"
           style={{ background: "var(--overlay)" }}
-          onClick={() => setIsOpen(false)}
+          onClick={close}
         />
       )}
 
       {/* Mobile drawer */}
       <div
+        id="sections-drawer"
+        inert={!isOpen}
         className={`fixed bottom-0 left-0 right-0 z-50 md:hidden rounded-t-2xl p-4 transition-transform ${isOpen ? "translate-y-0" : "translate-y-full"}`}
         style={{ background: "var(--bg-secondary)", border: "1px solid var(--border)", maxHeight: "70vh", overflowY: "auto" }}
       >
         <div className="flex items-center justify-between mb-3">
           <span className="font-semibold text-sm" style={{ color: "var(--text-primary)" }}>Jump to section</span>
           <button
-            onClick={() => setIsOpen(false)}
+            ref={closeRef}
+            type="button"
+            onClick={close}
             aria-label="Close sections"
             className="w-11 h-11 -m-2.5 flex items-center justify-center"
             style={{ color: "var(--text-muted)" }}
@@ -112,7 +145,7 @@ export default function Sidebar() {
             </svg>
           </button>
         </div>
-        <NavList />
+        {navList}
       </div>
 
       {/* Desktop sidebar */}
@@ -128,12 +161,12 @@ export default function Sidebar() {
             Sections
           </span>
         </div>
-        <NavList />
+        {navList}
         <div
           className="mt-auto pt-4 px-3 border-t text-xs"
           style={{ borderColor: "var(--border)", color: "var(--text-muted)" }}
         >
-          <p>{sections.length} sections · {sections.reduce((acc, s) => acc + (s.resources?.length ?? 0) + (s.subsections?.reduce((a, sub) => a + sub.resources.length, 0) ?? 0), 0)}+ resources</p>
+          <p>{sections.length} sections · {sections.reduce((n, s) => n + countResources(s), 0)}+ resources</p>
           <a
             href="https://github.com/viveknaskar/everything-ai-ml/blob/main/CONTRIBUTING.md"
             target="_blank"

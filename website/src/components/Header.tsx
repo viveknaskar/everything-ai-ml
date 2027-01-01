@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback } from "react";
+import { useState, useCallback, useRef } from "react";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -11,6 +11,7 @@ interface HeaderProps {
 
 export default function Header({ onSearch }: HeaderProps) {
   const [query, setQuery] = useState("");
+  const inputRef = useRef<HTMLInputElement>(null);
 
   const handleChange = useCallback(
     (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -23,6 +24,8 @@ export default function Header({ onSearch }: HeaderProps) {
   const clearSearch = () => {
     setQuery("");
     onSearch?.("");
+    // The clear button disappears, so keep keyboard focus in the search box.
+    inputRef.current?.focus();
   };
 
   return (
@@ -79,7 +82,9 @@ export default function Header({ onSearch }: HeaderProps) {
             </svg>
           </div>
           <input
+            ref={inputRef}
             type="text"
+            aria-label="Search resources"
             value={query}
             onChange={handleChange}
             placeholder="Search resources, topics, frameworks…"
@@ -101,7 +106,9 @@ export default function Header({ onSearch }: HeaderProps) {
           />
           {query && (
             <button
+              type="button"
               onClick={clearSearch}
+              aria-label="Clear search"
               className="absolute inset-y-0 right-2 flex items-center px-1 transition-opacity hover:opacity-100 opacity-60"
               style={{ color: "var(--text-muted)" }}
             >
